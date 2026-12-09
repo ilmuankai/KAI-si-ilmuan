@@ -416,9 +416,9 @@ def create_video(story, timestamp):
         f"[{current}]"
         f"subtitles={subtitle_file}:"
         "force_style='FontName=DejaVu Sans,"
-        "FontSize=42,PrimaryColour=&H00FFFFFF,"
+        "FontSize=24,PrimaryColour=&H00FFFFFF,"
         "OutlineColour=&H00000000,BorderStyle=1,"
-        "Outline=2,Shadow=1,Alignment=2,MarginV=120',"
+        "Outline=2,Shadow=1,Alignment=2,MarginV=260',"
         "format=yuv420p[vout]"
     )
 
