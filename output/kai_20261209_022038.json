@@ -1,0 +1,53 @@
+{
+  "title": "Kenapa Bau Hujan Bikin Tenang? Misteri Petrichor!",
+  "description": "Pernahkah kamu menghirup aroma khas saat tetes hujan pertama menyentuh tanah kering? Bersama Kai si Ilmuwan, kita ungkap rahasia ilmiah di balik aroma 'Petrichor' yang ternyata terhubung dengan evolusi manusia!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktamenarik",
+    "#edukasi",
+    "#petrichor",
+    "#kaisielmuwan"
+  ],
+  "topic": "Sains di balik aroma hujan (Petrichor) dan kepekaan indra penciuman manusia",
+  "narration": "Pernahkah kamu mencium aroma segar yang khas saat hujan pertama membasahi tanah kering? Kenapa kita begitu menyukainya? Fenomena ini disebut Petrichor! Aroma ini berasal dari kombinasi minyak tumbuhan dan senyawa bernama Geosmin yang diproduksi bakteri tanah. Saat tetes hujan jatuh di tanah berpori, udara terperangkap menjadi gelembung kecil yang meletus, melepaskan partikel aerosol pembawa aroma ke udara. Hebatnya, hidung manusia bisa mendeteksi Geosmin hingga kadar lima bagian per triliun, jauh lebih peka daripada hiu mencium darah! Diduga, ini warisan naluri purba nenek moyang kita untuk mendeteksi sumber air tawar demi bertahan hidup. Jadi, aroma hujan adalah jejak evolusi di dalam dirimu!",
+  "fact_check_notes": [
+    "Istilah 'Petrichor' pertama kali dicetuskan oleh peneliti CSIRO, Isabel Joy Bear dan Richard Thomas pada tahun 1964.",
+    "Geosmin dihasilkan oleh mikroorganisme tanah, terutama genus bakteri Streptomyces.",
+    "Mekanisme pelepasan aerosol melalui tetesan air hujan pada permukaan berpori dibuktikan melalui video berkecepatan tinggi oleh peneliti MIT pada tahun 2015.",
+    "Ambang batas penciuman manusia terhadap geosmin sangat sensitif, terdokumentasi mencapai kisaran 5 hingga 10 parts per trillion (ppt)."
+  ],
+  "character": "\nKai si Ilmuwan:\nA young male anime scientist, black hair,\nwhite laboratory coat, purple accents,\ncurious eyes, intelligent and friendly personality.\nKeep his appearance consistent in every scene.\n",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Makoto Shinkai style anime cinematic. Kai si Ilmuwan stands near a glass cafe window, young male anime scientist, neat black hair, crisp white laboratory coat with purple accents and collar detailing. Outside, raindrops hit the sun-baked concrete sidewalk. Kai breathes in gently, his eyes wide and glowing with scientific curiosity, soft golden-hour rain atmosphere.",
+      "subtitle": "Pernahkah kamu mencium aroma segar yang khas saat hujan pertama membasahi tanah kering? Kenapa kita menyukainya?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Ufotable style anime laboratory. Kai si Ilmuwan in his signature white lab coat with purple accents, smiling warmly as he points at a glowing purple holographic display. Floating in mid-air are 3D molecular structures labeled 'Geosmin' alongside tiny stylized soil bacteria (Streptomyces) and golden plant lipid drops.",
+      "subtitle": "Fenomena ini disebut Petrichor! Tercipta dari minyak tumbuhan dan senyawa Geosmin buatan bakteri tanah."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic macro anime slow-motion cutaway. A crystalline raindrop strikes cracked soil with high-speed impact. Microscopic air bubbles form inside the droplet and pop, launching a shimmering cloud of glowing purple-and-teal aerosol particles into the gentle breeze. Kai observes through high-tech purple-rimmed digital goggles in awe.",
+      "subtitle": "Tetes hujan menjebak gelembung udara di tanah, lalu meletus melepaskan aerosol mikroskopis ke udara!"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Dynamic anime split-screen comparison. On one side, Kai points to an anatomical hologram of human olfactory receptors firing bright golden signals. On the other side, an artistic silhouette of a shark swimming in deep blue water, showing humans are vastly more sensitive to geosmin than sharks to blood.",
+      "subtitle": "Hebatnya, hidung kita bisa mencium Geosmin hingga skala per triliun, lebih peka dari hiu mencium darah!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vibrant anime cinematic outdoors under a clearing sky with a soft rainbow. Kai si Ilmuwan, wearing his white lab coat with purple accents, turns to the viewer with a friendly, inspiring smile, hand over his chest. Petrichor mist dissolves around him into warm sunbeams.",
+      "subtitle": "Ini naluri purba nenek moyang kita untuk melacak air. Aroma hujan adalah jejak evolusi di dalam dirimu!"
+    }
+  ]
+}
