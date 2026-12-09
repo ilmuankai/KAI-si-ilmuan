@@ -1,0 +1,51 @@
+{
+  "title": "Apa Jadinya Jika Kamu Menangis di Luar Angkasa?",
+  "description": "Pernahkah kamu penasaran apa yang terjadi pada air mata saat berada di gravitasi nol? Simak penjelasannya bersama Kai si Ilmuwan!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#luarangkasa",
+    "#edukasi",
+    "#kaisielmuwan"
+  ],
+  "topic": "Perilaku cairan dan fenomena menangis dalam kondisi mikrogravitasi",
+  "narration": "Pernahkah kamu penasaran, apa jadinya jika seorang astronot menangis di luar angkasa? Apakah air matanya akan jatuh seperti di Bumi? Jawabannya adalah tidak! Di lingkungan tanpa bobot, tidak ada gravitasi yang menarik air mata ke bawah pipi. Akibat tegangan permukaan molekul air, air mata justru akan saling mengikat dan membentuk gelembung cairan di kelopak mata. Makin kamu menangis, bolanya makin membesar hingga membutakan pandangan dan terasa perih! Ternyata, hal sesederhana meneteskan air mata pun butuh gravitasi Bumi. Tetaplah penasaran!",
+  "fact_check_notes": [
+    "Di lingkungan mikrogravitasi (ISS), air mata tidak mengalir ke bawah karena tidak ada tarikan gravitasi efektif ke arah bawah tubuh.",
+    "Air mata tertahan di mata akibat tegangan permukaan (surface tension) dan gaya adhesi antar-molekul cairan.",
+    "Astronot NASA dan Chris Hadfield mendemonstrasikan bahwa air mata membentuk gumpalan/bola cairan di sekitar mata yang dapat mengganggu penglihatan dan harus diseka secara manual."
+  ],
+  "character": "Kai si Ilmuwan: A young male anime scientist, black hair, white laboratory coat, purple accents, curious eyes, intelligent and friendly personality. Keep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, high detail. Kai si Ilmuwan, a young anime scientist with black hair, glowing curious eyes, wearing a white lab coat with sharp purple accents, stands inside an observation deck with a massive curved window showing planet Earth from orbit. He gently reaches out his hand toward a single floating, shimmering tear droplet in zero gravity. Dramatic cinematic rim lighting, atmospheric dust motes glowing violet and cyan.",
+      "subtitle": "Pernahkah kamu penasaran, apa jadinya jika seorang astronot menangis di luar angkasa? Apakah air matanya akan jatuh?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Makoto Shinkai aesthetic, smooth animation framing. Kai si Ilmuwan in his signature white lab coat with purple trim points upward while floating weightlessly in a futuristic spacecraft module. Beside him, an anime astronaut in a spacesuit blinks, and instead of dripping downward, clear liquid droplets stubbornly remain stuck to the edges of the eyes. Zero gravity physics depicted accurately with subtle floating effects.",
+      "subtitle": "Jawabannya adalah tidak! Tanpa tarikan gravitasi, air mata tidak bisa menetes atau mengalir turun ke pipi."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Ufotable style scientific visualization. Kai si Ilmuwan activates a translucent purple holographic display in front of him, his black hair catching neon reflections. The hologram zooms into molecular water bonds showing cohesion and surface tension. A glossy sphere of liquid visibly swells and wraps around the eyeball model without falling away. Kai explains with an eager, intelligent expression.",
+      "subtitle": "Karena tegangan permukaan, molekul air saling mengikat dan membentuk bola cairan di sekitar kelopak mata."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Dynamic anime framing. Kai si Ilmuwan carefully holds up an absorbent microfiber towel while demonstrating the danger; holographic visual shows an astronaut's vision obstructed by a trembling, growing dome of liquid over the eye causing irritation. Kai gestures expressively with a concerned yet fascinated look, white lab coat flowing slightly, purple digital telemetry scrolling behind him.",
+      "subtitle": "Makin kamu menangis, bolanya makin membesar hingga membutakan pandangan dan perih jika tidak segera diseka!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vibrant and warm anime composition. Kai si Ilmuwan stands in his lab with the blue Earth visible outside the station window, smiling warmly at the camera with confident, friendly eyes. He adjusts the lapel of his white lab coat with purple accents and gives a cheerful thumbs-up. Soft cinematic lens flare and twinkling starfield background.",
+      "subtitle": "Bahkan hal sesederhana menangis pun butuh keajaiban gravitasi Bumi. Tetap penasaran bersama Kai si Ilmuwan!"
+    }
+  ]
+}
