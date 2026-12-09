@@ -1,4 +1,3 @@
-
 import os
 import json
 import base64
@@ -16,6 +15,14 @@ from arbotts.synthesizer import ArboTTS
 
 
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+FALLBACK_MODEL = os.getenv(
+    "GEMINI_FALLBACK_MODEL",
+    "gemini-3.5-flash-lite"
+)
+
+# 5 percobaan per model. Jeda hanya dilakukan jika percobaan gagal.
+RETRY_DELAYS = [15, 30, 60, 120]
+RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 
 CHARACTER = """
 Kai si Ilmuwan:
@@ -31,6 +38,48 @@ FPS = 30
 SCENE_FRAMES = 287
 FADE = 0.7
 VIDEO_DURATION = 45
+
+
+def generate_with_retry(client, model_name, prompt):
+    """
+    Memanggil satu model maksimal 5 kali.
+    Gangguan sementara seperti 429/5xx akan dicoba ulang
+    dengan jeda bertahap. Error permanen langsung dihentikan.
+    """
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            print(
+                f"Menghubungi {model_name}... "
+                f"percobaan {attempt + 1}/5"
+            )
+
+            return client.models.generate_content(
+                model=model_name,
+                contents=prompt
+            )
+
+        except errors.APIError as error:
+            status_code = getattr(error, "code", None)
+
+            if status_code is None:
+                status_code = getattr(error, "status_code", None)
+
+            if status_code not in RETRYABLE_STATUS_CODES:
+                raise
+
+            if attempt == len(RETRY_DELAYS):
+                print(
+                    f"{model_name} gagal setelah 5 percobaan "
+                    f"(HTTP {status_code})."
+                )
+                return None
+
+            delay = RETRY_DELAYS[attempt]
+            print(f"{model_name} sedang bermasalah: {error}")
+            print(f"Mencoba lagi dalam {delay} detik...")
+            time.sleep(delay)
+
+    return None
 
 
 def generate_story():
@@ -107,28 +156,31 @@ Maintain Kai's visual identity throughout.
 Make the first scene especially intriguing.
 """
 
-    response = None
+    # Coba model utama terlebih dahulu.
+    response = generate_with_retry(client, MODEL, prompt)
 
-    for attempt in range(5):
-        try:
-            print(f"Menghubungi Gemini... percobaan {attempt + 1}/5")
-
-            response = client.models.generate_content(
-                model=MODEL,
-                contents=prompt
+    # Jika model utama terus mengalami gangguan sementara,
+    # lanjutkan ke model cadangan.
+    if response is None:
+        if FALLBACK_MODEL == MODEL:
+            raise RuntimeError(
+                "Model utama gagal dan model cadangan sama dengan model utama."
             )
-            break
 
-        except errors.ServerError as error:
-            if attempt == 4:
-                raise
-
-            print(f"Gemini sedang sibuk: {error}")
-            print("Mencoba lagi dalam 15 detik...")
-            time.sleep(15)
+        print(
+            f"Model utama gagal. Beralih ke model cadangan: "
+            f"{FALLBACK_MODEL}"
+        )
+        response = generate_with_retry(
+            client,
+            FALLBACK_MODEL,
+            prompt
+        )
 
     if response is None or not response.text:
-        raise RuntimeError("Gemini gagal memberikan respons.")
+        raise RuntimeError(
+            "Gemini utama dan cadangan gagal memberikan respons."
+        )
 
     raw = response.text.strip()
 
