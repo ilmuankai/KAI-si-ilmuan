@@ -290,52 +290,6 @@ VISUAL RULES:
     print("SEMUA GAMBAR SELESAI!")
 
 
-def create_subtitles(story, timestamp):
-    subtitle_file = Path("output") / f"kai_{timestamp}.srt"
-
-    scene_length = SCENE_FRAMES / FPS
-    effective_length = scene_length - FADE
-
-    def format_time(seconds):
-        milliseconds = int(round(seconds * 1000))
-        hours = milliseconds // 3600000
-        milliseconds %= 3600000
-        minutes = milliseconds // 60000
-        milliseconds %= 60000
-        secs = milliseconds // 1000
-        milliseconds %= 1000
-
-        return (
-            f"{hours:02}:{minutes:02}:"
-            f"{secs:02},{milliseconds:03}"
-        )
-
-    lines = []
-
-    for index, scene in enumerate(story["scenes"]):
-        start = index * effective_length
-        end = min(start + effective_length, VIDEO_DURATION)
-
-        subtitle = str(scene.get("subtitle", "")).strip()
-
-        if not subtitle:
-            continue
-
-        lines.extend([
-            str(index + 1),
-            f"{format_time(start)} --> {format_time(end)}",
-            subtitle,
-            ""
-        ])
-
-    subtitle_file.write_text(
-        "\n".join(lines),
-        encoding="utf-8"
-    )
-
-    return subtitle_file
-
-
 def create_video(story, timestamp):
     video_dir = Path("output") / "videos"
     video_dir.mkdir(parents=True, exist_ok=True)
@@ -362,8 +316,6 @@ def create_video(story, timestamp):
 
     if not audio_file.exists():
         raise FileNotFoundError("File audio tidak ditemukan!")
-
-    subtitle_file = create_subtitles(story, timestamp)
 
     command = ["ffmpeg", "-y"]
 
@@ -412,16 +364,12 @@ def create_video(story, timestamp):
 
         current = output_label
 
+    # Video tanpa subtitle
     filters.append(
-        f"[{current}]"
-        f"subtitles={subtitle_file}:"
-        "force_style='FontName=DejaVu Sans,"
-        "FontSize=24,PrimaryColour=&H00FFFFFF,"
-        "OutlineColour=&H00000000,BorderStyle=1,"
-        "Outline=2,Shadow=1,Alignment=2,MarginV=260',"
-        "format=yuv420p[vout]"
+        f"[{current}]format=yuv420p[vout]"
     )
 
+    # Audio narasi Kai
     filters.append(
         "[5:a]apad,atrim=duration=45,"
         "asetpts=PTS-STARTPTS[aout]"
@@ -431,7 +379,7 @@ def create_video(story, timestamp):
         "-filter_complex", ";".join(filters),
         "-map", "[vout]",
         "-map", "[aout]",
-        "-t", "45",
+        "-t", str(VIDEO_DURATION),
         "-r", str(FPS),
         "-c:v", "libx264",
         "-preset", "veryfast",
@@ -443,7 +391,7 @@ def create_video(story, timestamp):
         str(video_dir / f"kai_{timestamp}.mp4")
     ])
 
-    print("Merangkai video sinematik...")
+    print("Merangkai video sinematik tanpa subtitle...")
 
     subprocess.run(command, check=True)
 
