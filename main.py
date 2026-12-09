@@ -4,6 +4,8 @@ import json
 import base64
 import urllib.request
 import urllib.error
+import subprocess
+
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -20,6 +22,13 @@ white laboratory coat, purple accents,
 curious eyes, intelligent and friendly personality.
 Keep his appearance consistent in every scene.
 """
+
+VIDEO_WIDTH = 1080
+VIDEO_HEIGHT = 1920
+FPS = 30
+SCENE_FRAMES = 287
+FADE = 0.7
+VIDEO_DURATION = 45
 
 
 def generate_story():
@@ -135,13 +144,26 @@ Make the first scene especially intriguing.
         encoding="utf-8"
     )
 
-    print("KAI SI ILMUWAN: STORY GENERATED")
-    print("Topic:", story["topic"])
-    print("Title:", story["title"])
-    print("Scenes:", len(story["scenes"]))
-    print("Saved:", filename)
+    print("STORY GENERATED:", story["title"])
 
     return story, timestamp
+
+
+def generate_audio(story, timestamp):
+    audio_file = Path("output") / f"kai_{timestamp}.wav"
+
+    print("Membuat suara Kai dengan Omar INT8...")
+
+    tts = ArboTTS(tier="omar-int8")
+
+    tts.speak(
+        text=story["narration"],
+        output_file=str(audio_file),
+        lang="id",
+        speed=0.85
+    )
+
+    print("Audio saved:", audio_file)
 
 
 def generate_images(story, timestamp):
@@ -149,9 +171,7 @@ def generate_images(story, timestamp):
     api_token = os.getenv("CLOUDFLARE_API_TOKEN")
 
     if not account_id or not api_token:
-        raise RuntimeError(
-            "Cloudflare Account ID atau API Token belum dipasang!"
-        )
+        raise RuntimeError("Cloudflare secrets belum lengkap!")
 
     image_dir = Path("output") / "images"
     image_dir.mkdir(parents=True, exist_ok=True)
@@ -181,15 +201,12 @@ VISUAL RULES:
 - Maintain the same character design.
 - Detailed anime illustration.
 - Cinematic lighting and composition.
-- No text, no subtitles, no watermark.
-- Portrait composition suitable for 9:16 video.
+- No text, subtitles or watermark.
+- Portrait composition.
 """
 
-        if len(full_prompt) > 2048:
-            full_prompt = full_prompt[:2048]
-
         payload = json.dumps({
-            "prompt": full_prompt,
+            "prompt": full_prompt[:2048],
             "steps": 4
         }).encode("utf-8")
 
@@ -207,8 +224,7 @@ VISUAL RULES:
 
         try:
             with urllib.request.urlopen(
-                request,
-                timeout=180
+                request, timeout=180
             ) as response:
                 result = json.loads(
                     response.read().decode("utf-8")
@@ -219,14 +235,12 @@ VISUAL RULES:
                 "utf-8", errors="replace"
             )
             raise RuntimeError(
-                f"Cloudflare gagal pada adegan {number}: "
-                f"HTTP {error.code} - {detail[:1000]}"
+                f"Cloudflare HTTP {error.code}: {detail[:1000]}"
             )
 
         if not result.get("success", False):
             raise RuntimeError(
-                f"Cloudflare error adegan {number}: "
-                f"{result.get('errors', result)}"
+                f"Cloudflare error: {result.get('errors', result)}"
             )
 
         image_data = result.get("result", {})
@@ -234,9 +248,7 @@ VISUAL RULES:
             image_data = image_data.get("image")
 
         if not image_data:
-            raise RuntimeError(
-                f"Data gambar adegan {number} tidak ditemukan."
-            )
+            raise RuntimeError("Data gambar tidak ditemukan!")
 
         image_bytes = base64.b64decode(image_data)
 
@@ -245,9 +257,7 @@ VISUAL RULES:
         elif image_bytes.startswith(b"\xff\xd8"):
             extension = "jpg"
         else:
-            raise RuntimeError(
-                f"Format gambar adegan {number} tidak dikenali."
-            )
+            raise RuntimeError("Format gambar tidak dikenali!")
 
         image_file = image_dir / (
             f"kai_{timestamp}_scene_{number}.{extension}"
@@ -257,27 +267,179 @@ VISUAL RULES:
 
         print("Gambar tersimpan:", image_file)
 
-    print("SEMUA 5 GAMBAR BERHASIL DIBUAT!")
+    print("SEMUA GAMBAR SELESAI!")
 
 
-def generate_audio(story, timestamp):
-    audio_file = Path("output") / f"kai_{timestamp}.wav"
+def create_subtitles(story, timestamp):
+    subtitle_file = Path("output") / f"kai_{timestamp}.srt"
 
-    print("Membuat suara Kai dengan Omar INT8...")
+    scene_length = SCENE_FRAMES / FPS
+    effective_length = scene_length - FADE
 
-    tts = ArboTTS(tier="omar-int8")
+    def format_time(seconds):
+        milliseconds = int(round(seconds * 1000))
+        hours = milliseconds // 3600000
+        milliseconds %= 3600000
+        minutes = milliseconds // 60000
+        milliseconds %= 60000
+        secs = milliseconds // 1000
+        milliseconds %= 1000
 
-    tts.speak(
-        text=story["narration"],
-        output_file=str(audio_file),
-        lang="id",
-        speed=0.85
+        return (
+            f"{hours:02}:{minutes:02}:"
+            f"{secs:02},{milliseconds:03}"
+        )
+
+    lines = []
+
+    for index, scene in enumerate(story["scenes"]):
+        start = index * effective_length
+        end = min(
+            start + effective_length,
+            VIDEO_DURATION
+        )
+
+        subtitle = str(scene.get("subtitle", "")).strip()
+
+        if not subtitle:
+            continue
+
+        lines.extend([
+            str(index + 1),
+            f"{format_time(start)} --> {format_time(end)}",
+            subtitle,
+            ""
+        ])
+
+    subtitle_file.write_text(
+        "\n".join(lines),
+        encoding="utf-8"
     )
 
-    print("Audio saved:", audio_file)
+    return subtitle_file
+
+
+def create_video(story, timestamp):
+    video_dir = Path("output") / "videos"
+    video_dir.mkdir(parents=True, exist_ok=True)
+
+    image_dir = Path("output") / "images"
+
+    image_files = []
+
+    for scene in story["scenes"]:
+        number = scene["scene_number"]
+
+        png = image_dir / (
+            f"kai_{timestamp}_scene_{number}.png"
+        )
+        jpg = image_dir / (
+            f"kai_{timestamp}_scene_{number}.jpg"
+        )
+
+        if png.exists():
+            image_files.append(png)
+        elif jpg.exists():
+            image_files.append(jpg)
+        else:
+            raise FileNotFoundError(
+                f"Gambar adegan {number} tidak ditemukan!"
+            )
+
+    audio_file = Path("output") / f"kai_{timestamp}.wav"
+
+    if not audio_file.exists():
+        raise FileNotFoundError("File audio tidak ditemukan!")
+
+    subtitle_file = create_subtitles(story, timestamp)
+
+    command = ["ffmpeg", "-y"]
+
+    for image_file in image_files:
+        command.extend([
+            "-loop", "1",
+            "-framerate", str(FPS),
+            "-i", str(image_file)
+        ])
+
+    command.extend(["-i", str(audio_file)])
+
+    filters = []
+
+    for index in range(5):
+        filters.append(
+            f"[{index}:v]"
+            f"scale={VIDEO_WIDTH}:{VIDEO_HEIGHT}:"
+            "force_original_aspect_ratio=increase,"
+            f"crop={VIDEO_WIDTH}:{VIDEO_HEIGHT},"
+            "zoompan="
+            "z='min(zoom+0.0005,1.12)':"
+            "x='iw/2-(iw/zoom/2)':"
+            "y='ih/2-(ih/zoom/2)':"
+            f"d={SCENE_FRAMES}:"
+            f"s={VIDEO_WIDTH}x{VIDEO_HEIGHT}:"
+            f"fps={FPS},"
+            "setsar=1,format=yuv420p,"
+            f"setpts=PTS-STARTPTS[v{index}]"
+        )
+
+    current = "v0"
+
+    for index in range(1, 5):
+        output_label = f"mix{index}"
+        offset = index * (SCENE_FRAMES / FPS - FADE)
+
+        filters.append(
+            f"[{current}][v{index}]"
+            f"xfade=transition=fade:"
+            f"duration={FADE}:"
+            f"offset={offset:.6f}"
+            f"[{output_label}]"
+        )
+
+        current = output_label
+
+    filters.append(
+        f"[{current}]"
+        f"subtitles={subtitle_file}:"
+        "force_style='FontName=DejaVu Sans,"
+        "FontSize=18,PrimaryColour=&H00FFFFFF,"
+        "OutlineColour=&H00000000,BorderStyle=1,"
+        "Outline=2,Shadow=1,Alignment=2,MarginV=120',"
+        "format=yuv420p[vout]"
+    )
+
+    filters.append(
+        "[5:a]apad,atrim=duration=45,"
+        "asetpts=PTS-STARTPTS[aout]"
+    )
+
+    command.extend([
+        "-filter_complex", ";".join(filters),
+        "-map", "[vout]",
+        "-map", "[aout]",
+        "-t", "45",
+        "-r", str(FPS),
+        "-c:v", "libx264",
+        "-preset", "veryfast",
+        "-crf", "23",
+        "-pix_fmt", "yuv420p",
+        "-c:a", "aac",
+        "-b:a", "192k",
+        "-movflags", "+faststart",
+        str(video_dir / f"kai_{timestamp}.mp4")
+    ])
+
+    print("Merangkai video sinematik...")
+
+    subprocess.run(command, check=True)
+
+    print("VIDEO BERHASIL DIBUAT!")
+    print("Lokasi:", video_dir / f"kai_{timestamp}.mp4")
 
 
 if __name__ == "__main__":
     story, timestamp = generate_story()
     generate_audio(story, timestamp)
     generate_images(story, timestamp)
+    create_video(story, timestamp)
