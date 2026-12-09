@@ -1,0 +1,51 @@
+{
+  "title": "Kenapa Kita Sering Merasa 'Jatuh' Saat Mau Tidur?",
+  "description": "Pernah kaget tersentak saat baru mau tidur karena terasa jatuh dari ketinggian? Kai si Ilmuwan menjelaskan rahasia di balik fenomena Hypnic Jerk ini!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#animasi",
+    "#faktaunik",
+    "#belajardiyoutube"
+  ],
+  "topic": "Fenomena Hypnic Jerk pada Tubuh Manusia",
+  "narration": "Pernahkah kamu baru mau terlelap, tiba-tiba merasa jatuh bebas dan tubuh tersentak bangun? Fenomena aneh ini dinamakan Hypnic Jerk, kontraksi otot mendadak saat fase transisi tidur. Ketika kamu tertidur, otot-otot tubuhmu mulai mengendur secara mendalam. Terkadang, otak salah mengira relaksasi ekstrem ini sebagai tubuh yang benar-benar terjatuh! Secara refleks, sistem saraf mengirim sinyal darurat agar otot menegang untuk menyelamatkanmu. Jadi jangan takut, otakmu cuma terlalu protektif saat kamu kelelahan!",
+  "fact_check_notes": [
+    "Hypnic jerk (atau hypnagogic jerk) adalah mioklonus fisiologis yang normal terjadi pada fase transisi terjaga ke tidur (stadium NREM 1).",
+    "Penyebab pastinya masih diteliti, namun salah satu teori neurosains terkuat adalah misinterpretasi sistem saraf motorik terhadap relaksasi otot mendadak sebagai tanda hilangnya tumpuan atau jatuh bebas.",
+    "Faktor pemicu mencakup kelelahan, stres tinggi, kurang tidur, dan konsumsi kafein berlebih."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair,\nwhite laboratory coat, purple accents,\ncurious eyes, intelligent and friendly personality.\nKeep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan, young male anime scientist with messy black hair, white lab coat with vivid purple trim and curious bright eyes, floating dramatically in a dreamy void of night sky and floating bedroom furniture. Kai extends his hand forward with an intrigued expression, surrounded by glowing clock dials and surreal nebula clouds, dramatic lighting.",
+      "subtitle": "Pernahkah kamu baru mau terlelap, tiba-tiba merasa jatuh bebas dan tubuh tersentak bangun?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Futuristic anime lab interior. Kai si Ilmuwan wearing his white lab coat with purple accents, standing beside a glowing holographic 3D brain model. The brain pulses with soft cyan and lavender lightwaves labeled 'Hypnic Jerk'. Kai points to the frontal lobe with a friendly, educational smile, camera angle dynamic low-angle shot.",
+      "subtitle": "Fenomena aneh ini dinamakan Hypnic Jerk, kontraksi otot mendadak saat fase transisi tidur."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Anime split screen composition. On the left, a sleeping human silhouette showing muscle fibers relaxing in glowing blue hues. On the right, Kai si Ilmuwan observing digital monitors showing heart-rate and motor signals dipping rapidly. Kai adjusts his stylish purple-accented collar thoughtfully as warning symbols blink gently.",
+      "subtitle": "Ketika kamu tertidur, otot-otot tubuhmu mulai mengendur secara mendalam."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Action anime visual effect. Intense cinematic burst of golden and purple bio-electric sparks coursing down a translucent nervous system graphic. Kai si Ilmuwan gestures toward an alert badge showing a cartoon falling figure being caught by safety wires, illustrating the brain's sudden emergency reflex to catch the body.",
+      "subtitle": "Otak salah mengira relaksasi ini sebagai jatuh, lalu mengirim sinyal kilat agar otot menegang!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Warm and cozy anime bedroom setting bathed in twilight hues. Kai si Ilmuwan in his signature white lab coat with purple accents winks warmly at the camera, holding a steaming cup of warm milk and waving cheerfully. Soft ambient lighting, particle dust motes, stylish logo watermark of Kai si Ilmuwan in the corner.",
+      "subtitle": "Jadi jangan takut, otakmu cuma terlalu protektif saat kamu kelelahan. Tidur nyenyak, ya!"
+    }
+  ]
+}
