@@ -1,6 +1,8 @@
+
 import os
 import json
 import base64
+import time
 import urllib.request
 import urllib.error
 import subprocess
@@ -9,6 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from google import genai
+from google.genai import errors
 from arbotts.synthesizer import ArboTTS
 
 
@@ -104,10 +107,28 @@ Maintain Kai's visual identity throughout.
 Make the first scene especially intriguing.
 """
 
-    response = client.models.generate_content(
-        model=MODEL,
-        contents=prompt
-    )
+    response = None
+
+    for attempt in range(5):
+        try:
+            print(f"Menghubungi Gemini... percobaan {attempt + 1}/5")
+
+            response = client.models.generate_content(
+                model=MODEL,
+                contents=prompt
+            )
+            break
+
+        except errors.ServerError as error:
+            if attempt == 4:
+                raise
+
+            print(f"Gemini sedang sibuk: {error}")
+            print("Mencoba lagi dalam 15 detik...")
+            time.sleep(15)
+
+    if response is None or not response.text:
+        raise RuntimeError("Gemini gagal memberikan respons.")
 
     raw = response.text.strip()
 
@@ -293,10 +314,7 @@ def create_subtitles(story, timestamp):
 
     for index, scene in enumerate(story["scenes"]):
         start = index * effective_length
-        end = min(
-            start + effective_length,
-            VIDEO_DURATION
-        )
+        end = min(start + effective_length, VIDEO_DURATION)
 
         subtitle = str(scene.get("subtitle", "")).strip()
 
@@ -323,18 +341,13 @@ def create_video(story, timestamp):
     video_dir.mkdir(parents=True, exist_ok=True)
 
     image_dir = Path("output") / "images"
-
     image_files = []
 
     for scene in story["scenes"]:
         number = scene["scene_number"]
 
-        png = image_dir / (
-            f"kai_{timestamp}_scene_{number}.png"
-        )
-        jpg = image_dir / (
-            f"kai_{timestamp}_scene_{number}.jpg"
-        )
+        png = image_dir / f"kai_{timestamp}_scene_{number}.png"
+        jpg = image_dir / f"kai_{timestamp}_scene_{number}.jpg"
 
         if png.exists():
             image_files.append(png)
@@ -379,7 +392,8 @@ def create_video(story, timestamp):
             f"s={VIDEO_WIDTH}x{VIDEO_HEIGHT}:"
             f"fps={FPS},"
             "setsar=1,format=yuv420p,"
-            f"setpts=PTS-STARTPTS[v{index}]"
+            "settb=AVTB,setpts=PTS-STARTPTS"
+            f"[v{index}]"
         )
 
     current = "v0"
@@ -402,7 +416,7 @@ def create_video(story, timestamp):
         f"[{current}]"
         f"subtitles={subtitle_file}:"
         "force_style='FontName=DejaVu Sans,"
-        "FontSize=18,PrimaryColour=&H00FFFFFF,"
+        "FontSize=42,PrimaryColour=&H00FFFFFF,"
         "OutlineColour=&H00000000,BorderStyle=1,"
         "Outline=2,Shadow=1,Alignment=2,MarginV=120',"
         "format=yuv420p[vout]"
