@@ -1,1 +1,4 @@
+
 google-genai
+git+https://github.com/ARBO-TEAM/arboTTS.git
+
