@@ -4,6 +4,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from google import genai
+from arbotts import ArboTTS
 
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
