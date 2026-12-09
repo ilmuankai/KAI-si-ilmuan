@@ -1,0 +1,51 @@
+{
+  "title": "Di Planet Ini, Hujannya Berlian! Kok Bisa?",
+  "description": "Bayangkan langit menjatuhkan jutaan karat permata berkilau! Di planet Uranus dan Neptunus, fenomena hujan berlian benar-benar terjadi menurut sains. Simak penjelasannya bersama Kai si Ilmuwan!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#antariksa",
+    "#edukasi",
+    "#faktamenarik"
+  ],
+  "topic": "Fenomena Hujan Berlian di Planet Neptunus dan Uranus",
+  "narration": "Pernahkah kamu membayangkan langit menumpahkan jutaan butir permata berharga berkilauan? Ini bukan dongeng! Di planet es raksasa seperti Neptunus dan Uranus, hujan berlian nyata terjadi. Atmosfer dalam mereka penuh gas metana, yang tersusun dari karbon dan hidrogen. Tekanan dan panas super ekstrem memisahkan karbon, lalu memadatkannya menjadi butiran berlian yang tenggelam. Sayangnya kita belum bisa mengambilnya ke Bumi! Jadi, misteri luar angkasa apa lagi yang bikin kamu penasaran?",
+  "fact_check_notes": [
+    "Uranus dan Neptunus memiliki mantel yang kaya akan air, amonia, dan hidrokarbon seperti metana (CH4).",
+    "Tekanan ribuan kilometer di bawah atmosfer mencapai jutaan kali lipat tekanan atmosfer Bumi dengan suhu ribuan derajat Kelvin, cukup kuat untuk memutus ikatan karbon-hidrogen.",
+    "Eksperimen laboratorium menggunakan laser sinar-X (seperti di SLAC National Accelerator Laboratory) telah membuktikan bahwa hidrokarbon dapat memadat menjadi kristal berlian pada kondisi ekstrem tersebut."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair,\nwhite laboratory coat, purple accents,\ncurious eyes, intelligent and friendly personality.\nKeep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan, a young male anime scientist with messy black hair, curious expressive eyes, wearing a clean white laboratory coat with sleek purple trim over a dark turtleneck. He stands on an observatory deck gazing out an enormous panoramic starship window. Outside, a majestic deep-blue giant planet glows, surrounded by glittering, prismatically refracting crystal diamonds floating in the cosmos. High-detail lighting, subtle purple lens flares.",
+      "subtitle": "Pernahkah kamu membayangkan langit menumpahkan jutaan butir permata berharga berkilauan?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan leans forward with an enthusiastic, friendly smile, swiping his hand across a glowing purple holographic console. A detailed 3D rotating cross-section hologram of Neptune and Uranus appears between his hands, showing their swirling blue-green atmospheric layers. Kai's white lab coat with purple accents and sharp anime silhouette are clearly highlighted by the neon cyan and violet holographic light.",
+      "subtitle": "Ini bukan dongeng! Di planet es raksasa seperti Neptunus dan Uranus, hujan berlian nyata terjadi."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Close-up on Kai si Ilmuwan with an intelligent, intrigued expression. He adjusts stylish thin-framed safety glasses with a purple tint. Floating beside him is an anime-style scientific infographic depicting glowing methane (CH4) molecules. The bonds between carbon and hydrogen visually shatter under dramatic visual shockwaves and compress into dense crystalline carbon lattices.",
+      "subtitle": "Atmosfer dalam mereka penuh gas metana, yang tersusun dari karbon dan hidrogen."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Dynamic anime action shot. Deep inside Neptune's stormy turquoise and indigo mantle. Kai si Ilmuwan stands shielded inside a glowing translucent purple energy sphere, looking upward in pure awe. Thousands of sharp, brilliantly shimmering diamond hailstones plunge downward through dense alien clouds toward the planetary core, creating dazzling prismatic light refractions across Kai's face and lab coat.",
+      "subtitle": "Tekanan dan panas super ekstrem memisahkan karbon, lalu memadatkannya menjadi butiran berlian yang tenggelam."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan stands in his futuristic laboratory, looking directly at the viewer with a warm, engaging grin and twinkling curious eyes. In his palm, a single perfectly cut cartoon anime diamond hovers, glowing softly with purple and silver sparkles. The background features high-tech observatory monitors and star charts. The lighting is bright, inviting, and cinematic.",
+      "subtitle": "Sayangnya kita belum bisa mengambilnya ke Bumi! Jadi, misteri luar angkasa apa lagi yang bikin kamu penasaran?"
+    }
+  ]
+}
