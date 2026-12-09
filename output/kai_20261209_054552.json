@@ -1,0 +1,52 @@
+{
+  "title": "Kenapa Suara Kita di Rekaman Terdengar Sangat Asing?",
+  "description": "Pernah merasa malu atau aneh saat mendengar rekaman suara sendiri? Bersama Kai si Ilmuwan, yuk bedah rahasia ilmiah di balik fenomena konduksi tulang yang bikin suara aslimu terdengar beda!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktamenarik",
+    "#edukasi",
+    "#kaisielmuwan"
+  ],
+  "topic": "Ilusi Persepsi Suara Sendiri (Konduksi Tulang vs Konduksi Udara)",
+  "narration": "Pernah dengar rekaman suaramu sendiri dan merasa risih atau aneh? Tenang, kamu nggak sendirian! Saat orang lain mendengar kita bicara, gelombang suara merambat murni lewat udara ke telinga. Tapi saat kamu sendiri yang bicara, ada getaran rahasia yang merambat langsung lewat tulang tengkorakmu! Tulang menyaring frekuensi rendah jadi lebih bergema, membuat suaramu di dalam kepala terasa lebih berat dan hangat. Jadi rekaman itu bukan palsu, melainkan suara aslimu yang didengar dunia!",
+  "fact_check_notes": [
+    "Konduksi udara (air conduction): Suara eksternal menggetarkan gendang telinga dan dihantarkan lewat tulang pendengaran ke koklea.",
+    "Konduksi tulang (bone conduction): Pita suara saat bergetar menggetarkan tulang tengkorak secara langsung ke koklea tanpa perantara udara bebas.",
+    "Efek filter tulang: Struktur tulang tengkorak memperkuat frekuensi rendah (bass), menghasilkan sensasi suara yang lebih dalam dan penuh di kepala pembicara.",
+    "Voice confrontation: Fenomena psikologis ketidaknyamanan ketika mendengar suara sendiri dari rekaman murni konduksi udara."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair,\nwhite laboratory coat, purple accents,\ncurious eyes, intelligent and friendly personality.\nKeep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vertical 9:16 frame. Kai si Ilmuwan, a young anime scientist with neat black hair, expressive curious dark eyes, wearing a crisp white lab coat with purple trim and accents. Kai is holding a futuristic smartphone playing an audio file in a cozy, neon-lit science laboratory. He winces playfully with a humorous anime sweatdrop, tilting his head in confusion as glowing magenta soundwave holograms bounce around him.",
+      "subtitle": "Pernah dengar rekaman suaramu sendiri dan merasa risih atau aneh? Tenang, kamu nggak sendirian!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Anime style, vibrant colors. Kai stands in his laboratory pointing with a sleek stylus toward an interactive translucent holographic screen. The hologram illustrates sound waves rippling through atmospheric air molecules, entering the ear canal of an anime listener profile. Kai explains with an enthusiastic, friendly smile, lab coat blowing slightly from ambient airflow, purple accents glowing gently.",
+      "subtitle": "Saat orang lain mendengar kita bicara, gelombang suara merambat murni lewat udara ke telinga."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Dynamic anime close-up profile of Kai tapping his own jawbone gently while speaking. A semi-transparent X-ray sci-fi visual overlay illuminates his skull and vocal cords. Radiant purple acoustic shockwaves vibrate directly from his throat up along the jaw and temporal bone straight into the inner ear cochlea, highlighting bone conduction mechanics.",
+      "subtitle": "Tapi saat kamu sendiri yang bicara, ada getaran rahasia yang merambat langsung lewat tulang tengkorakmu!"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime split-screen composition. On the left side, Kai surrounded by rich, deep purple ambient lighting with thick bass soundwaves representing his internal perspective. On the right side, an audio waveform analyzer displaying higher, lighter frequencies. Kai looks intrigued, placing a finger on his chin thoughtfully as digital frequency charts scroll in the background.",
+      "subtitle": "Tulang menyaring frekuensi rendah jadi lebih bergema, membuat suaramu di dalam kepala terasa lebih berat dan hangat."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Wide anime cinematic shot. Kai si Ilmuwan stands proudly in the center of his high-tech anime lab, confident and warm, flashing a friendly smile and giving an encouraging thumbs-up directly to the camera. His purple-accented white lab coat looks immaculate, with subtle floating purple scientific glyphs and sparkling light particles surrounding him against soft bokeh laboratory lights.",
+      "subtitle": "Jadi rekaman itu bukan palsu, melainkan suara aslimu yang didengar dunia!"
+    }
+  ]
+}
