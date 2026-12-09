@@ -120,6 +120,11 @@ STORY RULES:
 8. Kai must appear as the main character.
 9. Original anime cinematic visual style.
 10. No copyrighted characters or franchises.
+11. Make the title specific, intriguing, and honest; do not use misleading clickbait.
+12. The description must open with 1-2 compelling Indonesian sentences that naturally include the main search phrase/topic.
+13. End the description with one natural question that invites viewers to comment.
+14. Add only 3-5 highly relevant hashtags. Do not add unrelated trend hashtags such as #fyp or #viral just for reach.
+15. Provide 8-15 relevant YouTube search tags (short keyword phrases), including topic-specific terms and a few channel/topic category terms. Avoid duplicates and unrelated keywords.
 
 VIDEO FORMAT:
 - Exactly 45 seconds.
@@ -133,8 +138,9 @@ Return ONLY valid JSON:
 
 {{
   "title": "Curiosity-driven title",
-  "description": "Video description in Indonesian",
-  "hashtags": ["#shorts", "#sains"],
+  "description": "Caption/deskripsi Indonesia: hook singkat, kata kunci topik secara natural, lalu pertanyaan untuk komentar",
+  "hashtags": ["#shorts", "#sains", "#edukasi"],
+  "tags": ["kata kunci topik", "fakta sains", "edukasi singkat"],
   "topic": "Main topic",
   "narration": "Complete Indonesian narration",
   "fact_check_notes": [
@@ -201,6 +207,14 @@ Make the first scene especially intriguing.
 
     if len(story["scenes"]) != 5:
         raise ValueError("Harus tepat 5 adegan!")
+
+    # Tags dipakai oleh uploader sebagai metadata YouTube.
+    if not isinstance(story.get("tags", []), list):
+        story["tags"] = []
+    story["tags"] = [
+        str(tag).strip() for tag in story.get("tags", [])
+        if str(tag).strip()
+    ][:15]
 
     output = Path("output")
     output.mkdir(exist_ok=True)
