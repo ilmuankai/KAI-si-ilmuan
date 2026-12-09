@@ -1,0 +1,53 @@
+{
+  "title": "Berapa Sebenarnya Berat Satu Awan di Langit?",
+  "description": "Awan terlihat ringan dan lembut seperti kapas, tapi tahukah kamu kalau berat satu awan bisa mencapai ratusan ton? Yuk simak penjelasannya bareng Kai!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktamenarik",
+    "#animasi",
+    "#kaisilmuwan"
+  ],
+  "topic": "Massa dan dinamika fisik awan kumulus di atmosfer",
+  "narration": "Awan di langit terlihat sangat ringan seperti kapas yang melayang bebas. Tapi bagaimana jika sebenarnya berat satu awan kumulus biasa bisa mencapai 500 ton, atau setara dengan 100 ekor gajah? Awan bukan sekadar uap air kosong, melainkan kumpulan miliaran tetesan air mikroskopis yang tersebar di area seluas satu kilometer kubik. Tetesan air ini bisa tetap melayang karena ukurannya yang amat kecil serta adanya arus udara hangat dari bawah yang menahannya. Jadi, langit di atas kepala kita menampung ratusan ton air tanpa kita sadari. Selalu ada sains menakjubkan di balik hal-hal biasa!",
+  "fact_check_notes": [
+    "A typical cumulus cloud measures about 1 cubic kilometer in volume.",
+    "The density of liquid water droplets in a cumulus cloud is roughly 0.5 grams per cubic meter.",
+    "Total water mass of an average cumulus cloud is approximately 500,000 kilograms (500 metric tonnes), roughly equivalent to 100 African bush elephants.",
+    "Clouds stay aloft due to tiny droplet sizes (high surface area to mass ratio, low terminal fall speed) combined with warm atmospheric updrafts."
+  ],
+  "character": "Kai si Ilmuwan: A young male anime scientist, black hair, white laboratory coat, purple accents, curious eyes, intelligent and friendly personality. Keep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan, a young male anime scientist with tidy black hair, curious sparkling eyes, wearing a crisp white laboratory coat with purple accents and trim, stands on a grassy hill under a vivid blue sky. He gazes upward, gently holding a piece of white fluffy cotton between his fingers, smiling playfully at the camera. High detail, vibrant Makoto Shinkai-inspired sky with soft cumulus clouds.",
+      "subtitle": "Awan di langit terlihat seringan kapas, tapi pernahkah kamu berpikir berapa sebenarnya berat mereka?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan raises a sleek futuristic holographic tablet. A glowing purple beam scans a single fluffy cumulus cloud above him. The holographic display projects bold glowing text: '500.000 KG' alongside dynamic neon silhouette graphics of 100 elephants marching across the sky. Kai looks at the viewer with an expressive, jaw-dropping expression of excitement.",
+      "subtitle": "Faktanya, satu awan kumulus biasa memiliki bobot sekitar 500 ton—setara dengan 100 ekor gajah dewasa!"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. A dramatic macro zoom transition into the cloud. Kai si Ilmuwan is floating inside a stylized 3D microscopic visualization, pointing his finger toward floating, shimmering spherical water droplets. Beautiful refracted light reflections on the water micro-droplets against an atmospheric indigo and violet background. Kai explains with an enthusiastic, friendly gesture.",
+      "subtitle": "Awan sebenarnya adalah kumpulan miliaran butiran air cair berukuran mikroskopis yang tersebar luas."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Diagrammatic atmospheric view. Kai si Ilmuwan stands on a translucent glass-like platform in mid-air. Glowing warm orange aerodynamic updraft arrows rise gently beneath the cloud base, lifting the countless tiny water droplets. Kai gestures with his hand indicating buoyant upward force, his lab coat with purple accents fluttering in the gentle breeze.",
+      "subtitle": "Karena ukurannya sangat kecil dan ada dorongan arus udara hangat dari bawah, awan raksasa ini tidak jatuh!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Medium close-up of Kai si Ilmuwan facing forward, smiling warmly with confident, friendly eyes. The golden hour sunset casts a warm rim light on his black hair and white lab coat with purple details. Behind him, the fluffy clouds glow in soft shades of orange, pink, and violet. Kai raises an index finger with an inspiring pose.",
+      "subtitle": "Ada keajaiban sains luar biasa di balik langit biru kita. Ikuti terus untuk misteri seru berikutnya!"
+    }
+  ]
+}
