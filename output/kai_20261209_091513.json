@@ -1,0 +1,52 @@
+{
+  "title": "Kenapa Luar Angkasa Gelap Padahal Penuh Bintang?",
+  "description": "Jika ada miliaran triliun bintang yang menyala terang di alam semesta, mengapa langit malam dan luar angkasa tetap gelap gulita? Kai si Ilmuwan membongkar rahasia Paradoks Olbers dalam 45 detik!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#luarangakasa",
+    "#edukasi",
+    "#animasi",
+    "#kaisillmuwan"
+  ],
+  "topic": "Paradoks Olbers (Mengapa Langit Malam dan Luar Angkasa Gelap)",
+  "narration": "Pernahkah kamu berpikir, jika ada miliaran triliun bintang di alam semesta, kenapa luar angkasa tetap gelap gulita? Secara logika, ke mana pun kita menatap, pandangan kita pasti menabrak cahaya bintang, membuat langit seterang siang hari! Misteri ini disebut Paradoks Olbers. Jawabannya ada dua: pertama, alam semesta punya umur sekitar 13,8 miliar tahun, sehingga cahaya dari bintang yang sangat jauh belum sempat sampai ke Bumi. Kedua, alam semesta terus mengembang cepat, membuat cahaya bintang meregang menjadi gelombang inframerah yang tak bisa dilihat mata manusia. Jadi, kegelapan malam membuktikan alam semesta kita tidak diam dan terus berkembang!",
+  "fact_check_notes": [
+    "Paradoks Olbers dikemukakan oleh astronom Heinrich Wilhelm Olbers pada abad ke-19.",
+    "Umur alam semesta diperkirakan sekitar 13,8 miliar tahun, membatasi ukuran alam semesta teramati (observable universe).",
+    "Pergeseran merah kosmologis (cosmological redshift) meregangkan panjang gelombang cahaya tampak dari galaksi jauh menjadi inframerah atau gelombang mikro (seperti CMBR) yang tidak terdeteksi oleh mata telanjang."
+  ],
+  "character": "Kai si Ilmuwan: A young male anime scientist, black hair, white laboratory coat, purple accents, curious eyes, intelligent and friendly personality. Keep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan, a young male anime scientist with messy black hair, bright curious dark eyes, wearing a crisp white lab coat with purple trim and accents over a casual shirt. He is standing on a high-tech observatory balcony under a vast, pitch-black night sky speckled with distant faint stars. He looks up thoughtfully, touching his chin with a quizzical smile. Dramatic anime lighting, deep cosmic blues and purples.",
+      "subtitle": "Kalau ada miliaran triliun bintang di alam semesta, kenapa luar angkasa tetap gelap gulita?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan is inside a futuristic laboratory. He activates a 3D hologram device; suddenly, a spherical wall of blindingly radiant holographic stars surrounds him completely. Kai shields his eyes slightly with a grin, illustrating that every line of sight should logically hit a star and make everything as bright as daylight. High contrast glow, vibrant purple and golden aura.",
+      "subtitle": "Secara logika, ke mana pun kita melihat, langit harusnya menyala seterang siang hari!"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan gestures towards a floating holographic cosmic timeline. A beam of light travels through space, but shows an edge labeled '13.8 Miliar Tahun'. Kai points to a distant unreached area in the cosmos, explaining with an eager, friendly expression. Glowing photon particles drift past his face. Intricate sci-fi anime graphics.",
+      "subtitle": "Pertama, alam semesta punya umur, jadi cahaya dari bintang terjauh belum sempat sampai ke Bumi."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan holds a holographic beam of light between his hands that visibly stretches like a spring, shifting from brilliant white-blue visible light into faint, invisible reddish-purple waves (redshift). Kai wears futuristic holographic analysis glasses reflecting cosmic expansion. Dynamic motion lines, scientific anime visual metaphor.",
+      "subtitle": "Kedua, alam semesta terus mengembang, meregangkan cahaya bintang menjadi inframerah yang tak kasat mata!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan steps forward to the balcony edge again, smiling warmly at the camera with confident, sparkling eyes. Behind him, the dark space glows subtly with majestic nebulas and distant star clusters. He winks and raises an index finger in conclusion. Beautiful cinematic anime depth of field, purple ambient backlighting.",
+      "subtitle": "Kegelapan malam adalah bukti bahwa alam semesta kita terus berkembang. Menakjubkan, kan?"
+    }
+  ]
+}
