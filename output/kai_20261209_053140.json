@@ -1,0 +1,52 @@
+{
+  "title": "Kenapa Kita Kaget Seolah Jatuh Saat Mau Tidur?",
+  "description": "Pernahkah kamu tiba-tiba tersentak kaget saat hampir tertidur lelap? Bersama Kai si Ilmuwan, kita ungkap rahasia sains di balik fenomena Hypnic Jerk!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#animasi",
+    "#faktamenarik",
+    "#hypnicjerk"
+  ],
+  "topic": "Fenomena Sentakan Hipnik (Hypnic Jerk) pada Tubuh Manusia",
+  "narration": "Pernahkah kamu baru saja terlelap, tapi tiba-tiba tersentak kaget seolah jatuh dari tebing tinggi? Tenang, ini bukan mistis! Di dunia sains, fenomena aneh ini dinamakan sentakan hipnik atau hypnic jerk. Saat masuk fase tidur, ototmu rileks sangat cepat. Otak yang kelelahan keliru mengira tubuhmu sedang jatuh bebas! Seketika, otak mengirim sinyal darurat kilat agar otot menahan diri, menciptakan sentakan mendadak. Itu tanda otakmu selalu siaga menjagamu! Kamu sendiri, seberapa sering mengalaminya?",
+  "fact_check_notes": [
+    "Sentakan hipnik (hypnic jerk atau hypnagogic jerk) adalah mioklonus involunter yang terjadi saat transisi dari sadar ke fase tidur (fase hipnagogik).",
+    "Teori neurologis utama menyatakan sentakan ini terjadi karena kegagalan koordinasi sementara saat sistem pengaktifan retikular menyerahkan kendali kepada ventrolateral preoptic nucleus, di mana relaksasi otot disalahartikan sistem saraf motorik sebagai hilangnya keseimbangan atau jatuh.",
+    "Fenomena ini umum dialami hingga 70% manusia dan tidak berbahaya, sering dipicu oleh kelelahan, stres, atau konsumsi kafein."
+  ],
+  "character": "Kai si Ilmuwan: A young male anime scientist, black hair, white laboratory coat, purple accents, curious eyes, intelligent and friendly personality. Keep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vertical 9:16 format. Kai si Ilmuwan with neat black hair, intelligent curious eyes, wearing a crisp white lab coat with purple trim and accents. Kai stands inside a surreal, dreamlike cosmic bedroom where the floor fades into an infinite glowing dark abyss. Kai looks directly at the camera with an intriguing expression, pointing down toward the surreal void with soft luminescent particles floating around.",
+      "subtitle": "Pernahkah kamu baru saja terlelap, tapi tiba-tiba tersentak kaget seolah jatuh dari tebing tinggi?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vertical 9:16 format. Kai si Ilmuwan in his high-tech anime laboratory. He smiles warmly and friendly, holding up a translucent holographic 3D model of a glowing human brain. Bioluminescent purple and cyan neural pathways pulse gracefully. Kai's lab coat with purple accents and black hair are rendered in crisp, clean anime lines with soft ambient laboratory lighting.",
+      "subtitle": "Tenang, ini bukan mistis! Di dunia sains, fenomena aneh ini dinamakan sentakan hipnik atau hypnic jerk."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vertical 9:16 format. Dynamic split visual: on one side, an anime silhouette peacefully lying in bed surrounded by soft blue calming aura as muscles relax; on the other side, Kai si Ilmuwan observing glowing holographic data monitors displaying neuro-signals in yellow and purple. Kai displays an analytical, curious expression as a warning graphic flashes.",
+      "subtitle": "Saat masuk fase tidur, ototmu rileks sangat cepat. Otak yang kelelahan keliru mengira tubuhmu sedang jatuh bebas!"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vertical 9:16 format. High-intensity dramatic anime action shot. Electric purple synaptic lightning flashes across the frame as an anime figure violently twitches upright from bed in shock. Kai si Ilmuwan stands in the foreground, gesturing dramatically toward the electrical spark reaction, explaining the reflexive neural impulse with dynamic lighting reflections on his white coat and purple collar.",
+      "subtitle": "Seketika, otak mengirim sinyal darurat kilat agar otot menahan diri, menciptakan sentakan mendadak."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vertical 9:16 format. Warm and reassuring anime atmosphere. Kai si Ilmuwan stands comfortably, black hair gently swaying, wearing his signature white lab coat with purple accents. He smiles pleasantly with bright, friendly eyes, gesturing toward the viewer with an open hand. In the background, modern holographic chalkboards display playful question marks and brain icons.",
+      "subtitle": "Itu tanda otakmu selalu siaga menjagamu! Kamu sendiri, seberapa sering mengalaminya?"
+    }
+  ]
+}
