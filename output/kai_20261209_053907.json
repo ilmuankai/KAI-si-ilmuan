@@ -1,0 +1,53 @@
+{
+  "title": "Bumi Berputar 1.600 Km/Jam, Kenapa Kita Tidak Pusing?",
+  "description": "Tahukah kamu bahwa saat ini kita sedang berputar dengan kecepatan luar biasa menembus ruang angkasa? Bersama Kai si Ilmuwan, cari tahu alasan ilmiah kenapa tubuh kita tidak merasakan putaran dahsyat Bumi!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#bumi",
+    "#fisika",
+    "#kaisilmuwan"
+  ],
+  "topic": "Kecepatan Rotasi Bumi dan Hukum Inersia",
+  "narration": "Detik ini juga, kamu sedang melesat berputar bersama Bumi dengan kecepatan sekitar seribu enam ratus kilometer per jam! Tapi anehnya, kenapa kopi di mejamu tidak tumpah dan kepalamu tidak pusing sama sekali? Jawabannya ada pada kecepatan konstan. Sama seperti saat kamu duduk tenang di dalam pesawat super cepat yang terbang stabil, tubuhmu tidak mendeteksi kecepatan, melainkan perubahan kecepatan atau percepatan. Selain itu, seluruh atmosfer udara di Bumi juga berputar bersama kita dengan kecepatan yang persis sama, sehingga tidak ada angin raksasa yang menabrak wajahmu. Kita baru akan terlempar dahsyat jika Bumi mendadak mengerem secara tiba-tiba! Jadi, nikmati perjalanan kosmikmu yang tenang ini, dan tetaplah penasaran bersama Kai!",
+  "fact_check_notes": [
+    "Kecepatan rotasi Bumi di ekuator adalah sekitar 1.670 km/jam (sekitar 460 meter per detik).",
+    "Manusia dan indra vestibular di telinga dalam mendeteksi percepatan (akselerasi) dan deselerasi, bukan kecepatan konstan berkat kerangka acuan inersial.",
+    "Atmosfer Bumi terikat oleh gravitasi dan ikut berotasi bersama permukaan planet.",
+    "Bumi berotasi pada kecepatan yang sangat stabil tanpa akselerasi mendadak dalam skala persepsi manusia."
+  ],
+  "character": "Kai si Ilmuwan: A young male anime scientist, black hair, white laboratory coat, purple accents, curious eyes, intelligent and friendly personality. Keep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan, a young male anime scientist with neat black hair and sharp curious eyes, wearing an open white lab coat with purple trim and accents over a casual shirt. Kai stands with a coffee cup in his hand, looking directly at the camera with a playful and intriguing expression. In the dramatic background, a glowing cosmic overlay visualizes the Earth rotating at hyper-speed with motion blur streaks, stars trailing behind.",
+      "subtitle": "Detik ini juga, kamu sedang berputar bersama Bumi secepat 1.600 km/jam! Kenapa kita tidak pusing?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan sits comfortably inside a futuristic luxury passenger airplane cabin, smiling warmly. He holds a clear glass of water on a tray table, completely still without ripples, illustrating zero disturbance. Outside the airplane window, clouds zoom by at high speed. A glowing purple vector diagram appears beside Kai, showing constant velocity arrows.",
+      "subtitle": "Kuncinya adalah kecepatan konstan! Tubuh kita hanya merasakan percepatan, bukan kecepatan tetap."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan stands on a lush green cliffside at sunset under a vast starry twilight sky. Kai extends both hands outwards, feeling the calm breeze with a soft, friendly smile. Translucent glowing blue-and-purple atmospheric layers wrap around the rotating planet model floating beside him, demonstrating that the atmosphere moves simultaneously with the land.",
+      "subtitle": "Atmosfer udara di sekitar kita juga ikut berputar bersama, jadi tidak ada terpaan angin badai."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style. Kai si Ilmuwan in his signature white lab coat with purple accents, standing in his high-tech holographic laboratory. Kai gestures dramatically towards a floating holographic simulation of a rotating sphere suddenly stopping, showing objects lunging forward, representing inertia. Dramatic lighting emphasizes the contrast between sudden deceleration and smooth rotational motion.",
+      "subtitle": "Kita baru akan terpental jika Bumi mendadak mengerem secara tiba-tiba!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vibrant and inspiring. Kai si Ilmuwan stands against a breathtaking panoramic view of the blue Earth floating in outer space, looking towards the viewer with an enthusiastic, encouraging smile. He winks slightly and adjusts his white lab coat collar with purple lining, extending an inviting hand gesture toward the infinite cosmos.",
+      "subtitle": "Nikmati perjalanan kosmikmu yang luar biasa ini, dan tetaplah penasaran bersama Kai!"
+    }
+  ]
+}
