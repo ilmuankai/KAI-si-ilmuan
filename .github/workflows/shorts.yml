@@ -1,4 +1,3 @@
-
 name: Kai Shorts Generator
 
 on:
@@ -24,6 +23,20 @@ jobs:
       - name: Install kebutuhan
         run: pip install -r requirements.txt
 
+      - name: Lewati modul voice cloning
+        run: |
+          python - <<'PY'
+          import sysconfig
+          from pathlib import Path
+
+          init_file = Path(sysconfig.get_paths()["purelib"]) / "arbotts" / "__init__.py"
+          content = init_file.read_text()
+          content = "\n".join(
+              line for line in content.splitlines()
+              if not line.startswith("from arbotts.clone import")
+          )
+          init_file.write_text(content + "\n")
+          PY
       - name: Jalankan generator
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -36,4 +49,3 @@ jobs:
           git add output/
           git diff --cached --quiet || git commit -m "Generate Shorts content"
           git push
-          
