@@ -1,4 +1,3 @@
-
 import os
 import json
 from pathlib import Path
@@ -69,7 +68,7 @@ def main():
             "categoryId": "27",
         },
         "status": {
-            "privacyStatus": "private",
+            "privacyStatus": "public",
             "selfDeclaredMadeForKids": False,
         },
     }
@@ -92,9 +91,8 @@ def main():
     print("UPLOAD BERHASIL!")
     print("Video ID:", response["id"])
     print("Judul:", title)
-    "privacyStatus": "public",
+    print("Status: PUBLIC")
 
 
 if __name__ == "__main__":
     main()
-  
