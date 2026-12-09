@@ -135,6 +135,21 @@ Make the first scene especially intriguing.
     print("Scenes:", len(story["scenes"]))
     print("Saved:", filename)
 
+    audio_file = output / f"kai_{timestamp}.wav"
+
+    print("Membuat suara Kai dengan Omar INT8...")
+
+    tts = ArboTTS(tier="omar-int8")
+
+    tts.speak(
+        text=story["narration"],
+        output_file=str(audio_file),
+        lang="id",
+        speed=0.85
+    )
+
+    print("Audio saved:", audio_file)
+
 
 if __name__ == "__main__":
     generate_story()
