@@ -1,0 +1,63 @@
+{
+  "title": "Berapa Lama Waktu yang Dibutuhkan Cahaya Matahari untuk Sampai ke Bumi?",
+  "description": "Cahaya matahari yang menyinari kita ternyata tidak tercipta seketika, melainkan membutuhkan perjalanan luar biasa melintasi ruang angkasa. Apakah kamu tahu berapa lama waktu yang dibutuhkan cahaya untuk sampai ke Bumi? Ceritakan pendapatmu di kolom komentar ya!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#astronomi",
+    "#tatasurya",
+    "#edukasi"
+  ],
+  "tags": [
+    "kecepatan cahaya",
+    "cahaya matahari ke bumi",
+    "fakta astronomi",
+    "tata surya kita",
+    "sains luar angkasa",
+    "alam semesta",
+    "edukasi sains",
+    "kai si ilmuwan",
+    "fakta unik sains",
+    "astronomi pemula"
+  ],
+  "topic": "Waktu perjalanan cahaya Matahari ke Bumi",
+  "narration": "Tahukah kamu, cahaya matahari yang menghangatkan kulitmu saat ini sebenarnya sudah meninggalkan permukaannya sejak delapan menit yang lalu? Ya, matahari berjarak sekitar 150 juta kilometer dari Bumi. Karena cahaya bergerak dengan kecepatan tertinggi di alam semesta, yaitu sekitar 300.000 kilometer per detik, ia butuh waktu sekitar 8 menit 20 detik untuk menempuh jarak kosmik tersebut. Itu berarti, jika matahari tiba-tiba padam saat ini, kita di Bumi baru akan menyadarinya delapan menit kemudian! Luar biasa bukan? Sains di alam semesta selalu menyimpan rahasia menakjubkan.",
+  "fact_check_notes": [
+    "Jarak rata-rata Bumi ke Matahari adalah sekitar 149,6 juta kilometer.",
+    "Kecepatan cahaya di ruang vakum adalah sekitar 299.792 km/detik.",
+    "Waktu tempuh cahaya dari Matahari ke Bumi secara matematis adalah sekitar 8 menit 20 detik."
+  ],
+  "character": "\nKai si Ilmuwan:\nA young male anime scientist, black hair,\nwhite laboratory coat, purple accents,\ncurious eyes, intelligent and friendly personality.\nKeep his appearance consistent in every scene.\n",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Original anime cinematic style. Kai si Ilmuwan with black hair, wearing a white laboratory coat with purple accents, stands in a modern futuristic observatory with curious eyes, pointing up at a glowing digital projection of the Sun in a dark starry room.",
+      "subtitle": "Tahukah kamu, cahaya matahari di kulitmu sudah meninggalkan permukaannya sejak delapan menit lalu?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Original anime cinematic style. Close-up of Kai si Ilmuwan smiling intelligently, holding a glowing holographic model of the Solar System showing the vast distance between Earth and the Sun in deep space.",
+      "subtitle": "Matahari berjarak sekitar 150 juta kilometer dari planet Bumi kita tercinta."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Original anime cinematic style. Kai si Ilmuwan watches with fascinated eyes as a beam of golden light races rapidly through a grid representing space, symbolizing the speed of light at 300.000 kilometers per second.",
+      "subtitle": "Karena kecepatan cahaya sangat tinggi, ia butuh 8 menit 20 detik menempuh jarak itu."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Original anime cinematic style. Kai si Ilmuwan stands thoughtfully with his hand on his chin, looking at a simulated screen where the Sun dims momentarily, illustrating the time delay of light propagation.",
+      "subtitle": "Jika matahari tiba-tiba padam, kita baru akan menyadarinya delapan menit kemudian."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Original anime cinematic style. Kai si Ilmuwan gives a friendly, confident thumbs up with a warm smile, while a soft purple-accented sci-fi UI floats beside him displaying cosmic equations.",
+      "subtitle": "Luar biasa bukan? Sains di alam semesta selalu menyimpan rahasia menakjubkan!"
+    }
+  ]
+}
