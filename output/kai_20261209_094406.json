@@ -1,0 +1,52 @@
+{
+  "title": "Kenapa Jarimu Berkerut Saat Mandi? Bukan Karena Meresap Air!",
+  "description": "Pernahkah kamu penasaran kenapa jari tangan dan kaki berkerut saat lama berendam? Ternyata bukan karena kulitmu menyerap air seperti spons! Simak rahasia evolusi tubuh manusia bersama Kai si Ilmuwan.",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktamenarik",
+    "#edukasi",
+    "#kaisilmuwan"
+  ],
+  "topic": "Penyebab adaptif jari berkerut saat terendam air",
+  "narration": "Pernahkah kamu sadar jari-jarimu berkerut setelah lama terkena air? Banyak yang mengira kulit kita menyerap air layaknya spons. Tapi bukti medis mengejutkan: jika saraf di jarimu terputus, kulit tidak akan pernah berkerut! Ya, fenomena ini dikendalikan aktif oleh sistem saraf otonom kita melalui penyempitan pembuluh darah. Kerutan ini sengaja dibentuk mirip alur ban mobil hujan, agar cengkeraman tanganmu tetap kuat di dalam air. Tubuh kita benar-benar mesin biologis yang luar biasa!",
+  "fact_check_notes": [
+    "Kerutan pada jari saat terendam air bukan disebabkan oleh osmosis atau penyerapan air pasif, melainkan proses aktif sistem saraf otonom.",
+    "Pasien dengan kerusakan saraf perifer (seperti saraf medianus) tidak mengalami fenomena kerutan saat direndam air.",
+    "Mekanisme biologisnya adalah vasokonstriksi (penyempitan pembuluh darah kecil) di bawah kulit yang menarik lapisan epidermis ke dalam.",
+    "Penelitian menunjukkan fungsi adaptif kerutan adalah meningkatkan traksi dan drainase air, serupa dengan tapak ban mobil saat jalanan basah."
+  ],
+  "character": "Kai si Ilmuwan: A young male anime scientist, black hair, white laboratory coat, purple accents, curious eyes, intelligent and friendly personality. Keep his appearance consistent in every scene.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime style, vertical 9:16 composition. Kai si Ilmuwan, a young male anime scientist with messy black hair, wearing a crisp white laboratory coat with purple accents and trim, looks curiously through a glowing purple magnifying glass at his own wrinkled fingertips. Droplets of clear water sparkle in soft, cinematic laboratory lighting with floating bokeh particles.",
+      "subtitle": "Pernahkah kamu sadar jarimu berkerut setelah lama terkena air?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Anime aesthetic, vertical 9:16. Kai stands in front of a futuristic holographic display. He gently holds his chin in thought, smiling with friendly confidence. Behind him, a translucent blue and purple 3D hologram of a human hand reveals glowing nerve pathways, contrasting a normal finger with one where nerve signals are blocked.",
+      "subtitle": "Bukan menyerap air! Jika saraf jari terputus, kulit takkan berkerut sama sekali."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Dynamic anime science scene, vertical 9:16. Close-up on Kai pointing upward with an excited, intelligent expression. In the background, an artistic micro-cross-section schematic shows subcutaneous blood vessels constricting (vasoconstriction), creating subtle valleys on the outer skin surface with luminous purple energy flows.",
+      "subtitle": "Ini kerja aktif sistem saraf otonom yang menyempitkan pembuluh darah kulit."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic anime action frame, vertical 9:16. Split visual showing Kai's hand underwater effortlessly gripping a smooth, wet stone with hydro-tread water drainage lines, juxtaposed with an anime diagram of a high-performance rain tire channeling water droplets away.",
+      "subtitle": "Kerutan ini mirip alur ban mobil, agar tanganmu bisa mencengkeram kuat di air!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Warm, inspiring anime ending frame, vertical 9:16. Kai si Ilmuwan adjustments his white lab coat with purple trim, smiling warmly directly at the camera with bright, curious eyes, making a friendly thumbs-up. Modern anime science lab background with gentle sunset light filtering through high windows.",
+      "subtitle": "Tubuh kita sungguh mesin biologis yang cerdas! Tetaplah penasaran!"
+    }
+  ]
+}
