@@ -92,7 +92,7 @@ def main():
     print("UPLOAD BERHASIL!")
     print("Video ID:", response["id"])
     print("Judul:", title)
-    print("Status: PRIVATE")
+    "privacyStatus": "public",
 
 
 if __name__ == "__main__":
