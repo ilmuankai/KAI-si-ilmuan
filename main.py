@@ -23,12 +23,6 @@ FALLBACK_MODEL = os.getenv(
 RETRY_DELAYS = [15, 30, 60, 120]
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 
-# PENTING:
-# Letakkan gambar Kai asli di repository dengan nama:
-# assets/kai_reference.png
-# Versi percobaan ini belum mengirim gambar tersebut sebagai input
-# image-to-image ke FLUX. Gambar itu hanya disimpan sebagai patokan
-# untuk tahap integrasi model referensi berikutnya.
 CHARACTER = """
 Kai si Ilmuwan:
 A young male anime scientist, black hair, same recognizable face,
@@ -43,18 +37,41 @@ VIDEO_HEIGHT = 1920
 FPS = 25
 VIDEO_DURATION = 45
 
-# Tiga pose gambar per adegan: awal, tengah, akhir.
-# Total 15 gambar per video, bukan 1.125 gambar.
-POSES = [
-    ("opening", "starting pose of the action, clear readable composition"),
-    ("middle", "mid-action pose, visibly different body and hand position"),
-    ("ending", "ending pose of the action, natural continuation of the movement"),
+# Total 8 keyframes for the whole video:
+# two images for scenes 1-3, then one image for scenes 4-5.
+# This is 8 images per video, NOT 8 images per scene.
+KEYFRAMES = [
+    (1, "opening", "beginning of the action, clear readable composition"),
+    (1, "ending", "later moment of the same action, visibly changed pose"),
+    (2, "opening", "beginning of the scene action, clear readable composition"),
+    (2, "ending", "later moment of the same action, visibly changed pose"),
+    (3, "opening", "beginning of the scene action, clear readable composition"),
+    (3, "ending", "later moment of the same action, visibly changed pose"),
+    (4, "key", "the most expressive and informative moment of the scene"),
+    (5, "key", "the final memorable moment of the story"),
 ]
 
-# Durasi klip gambar diatur agar setelah crossfade totalnya tepat 45 detik.
+TOTAL_IMAGES = len(KEYFRAMES)
 FADE = 0.25
-TOTAL_IMAGES = 5 * len(POSES)
-CLIP_DURATION = (VIDEO_DURATION + (TOTAL_IMAGES - 1) * FADE) / TOTAL_IMAGES
+CLIP_DURATION = (
+    VIDEO_DURATION + (TOTAL_IMAGES - 1) * FADE
+) / TOTAL_IMAGES
+
+OUTPUT_DIR = Path("output")
+IMAGE_DIR = OUTPUT_DIR / "images"
+VIDEO_DIR = OUTPUT_DIR / "videos"
+
+
+def timestamp_for_video(index):
+    """
+    GitHub reruns keep the same GITHUB_RUN_ID, so each batch slot
+    reuses its original filename and can resume without duplicating work.
+    """
+    run_id = os.getenv("GITHUB_RUN_ID")
+    if run_id:
+        return f"{run_id}_{index:02d}"
+
+    return datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f")
 
 
 def generate_with_retry(client, model_name, prompt):
@@ -92,7 +109,29 @@ def generate_with_retry(client, model_name, prompt):
     return None
 
 
-def generate_story():
+def load_existing_story(timestamp):
+    story_file = OUTPUT_DIR / f"kai_{timestamp}.json"
+    if not story_file.exists():
+        return None
+
+    try:
+        story = json.loads(story_file.read_text(encoding="utf-8"))
+        if isinstance(story, dict) and len(story.get("scenes", [])) == 5:
+            print("Story sudah ada, melanjutkan batch:", story_file)
+            return story
+    except (json.JSONDecodeError, OSError):
+        pass
+
+    return None
+
+
+def generate_story(timestamp):
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    existing_story = load_existing_story(timestamp)
+    if existing_story is not None:
+        return existing_story, timestamp
+
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY belum dipasang!")
@@ -144,7 +183,7 @@ VIDEO FORMAT:
 - Suitable for YouTube Shorts.
 
 For each visual_prompt, describe a clear physical action that can be
-shown in three consecutive poses. Avoid vague abstract actions.
+shown in consecutive keyframes. Avoid vague abstract actions.
 Return ONLY valid JSON:
 
 {{
@@ -190,7 +229,10 @@ Make the first scene especially intriguing.
 
     story = json.loads(raw)
 
-    required = ["title", "description", "hashtags", "topic", "narration", "scenes"]
+    required = [
+        "title", "description", "hashtags",
+        "topic", "narration", "scenes"
+    ]
     for field in required:
         if field not in story:
             raise ValueError(f"Missing field: {field}")
@@ -205,12 +247,8 @@ Make the first scene especially intriguing.
         if str(tag).strip()
     ][:15]
 
-    output = Path("output")
-    output.mkdir(exist_ok=True)
-
-    timestamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-    filename = output / f"kai_{timestamp}.json"
-    filename.write_text(
+    story_file = OUTPUT_DIR / f"kai_{timestamp}.json"
+    story_file.write_text(
         json.dumps(story, ensure_ascii=False, indent=2),
         encoding="utf-8"
     )
@@ -220,9 +258,12 @@ Make the first scene especially intriguing.
 
 
 def generate_audio(story, timestamp):
-    audio_file = Path("output") / f"kai_{timestamp}.wav"
-    print("Membuat suara Kai dengan Omar INT8...")
+    audio_file = OUTPUT_DIR / f"kai_{timestamp}.wav"
+    if audio_file.exists() and audio_file.stat().st_size > 0:
+        print("Audio sudah ada, dilewati:", audio_file)
+        return
 
+    print("Membuat suara Kai dengan Omar INT8...")
     tts = ArboTTS(tier="omar-int8")
     tts.speak(
         text=story["narration"],
@@ -230,7 +271,20 @@ def generate_audio(story, timestamp):
         lang="id",
         speed=0.85
     )
+
+    if not audio_file.exists() or audio_file.stat().st_size == 0:
+        raise RuntimeError("ArboTTS tidak menghasilkan file audio!")
+
     print("Audio saved:", audio_file)
+
+
+def find_existing_image(image_dir, timestamp, scene_number, keyframe_name):
+    stem = f"kai_{timestamp}_scene_{scene_number}_{keyframe_name}"
+    for extension in ("png", "jpg", "jpeg"):
+        candidate = image_dir / f"{stem}.{extension}"
+        if candidate.exists() and candidate.stat().st_size > 0:
+            return candidate
+    return None
 
 
 def generate_images(story, timestamp):
@@ -240,8 +294,7 @@ def generate_images(story, timestamp):
     if not account_id or not api_token:
         raise RuntimeError("Cloudflare secrets belum lengkap!")
 
-    image_dir = Path("output") / "images"
-    image_dir.mkdir(parents=True, exist_ok=True)
+    IMAGE_DIR.mkdir(parents=True, exist_ok=True)
 
     endpoint = (
         "https://api.cloudflare.com/client/v4/accounts/"
@@ -249,11 +302,29 @@ def generate_images(story, timestamp):
         + "/ai/run/@cf/black-forest-labs/flux-1-schnell"
     )
 
-    for scene in story["scenes"]:
-        number = int(scene["scene_number"])
+    scene_lookup = {
+        int(scene["scene_number"]): scene
+        for scene in story["scenes"]
+    }
 
-        for pose_name, pose_description in POSES:
-            full_prompt = f"""
+    for image_index, (scene_number, keyframe_name, pose_description) in enumerate(
+        KEYFRAMES, start=1
+    ):
+        existing_image = find_existing_image(
+            IMAGE_DIR, timestamp, scene_number, keyframe_name
+        )
+        if existing_image:
+            print(
+                f"Gambar {image_index}/{TOTAL_IMAGES} sudah ada, "
+                f"dilewati: {existing_image.name}"
+            )
+            continue
+
+        scene = scene_lookup.get(scene_number)
+        if scene is None:
+            raise ValueError(f"Adegan {scene_number} tidak ditemukan!")
+
+        full_prompt = f"""
 Create one cinematic anime keyframe for a vertical educational video.
 
 CHARACTER IDENTITY:
@@ -262,7 +333,7 @@ CHARACTER IDENTITY:
 ACTION / SCENE:
 {scene["visual_prompt"]}
 
-POSE IN THIS ACTION:
+MOMENT IN THE SCENE:
 {pose_description}
 
 CONSISTENCY RULES:
@@ -272,102 +343,97 @@ CONSISTENCY RULES:
 - Same body proportions and original anime art style.
 - Do not add another main character.
 - Do not redesign, age, or change Kai.
-- Show a clear pose that differs from the other keyframes.
+- Show a clear, expressive pose.
 - Keep the camera angle and environment coherent where possible.
 - No text, subtitles, logo or watermark.
 - Portrait 9:16 composition.
 """
-            payload = json.dumps({
-                "prompt": full_prompt[:2048],
-                "steps": 4
-            }).encode("utf-8")
 
-            request = urllib.request.Request(
-                endpoint,
-                data=payload,
-                headers={
-                    "Authorization": f"Bearer {api_token}",
-                    "Content-Type": "application/json"
-                },
-                method="POST"
+        payload = json.dumps({
+            "prompt": full_prompt[:2048],
+            "steps": 4
+        }).encode("utf-8")
+
+        request = urllib.request.Request(
+            endpoint,
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {api_token}",
+                "Content-Type": "application/json"
+            },
+            method="POST"
+        )
+
+        print(
+            f"Membuat gambar {image_index}/{TOTAL_IMAGES}: "
+            f"adegan {scene_number}, {keyframe_name}..."
+        )
+
+        try:
+            with urllib.request.urlopen(request, timeout=180) as response:
+                result = json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as error:
+            detail = error.read().decode("utf-8", errors="replace")
+            raise RuntimeError(
+                f"Cloudflare HTTP {error.code}: {detail[:1000]}"
             )
 
-            print(
-                f"Membuat gambar adegan {number}/5 "
-                f"pose {pose_name}..."
+        if not result.get("success", False):
+            raise RuntimeError(
+                f"Cloudflare error: {result.get('errors', result)}"
             )
 
-            try:
-                with urllib.request.urlopen(request, timeout=180) as response:
-                    result = json.loads(response.read().decode("utf-8"))
-            except urllib.error.HTTPError as error:
-                detail = error.read().decode("utf-8", errors="replace")
-                raise RuntimeError(
-                    f"Cloudflare HTTP {error.code}: {detail[:1000]}"
-                )
+        image_data = result.get("result", {})
+        if isinstance(image_data, dict):
+            image_data = image_data.get("image")
 
-            if not result.get("success", False):
-                raise RuntimeError(
-                    f"Cloudflare error: {result.get('errors', result)}"
-                )
+        if not image_data:
+            raise RuntimeError("Data gambar tidak ditemukan!")
 
-            image_data = result.get("result", {})
-            if isinstance(image_data, dict):
-                image_data = image_data.get("image")
+        image_bytes = base64.b64decode(image_data)
 
-            if not image_data:
-                raise RuntimeError("Data gambar tidak ditemukan!")
+        if image_bytes.startswith(b"\x89PNG"):
+            extension = "png"
+        elif image_bytes.startswith(b"\xff\xd8"):
+            extension = "jpg"
+        else:
+            raise RuntimeError("Format gambar tidak dikenali!")
 
-            image_bytes = base64.b64decode(image_data)
+        image_file = IMAGE_DIR / (
+            f"kai_{timestamp}_scene_{scene_number}_{keyframe_name}.{extension}"
+        )
+        image_file.write_bytes(image_bytes)
+        print("Gambar tersimpan:", image_file)
 
-            if image_bytes.startswith(b"\x89PNG"):
-                extension = "png"
-            elif image_bytes.startswith(b"\xff\xd8"):
-                extension = "jpg"
-            else:
-                raise RuntimeError("Format gambar tidak dikenali!")
-
-            image_file = image_dir / (
-                f"kai_{timestamp}_scene_{number}_{pose_name}.{extension}"
-            )
-            image_file.write_bytes(image_bytes)
-            print("Gambar tersimpan:", image_file)
-
-    print(f"SELESAI: {TOTAL_IMAGES} gambar keyframe dibuat.")
+    print(f"SELESAI: {TOTAL_IMAGES} gambar keyframe tersedia.")
 
 
 def create_video(story, timestamp):
-    video_dir = Path("output") / "videos"
-    video_dir.mkdir(parents=True, exist_ok=True)
+    VIDEO_DIR.mkdir(parents=True, exist_ok=True)
+    output_file = VIDEO_DIR / f"kai_{timestamp}.mp4"
 
-    image_dir = Path("output") / "images"
+    if output_file.exists() and output_file.stat().st_size > 0:
+        print("Video sudah ada, dilewati:", output_file)
+        return
+
     image_files = []
-
-    for scene in story["scenes"]:
-        number = int(scene["scene_number"])
-        for pose_name, _ in POSES:
-            png = image_dir / (
-                f"kai_{timestamp}_scene_{number}_{pose_name}.png"
+    for scene_number, keyframe_name, _ in KEYFRAMES:
+        image_file = find_existing_image(
+            IMAGE_DIR, timestamp, scene_number, keyframe_name
+        )
+        if image_file is None:
+            raise FileNotFoundError(
+                f"Gambar tidak ditemukan: adegan {scene_number}, {keyframe_name}"
             )
-            jpg = image_dir / (
-                f"kai_{timestamp}_scene_{number}_{pose_name}.jpg"
-            )
-
-            if png.exists():
-                image_files.append(png)
-            elif jpg.exists():
-                image_files.append(jpg)
-            else:
-                raise FileNotFoundError(
-                    f"Keyframe tidak ditemukan: adegan {number}, {pose_name}"
-                )
+        image_files.append(image_file)
 
     if len(image_files) != TOTAL_IMAGES:
         raise RuntimeError(
-            f"Seharusnya ada {TOTAL_IMAGES} gambar, ditemukan {len(image_files)}."
+            f"Seharusnya ada {TOTAL_IMAGES} gambar, "
+            f"ditemukan {len(image_files)}."
         )
 
-    audio_file = Path("output") / f"kai_{timestamp}.wav"
+    audio_file = OUTPUT_DIR / f"kai_{timestamp}.wav"
     if not audio_file.exists():
         raise FileNotFoundError("File audio tidak ditemukan!")
 
@@ -383,9 +449,9 @@ def create_video(story, timestamp):
     command.extend(["-i", str(audio_file)])
 
     filters = []
+    frames_per_clip = int(round(CLIP_DURATION * FPS))
+
     for index in range(TOTAL_IMAGES):
-        # Gerakan kamera ringan pada tiap keyframe.
-        # Perubahan pose berasal dari 3 gambar berbeda per adegan.
         zoom_expression = (
             "min(1.0+0.0007*on,1.06)"
             if index % 2 == 0
@@ -401,7 +467,7 @@ def create_video(story, timestamp):
             f"z='{zoom_expression}':"
             "x='iw/2-(iw/zoom/2)':"
             "y='ih/2-(ih/zoom/2)':"
-            f"d={int(round(CLIP_DURATION * FPS))}:"
+            f"d={frames_per_clip}:"
             f"s={VIDEO_WIDTH}x{VIDEO_HEIGHT}:"
             f"fps={FPS},"
             "setsar=1,format=yuv420p,"
@@ -429,7 +495,6 @@ def create_video(story, timestamp):
         "asetpts=PTS-STARTPTS[aout]"
     )
 
-    output_file = video_dir / f"kai_{timestamp}.mp4"
     command.extend([
         "-filter_complex", ";".join(filters),
         "-map", "[vout]",
@@ -446,16 +511,41 @@ def create_video(story, timestamp):
         str(output_file)
     ])
 
-    print("Merangkai video keyframe dengan transisi pose...")
+    print("Merangkai video dari 8 keyframe dengan transisi pose...")
     print(f"Target: {VIDEO_DURATION}s, {FPS} FPS, {TOTAL_IMAGES} keyframe.")
     subprocess.run(command, check=True)
+
+    if not output_file.exists() or output_file.stat().st_size == 0:
+        raise RuntimeError("FFmpeg tidak menghasilkan video!")
 
     print("VIDEO BERHASIL DIBUAT!")
     print("Lokasi:", output_file)
 
 
-if __name__ == "__main__":
-    story, timestamp = generate_story()
+def generate_one_video(index):
+    timestamp = timestamp_for_video(index)
+    print("\n" + "=" * 60)
+    print(f"MEMPROSES VIDEO BATCH {index}")
+    print("ID:", timestamp)
+    print("=" * 60)
+
+    story, timestamp = generate_story(timestamp)
     generate_audio(story, timestamp)
     generate_images(story, timestamp)
     create_video(story, timestamp)
+
+
+if __name__ == "__main__":
+    try:
+        videos_per_run = int(os.getenv("VIDEOS_PER_RUN", "1"))
+    except ValueError:
+        raise RuntimeError("VIDEOS_PER_RUN harus berupa angka!")
+
+    if videos_per_run < 1 or videos_per_run > 16:
+        raise RuntimeError("VIDEOS_PER_RUN harus antara 1 sampai 16.")
+
+    print(f"Target batch: {videos_per_run} video.")
+    for video_index in range(1, videos_per_run + 1):
+        generate_one_video(video_index)
+
+    print("\nSEMUA VIDEO DALAM BATCH SELESAI.")
