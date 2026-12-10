@@ -1,0 +1,62 @@
+{
+  "title": "Berapa Detik Bertahan di Luar Angkasa Tanpa Baju Astronot?",
+  "description": "Banyak film fiksi ilmiah memperlihatkan tubuh manusia langsung meledak di ruang hampa udara, padahal sains membuktikan tubuh kita memiliki ketahanan luar biasa. Berapa lama sebenarnya manusia bisa tetap sadar tanpa perlindungan di luar angkasa?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#luarangkasa",
+    "#edukasi"
+  ],
+  "tags": [
+    "luar angkasa",
+    "baju astronot",
+    "fakta sains",
+    "edukasi animasi",
+    "ruang hampa",
+    "astronomi",
+    "sains populer",
+    "tubuh manusia",
+    "kai si ilmuwan",
+    "survival sains"
+  ],
+  "topic": "Ketahanan tubuh manusia di ruang hampa udara tanpa pakaian antariksa",
+  "narration": "Film fiksi ilmiah sering menampilkan tubuh manusia meledak seketika di luar angkasa. Tapi apakah itu benar? Nyatanya, kulit dan pembuluh darah kita sangat elastis dan kedap udara, menjaga organ dalam tetap utuh. Namun, ketiadaan tekanan membuat paru-paru berbalik menyedot keluar oksigen dari darah secara kilat. Dalam sepuluh hingga lima belas detik saja, otak kekurangan oksigen dan kamu akan pingsan. Menariknya, jika diselamatkan ke ruang bertekanan dalam kurun waktu sembilan puluh detik, tubuh masih bisa pulih total. Luar angkasa memang mematikan, tetapi tubuh kita jauh lebih tangguh dari dugaan!",
+  "fact_check_notes": [
+    "Tubuh manusia tidak meledak di ruang hampa karena elastisitas kulit dan kekuatan dinding pembuluh darah menjaga tekanan cairan internal (efek ebullism hanya terjadi pada cairan terbuka seperti air liur dan air mata).",
+    "Hilangnya kesadaran terjadi dalam rentang 10 hingga 15 detik karena deoksigenasi cepat pada sirkulasi paru-ke-otak akibat gradien tekanan.",
+    "Berdasarkan uji coba dekompresi darurat hewan dan kecelakaan ruang vakum NASA tahun 1965 (kasus Jim LeBlanc), pemulihan penuh dapat dicapai jika re-presurisasi dilakukan dalam waktu kurang dari 90 detik sebelum kerusakan sirkulasi fatal terjadi."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair, same recognizable face,\nsame eye shape, white laboratory coat with purple accents,\nsame body proportions and original anime art style.\nFriendly, curious, intelligent expression.\nDo not redesign Kai or create a different character.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Pose 1: Kai berdiri di ruang observatorium sambil memegang buku komik fiksi ilmiah bergambar astronot meledak dengan senyum skeptis. Pose 2: Kai menutup buku komik dengan tegas lalu mengacungkan jari telunjuknya ke arah kamera dengan tatapan cerdas. Pose 3: Kai mengibaskan tangannya ke samping, memunculkan proyeksi holografik realistis dari ruang hampa antariksa di sekelilingnya.",
+      "subtitle": "Film fiksi ilmiah sering menampilkan tubuh meledak di luar angkasa. Benarkah demikian?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Pose 1: Kai berdiri di sebelah model anatomi holografik jaringan kulit manusia yang bercahaya biru-ungu. Pose 2: Kai menekan kedua telapak tangannya ke jaringan hologram tersebut, menunjukkan sifat elastisitas kulit yang membal tanpa robek. Pose 3: Kai mengangkat satu tangan sambil membentuk gestur angka nol untuk menegaskan bahwa tubuh tidak akan meletus.",
+      "subtitle": "Faktanya, kulit dan jaringan tubuh kita sangat elastis, menjaga organ dalam tidak meledak."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Pose 1: Kai menggeser jam hitung mundur digital holografik yang berhenti di angka 15 detik. Pose 2: Kai memegang dadanya sendiri sambil memiringkan kepala, memperagakan efek oksigen yang tersedot keluar secara drastis dari paru-paru. Pose 3: Kai menunjuk ke arah indikator otak holografik yang berkedip merah peringatan penurunan kesadaran.",
+      "subtitle": "Namun tanpa tekanan, oksigen tersedot keluar dan kamu pingsan dalam 10 hingga 15 detik."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Pose 1: Kai dengan sigap mengetik koordinat darurat pada konsol panel udara bertekanan virtual. Pose 2: Kai menarik tuas katup udara digital, memicu aliran kabut oksigen penyelamat ke arah simulator siluet manusia. Pose 3: Kai memeriksa layar monitor vital yang menunjukkan grafik detak jantung kembali stabil di batas waktu 90 detik.",
+      "subtitle": "Jika diselamatkan ke ruangan bertekanan sebelum 90 detik, manusia masih bisa pulih total!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Pose 1: Kai merapikan kerah jas lab putih beraksen ungunya sambil tersenyum bangga ke arah kamera. Pose 2: Kai menyandarkan tangan di dagu dengan tatapan penuh rasa ingin tahu ke langit-langit laboratorium. Pose 3: Kai mengacungkan jempol mantap di depan dada dengan ekspresi ceria dan bersahabat.",
+      "subtitle": "Luar angkasa memang ekstrem, tapi tubuh kita ternyata jauh lebih tangguh dari dugaan!"
+    }
+  ]
+}
