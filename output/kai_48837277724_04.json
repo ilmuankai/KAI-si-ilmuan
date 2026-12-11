@@ -1,0 +1,63 @@
+{
+  "title": "Kenapa Kita Tidak Terpental Padahal Bumi Berputar 1.600 km/jam?",
+  "description": "Tanpa disadari, detik ini juga kamu sedang melesat dengan kecepatan ribuan kilometer per jam bersama planet ini. Fisika sederhana menjelaskan mengapa segalanya tetap terasa diam dan tenang. Pernahkah kamu membayangkan apa yang terjadi jika Bumi tiba-tiba mengerem mendadak?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#rotasibumi",
+    "#edukasi",
+    "#fisika"
+  ],
+  "tags": [
+    "rotasi bumi",
+    "kenapa tidak terasa bumi berputar",
+    "kecepatan rotasi bumi",
+    "hukum inersia",
+    "fakta sains",
+    "sains populer indonesia",
+    "edukasi sains shorts",
+    "kai si ilmuwan",
+    "fisika seru",
+    "fenomena alam"
+  ],
+  "topic": "Alasan manusia tidak merasakan rotasi Bumi yang sangat cepat",
+  "narration": "Tahukah kamu, saat ini kamu sedang bergerak dengan kecepatan sekitar 1.670 kilometer per jam di khatulistiwa? Tapi kenapa kita tidak merasakannya sama sekali? Bayangkan kamu sedang duduk tenang di dalam kereta berkecepatan tinggi yang melaju di lintasan lurus tanpa guncangan. Ketika kamu menuangkan air ke dalam gelas, airnya jatuh lurus ke bawah, bukan? Itu karena kamu, udara di dalam gerbong, dan air bergerak bersamaan dengan kecepatan yang sama persis dan konstan! Bumi bekerja persis seperti kereta itu. Gravitasi mengikat atmosfer, gedung, dan tubuh kita untuk berputar bersama tanpa percepatan mendadak. Kita baru akan merasakan gerakannya jika Bumi tiba-tiba berhenti. Jadi, bersyukurlah laju Bumi selalu stabil!",
+  "fact_check_notes": [
+    "Kecepatan rotasi Bumi di khatulistiwa adalah sekitar 1.670 km/jam (460 m/s).",
+    "Tubuh manusia hanya peka terhadap akselerasi (perubahan kecepatan atau arah), bukan kecepatan konstan (Prinsip Relativitas Galilean / Hukum Kelembaman Newton).",
+    "Atmosfer dan objek di permukaan Bumi ikut berotasi karena gaya gravitasi dan momentum sudut yang stabil."
+  ],
+  "character": "\nKai si Ilmuwan:\nA young male anime scientist, black hair, same recognizable face,\nsame eye shape, white laboratory coat with purple accents,\nsame body proportions and original anime art style.\nFriendly, curious, intelligent expression.\nDo not redesign Kai or create a different character.\n",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Medium close-up anime shot of Kai leaning forward with an energetic, curious expression, tapping a floating digital holographic tachometer displaying '1.670 KM/JAM' inside his futuristic anime lab.",
+      "subtitle": "Tahukah kamu, saat ini kamu sedang melesat 1.670 km/jam, tapi sama sekali tidak merasakannya?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Cinematic side-profile shot of Kai sitting calmly inside a sleek anime bullet train cabin, holding a handheld scanner as scenery blurs smoothly past the window at extreme speed.",
+      "subtitle": "Bayangkan kamu duduk tenang di dalam kereta super cepat yang melaju mulus tanpa guncangan."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Close-up action shot of Kai's hands steadily pouring glowing blue liquid from an anime test tube into a glass beaker; the liquid stream falls perfectly straight without splashing sideways.",
+      "subtitle": "Saat menuang air di kereta, air jatuh lurus karena kamu, udara, dan air bergerak di kecepatan yang sama."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Wide anime shot of Kai standing in front of a giant glowing blue holographic globe, tracing his finger along orbital atmosphere lines with purple gravity vectors wrapping around the planet.",
+      "subtitle": "Bumi bekerja persis sama! Gravitasi mengikat atmosfer dan kita semua untuk berputar stabil bersama-sama."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Medium shot of Kai smiling warmly at the camera, raising one index finger knowingly, then giving a confident thumbs-up as gentle anime light glints across his laboratory coat.",
+      "subtitle": "Kita hanya akan merasakannya jika Bumi mengerem mendadak! Keren banget hukum alam ini, kan?"
+    }
+  ]
+}

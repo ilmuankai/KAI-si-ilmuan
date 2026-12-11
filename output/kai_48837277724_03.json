@@ -1,0 +1,62 @@
+{
+  "title": "Kenapa Kita Tidak Bisa Menggelitik Diri Sendiri?",
+  "description": "Pernahkah kamu mencoba menggelitik telapak kakimu sendiri tapi sama sekali tidak terasa geli? Otak kita ternyata punya sistem cerdas yang memprediksi setiap sentuhan tubuh sebelum kita merasakannya. Apakah kamu pernah berhasil membuat dirimu sendiri tertawa geli?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktaunik"
+  ],
+  "tags": [
+    "kenapa tidak bisa geli sendiri",
+    "fakta otak manusia",
+    "sains menggelitik",
+    "otak kecil cerebellum",
+    "fakta tubuh manusia",
+    "kai si ilmuwan",
+    "sains seru",
+    "penjelasan ilmiah",
+    "biologi manusia",
+    "edukasi animasi"
+  ],
+  "topic": "Mekanisme neurologis cerebellum dalam memprediksi gerakan sensorik tubuh sendiri",
+  "narration": "Coba gelitik telapak tangan atau kakimu sekarang. Aneh, kan? Kenapa rasanya tidak geli sama sekali? Padahal, saat orang lain yang melakukannya, kamu bisa tertawa terbahak-bahak sampai melompat! Kuncinya ada di otak kecil atau cerebellum, yang bertugas memantau seluruh gerakan tubuh kita secara akurat. Karena cerebellum sudah memprediksi kapan dan di mana tanganmu akan menyentuh, otak langsung meredam sensasi kejutan tersebut. Kesimpulannya, rasa geli membutuhkan unsur ketidakterdugaan, dan otakmu terlalu pintar untuk ditipu oleh tubuhmu sendiri!",
+  "fact_check_notes": [
+    "Cerebellum (otak kecil) menggunakan 'forward model' untuk memprediksi konsekuensi sensorik dari aksi motorik tubuh sendiri.",
+    "Fenomena sensory attenuation meredam respons di somatosensory cortex saat stimulus berasal dari inisiatif diri sendiri.",
+    "Gargalesis (rasa geli akibat sentuhan yang memicu tawa) membutuhkan efek kejutan dan persepsi ancaman ringan yang tidak berbahaya."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair, same recognizable face,\nsame eye shape, white laboratory coat with purple accents,\nsame body proportions and original anime art style.\nFriendly, curious, intelligent expression.\nDo not redesign Kai or create a different character.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai si Ilmuwan duduk di kursi laboratorium modern, mengangkat tangan kirinya dan mencoba menggelitik telapak tangannya sendiri menggunakan ujung jari telunjuk kanannya, lalu ia menatap ke arah penonton sambil mengangkat alisnya bingung.",
+      "subtitle": "Coba gelitik telapak tanganmu sendiri sekarang. Kenapa rasanya tidak geli sama sekali?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai mengaktifkan proyektor holo-meja yang memunculkan animasi chibi Kai melompat dan tertawa geli saat disentuh jari robot misterius dari belakang, sementara Kai asli menunjuk layar itu sambil tersenyum heran.",
+      "subtitle": "Padahal saat orang lain yang menyentuh, kamu bisa langsung tertawa terbahak-bahak!"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai memutar model 3D hologram otak manusia bercahaya biru transparan di depannya, lalu menyentuhkan jarinya tepat ke bagian cerebellum di bagian belakang bawah otak yang menyala ungu terang.",
+      "subtitle": "Kuncinya ada di cerebellum, bagian otak yang memantau setiap gerakan tubuh kita sendiri."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai menggerakkan telapak tangannya mendekati pinggangnya sendiri secara lambat, sementara layar hologram di sampingnya memperlihatkan grafik sinyal saraf sensorik yang seketika diredam dan berubah menjadi garis datar.",
+      "subtitle": "Karena otak sudah memprediksi sentuhanmu, sinyal kejutan dan sensasi gelinya langsung dibatalkan."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai tersenyum percaya diri menghadap kamera, melipat kedua tangannya di dada dengan jas lab putih beraksen ungunya, lalu mengetuk pelipis kepalanya dengan satu jari dalam gestur cerdas.",
+      "subtitle": "Rasa geli butuh unsur kejutan—otakmu terlalu pintar untuk bisa kamu tipu sendiri!"
+    }
+  ]
+}

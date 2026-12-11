@@ -1,0 +1,62 @@
+{
+  "title": "Kenapa Urat Kita Berwarna Biru Padahal Darah Itu Merah?",
+  "description": "Pernahkah kamu heran melihat pembuluh darah di tanganmu tampak biru kehijauan, padahal saat terluka darah yang keluar selalu berwarna merah? Fenomena ini ternyata bukan karena jenis darahmu, melainkan trik fisika optik yang sangat menakjubkan. Apakah kamu pernah mengira kalau darah tanpa oksigen itu benar-benar berwarna biru?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#biologi",
+    "#faktaunik"
+  ],
+  "tags": [
+    "kenapa urat berwarna biru",
+    "fakta darah manusia",
+    "ilusi optik pembuluh darah",
+    "sains biologi",
+    "kai si ilmuwan",
+    "edukasi sains singkat",
+    "warna darah manusia",
+    "fisika cahaya kulit",
+    "pembuluh vena",
+    "fakta tubuh manusia"
+  ],
+  "topic": "Mengapa pembuluh darah vena tampak berwarna biru meskipun darah manusia selalu merah",
+  "narration": "Coba lihat pergelangan tanganmu. Terlihat garis-garis biru, kan? Tapi anehnya, darah di dalam tubuh kita sebenarnya selalu berwarna merah! Mitos populer bilang darah tanpa oksigen itu biru. Faktanya, darah manusia tidak pernah berwarna biru, melainkan hanya berubah menjadi merah tua pekat. Lalu kenapa tampak biru? Rahasianya ada pada cahaya. Cahaya merah bergelombang panjang menembus kulit lebih dalam dan diserap oleh darah. Sebaliknya, cahaya biru bergelombang pendek tidak tembus jauh dan langsung dihamburkan kembali ke mata kita. Jadi, uratmu tampak biru murni karena trik pantulan cahaya pada kulit, bukan karena darahmu berwarna biru!",
+  "fact_check_notes": [
+    "Darah manusia tidak pernah berwarna biru dalam kondisi biologis normal; darah terdeoksigenasi berwarna merah tua/marun, bukan biru.",
+    "Warna biru pada vena disebabkan oleh interaksi optik antara panjang gelombang cahaya tampak, jaringan kulit/lemak, dan absorbsi hemoglobin.",
+    "Cahaya merah menembus lebih dalam ke jaringan dan diserap oleh hemoglobin di pembuluh darah, sedangkan cahaya biru dihamburkan (scattered) dan dipantulkan kembali ke mata pengamat."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair, same recognizable face,\nsame eye shape, white laboratory coat with purple accents,\nsame body proportions and original anime art style.\nFriendly, curious, intelligent expression.\nDo not redesign Kai or create a different character.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai rolls up his right lab coat sleeve, holds up his inner wrist under a bright desk lamp, and leans in with a magnifying glass to inspect the glowing blue-green veins on his skin with an intrigued, questioning expression.",
+      "subtitle": "Coba lihat pergelangan tanganmu. Terlihat garis biru, kan? Tapi darah kita sebenarnya selalu berwarna merah!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai stands beside a glowing digital hologram of the human vascular system, holding up a glass test tube filled with dark burgundy liquid, shaking his head gently with an index finger raised to correct a misconception.",
+      "subtitle": "Mitos bilang darah tanpa oksigen itu biru. Faktanya, darah manusia tidak pernah biru, hanya merah tua pekat!"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai activates an optical prism device on his lab bench, splitting a beam of white light into red and blue rays aimed at a large 3D anatomical model showing skin layers, fat, and an underlying blood vessel.",
+      "subtitle": "Lalu kenapa tampak biru? Rahasianya ada pada cahaya. Cahaya merah bergelombang panjang menembus dalam dan diserap darah."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai traces the path of blue light waves on the transparent skin cross-section diagram, demonstrating how blue photons bounce off the upper dermis layer and scatter outward toward an observer's perspective.",
+      "subtitle": "Sebaliknya, cahaya biru bergelombang pendek tidak tembus jauh dan langsung dipantulkan kembali ke mata kita."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai lowers his wrist, smiles warmly at the viewer, crosses his arms comfortably in his purple-accented coat, and gives a cheerful wink as a glowing scientific light-wave icon sparkles beside him.",
+      "subtitle": "Jadi, uratmu tampak biru murni karena trik pantulan cahaya pada kulit, bukan karena darahmu berwarna biru!"
+    }
+  ]
+}

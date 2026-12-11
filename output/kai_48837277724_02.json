@@ -1,0 +1,62 @@
+{
+  "title": "Kenapa Asam Lambung Tidak Melarutkan Perut Kita Sendiri?",
+  "description": "Cairan asam di dalam lambung kita ternyata cukup kuat untuk mengikis logam, tetapi organ tubuh kita tetap utuh setiap hari. Bagaimana cara tubuh melindungi diri dari cairan pembasmi tersebut?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#biologi",
+    "#faktatubuh"
+  ],
+  "tags": [
+    "asam lambung",
+    "sains tubuh manusia",
+    "fakta biologi",
+    "kai si ilmuwan",
+    "organ lambung",
+    "mukosa lambung",
+    "biologi sma",
+    "edukasi sains",
+    "fakta unik tubuh",
+    "pengetahuan sains"
+  ],
+  "topic": "Mekanisme pertahanan mukosa lambung terhadap asam klorida",
+  "narration": "Asam lambung manusia mengandung asam klorida dengan pH sangat rendah, cukup kuat untuk mengikis logam! Tapi kenapa organ lambung kita sendiri tidak ikut hancur? Rahasianya ada pada lapisan lendir tebal bernama mukosa yang kaya akan senyawa bikarbonat. Lapisan ini bertindak seperti perisai basa yang langsung menetralkan asam sebelum menyentuh jaringan lunak. Selain itu, sel-sel dinding lambung beregenerasi luar biasa cepat, berganti baru setiap beberapa hari. Tubuh kita menciptakan benteng kimia sekaligus reparasi otomatis tanpa henti!",
+  "fact_check_notes": [
+    "Asam lambung mengandung asam klorida (HCl) dengan pH normal sekitar 1.5 hingga 3.5.",
+    "Bikarbonat (HCO3-) diproduksi oleh sel epitel lambung untuk menciptakan gradien pH protektif pada lapisan lendir (mukus).",
+    "Sel epitel permukaan lambung manusia memiliki laju perputaran (turnover) yang sangat cepat, biasanya berganti penuh setiap 3 hingga 6 hari."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair, same recognizable face,\nsame eye shape, white laboratory coat with purple accents,\nsame body proportions and original anime art style.\nFriendly, curious, intelligent expression.\nDo not redesign Kai or create a different character.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai stands at his lab table holding metal tweezers with a small zinc nail, dipping it into a bubbling beaker of hydrochloric acid, watching the fizzing reaction before tapping his own stomach with a curious, questioning grin.",
+      "subtitle": "Asam lambung kita mengandung asam klorida yang sangat kuat, tapi kenapa perut kita nggak ikut larut?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai taps a control console, generating a glowing semi-transparent 3D hologram of a human stomach in the air, leaning forward to inspect the glowing inner wall with a magnifying glass.",
+      "subtitle": "Rahasianya ada pada dinding lambung yang dilapisi lendir tebal kaya senyawa bikarbonat."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai zooms into the holographic stomach wall with two fingers, revealing microscopic blue alkaline particles forming an impenetrable shield that deflects incoming red acid droplets.",
+      "subtitle": "Perisai basa ini langsung menetralkan asam korosif tepat sebelum menyentuh jaringan sensitif."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai turns to a digital wall monitor, pointing his stylus at an animated sequence that shows older surface cells sloughing off while fresh glowing green cells rapidly divide and take their place.",
+      "subtitle": "Selain itu, sel dinding lambung membelah sangat cepat dan berganti baru setiap beberapa hari sekali."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai turns toward the camera, puts his stylus into his lab coat pocket, folds his arms confidently, and delivers a warm, inviting smile as the hologram gently spins beside him.",
+      "subtitle": "Tubuh kita punya benteng kimia dan reparasi otomatis tanpa henti! Keren banget, kan?"
+    }
+  ]
+}
