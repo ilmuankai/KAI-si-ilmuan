@@ -1,0 +1,107 @@
+
+name: Kai Batch Video Production
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kai-output-state
+  cancel-in-progress: false
+
+jobs:
+  production:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil repository
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cek stok video
+        id: stock
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          video_dir = Path("output/videos")
+          state_file = Path("output/uploaded.json")
+
+          if state_file.exists():
+              state = json.loads(state_file.read_text(encoding="utf-8"))
+          else:
+              state = {"uploaded": {}}
+
+          uploaded = state.get("uploaded", {})
+          videos = list(video_dir.glob("*.mp4")) if video_dir.exists() else []
+
+          pending = [
+              video for video in videos
+              if video.name not in uploaded
+          ]
+
+          count = len(pending)
+          produce = "true" if count <= 8 else "false"
+
+          print(f"Stok video siap upload: {count}")
+          print(f"Produksi batch diperlukan: {produce}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              output.write(f"pending={count}\n")
+              output.write(f"produce={produce}\n")
+          PY
+
+      - name: Install FFmpeg
+        if: steps.stock.outputs.produce == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install kebutuhan
+        if: steps.stock.outputs.produce == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Lewati modul voice cloning
+        if: steps.stock.outputs.produce == 'true'
+        run: |
+          python - <<'PY'
+          import sysconfig
+          from pathlib import Path
+
+          init_file = Path(sysconfig.get_paths()["purelib"]) / "arbotts" / "__init__.py"
+          content = init_file.read_text()
+          content = "\n".join(
+              line for line in content.splitlines()
+              if not line.startswith("from arbotts.clone import")
+          )
+          init_file.write_text(content + "\n")
+          PY
+
+      - name: Produksi 4 video
+        if: steps.stock.outputs.produce == 'true'
+        env:
+          VIDEOS_PER_RUN: "4"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python main.py
+
+      - name: Simpan hasil produksi
+        if: steps.stock.outputs.produce == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add output/
+          git diff --cached --quiet || git commit -m "Produce Kai video batch"
+          git pull --rebase origin main
+          git push
