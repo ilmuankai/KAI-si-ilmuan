@@ -1,0 +1,62 @@
+{
+  "title": "Kenapa Tubuhmu Tersentak Saat Baru Mau Tidur?",
+  "description": "Pernahkah kamu merasa seperti jatuh ke jurang lalu tiba-tiba tersentak bangun saat baru mulai terlelap? Fenomena misterius ini ternyata adalah respon panik dari otakmu sendiri! Seberapa sering kamu mengalami hentakan aneh ini?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktatubuh"
+  ],
+  "tags": [
+    "hypnic jerk",
+    "hentakan hipnik",
+    "kenapa kaget saat tidur",
+    "tersentak saat tidur",
+    "fakta otak manusia",
+    "sains tidur",
+    "kai si ilmuwan",
+    "biologi manusia",
+    "fenomena tidur",
+    "edukasi sains"
+  ],
+  "topic": "Fenomena Hypnic Jerk pada Tubuh Manusia",
+  "narration": "Pernahkah kamu baru mau lelap, tiba-tiba merasa jatuh ke jurang dan tersentak kaget? Fenomena ini disebut hypnic jerk, terjadi saat kesadaranmu mulai turun ke fase tidur. Ketika ototmu rileks terlalu cepat, otak keliru mengira tubuhmu benar-benar sedang jatuh bebas. Panik, otak langsung mengirim sinyal listrik darurat ke otot untuk menyelamatkanmu. Stres dan kafein membuatnya sering terjadi, jadi rileks dan tidur nyenyak ya!",
+  "fact_check_notes": [
+    "Hypnic jerk (atau hypnagogic jerk) adalah mioklonus involunter yang normal terjadi pada fase transisi tidur.",
+    "Salah satu hipotesis ilmiah terkemuka menyatakan bahwa relaksasi otot drastis disalahartikan oleh sistem motorik otak sebagai sensasi jatuh bebas.",
+    "Pemicu umum hypnic jerk meliputi stres, konsumsi kafein berlebih, kelelahan, dan kurang tidur."
+  ],
+  "character": "Kai si Ilmuwan:\nA young male anime scientist, black hair, same recognizable face,\nsame eye shape, white laboratory coat with purple accents,\nsame body proportions and original anime art style.\nFriendly, curious, intelligent expression.\nDo not redesign Kai or create a different character.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai si Ilmuwan stands in his futuristic laboratory, looking startled with wide expressive eyes as a semi-transparent holographic silhouette of a sleeping human suddenly jolts awake and twitches violently.",
+      "subtitle": "Pernahkah kamu baru mau lelap, tiba-tiba merasa jatuh ke jurang dan tersentak kaget?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai raises his hand to swipe a floating digital interface, projecting a glowing holographic brain showing electrical waves shifting from alert awake mode to a soothing drowsy sleep state.",
+      "subtitle": "Fenomena ini disebut hypnic jerk, terjadi saat kesadaranmu mulai turun ke fase tidur."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai points with his pen toward a 3D diagram showing relaxed muscle fibers softening completely, while an illustrated cartoon warning icon blinks red above the brain hologram.",
+      "subtitle": "Ketika ototmu rileks terlalu cepat, otak keliru mengira tubuhmu benar-benar sedang jatuh bebas."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai dramatically clutches his purple-accented lab coat as bright blue holographic electrical arcs zap down from the brain stem through the spinal column to simulate a sudden reflexive muscle spasm.",
+      "subtitle": "Panik, otak langsung mengirim sinyal listrik darurat ke otot untuk menyelamatkanmu."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai smiles warmly, pushing aside holographic icons of coffee cups and stress meters, then waves goodbye gently toward the viewer under soft calming laboratory ambient lighting.",
+      "subtitle": "Stres dan kafein membuatnya sering terjadi, jadi rileks dan tidur nyenyak ya!"
+    }
+  ]
+}
