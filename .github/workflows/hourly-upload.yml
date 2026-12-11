@@ -1,0 +1,48 @@
+
+name: Kai Hourly YouTube Upload
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 23,0-14 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kai-hourly-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil repository
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install kebutuhan YouTube
+        run: |
+          pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - name: Upload satu video
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python upload_youtube.py
+
+      - name: Simpan riwayat upload
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add output/uploaded.json
+          git diff --cached --quiet || (
+            git commit -m "Update YouTube upload history"
+            git push
+          )
