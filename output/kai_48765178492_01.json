@@ -1,0 +1,63 @@
+{
+  "title": "Kenapa Kita Merasa Jatuh Saat Mau Tidur? Ini Penjelasan Sainsnya!",
+  "description": "Pernahkah kamu merasa seperti terjatuh dari tempat tinggi padahal baru mau tidur? Fenomena ini punya penjelasan ilmiah yang menarik lho!",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#kai",
+    "#faktamenarik"
+  ],
+  "tags": [
+    "hypnic jerk",
+    "sensasi jatuh saat tidur",
+    "fakta tubuh manusia",
+    "sains tidur",
+    "edukasi singkat",
+    "kai si ilmuwan",
+    "kenapa kita jatuh saat tidur",
+    "neuroanatomi tidur",
+    "refleks tubuh",
+    "misteri tidur"
+  ],
+  "topic": "Human body and psychology - Hypnic Jerk",
+  "narration": "Pernah nggak, pas kamu lagi setengah sadar mau tidur, tiba-tiba badanmu tersentak kaget seolah jatuh dari tempat tinggi? Fenomena ini namanya Hypnic Jerk. Saat tubuh mulai rileks dan detak jantung melambat, otak kadangkala salah mengartikannya sebagai tanda-tanda kematian suri atau kehilangan keseimbangan. Refleks cepat ini terjadi karena sistem saraf mengirimkan sinyal darurat ke otot agar kamu langsung terbangun dan bertahan. Jadi, sentakan itu sebenarnya cara tubuhmu menyelamatkan diri sendiri!",
+  "fact_check_notes": [
+    "Hypnic jerk is a normal physiological phenomenon during sleep onset.",
+    "It is caused by sudden muscle contractions as the brain misinterprets muscle relaxation.",
+    "It is not dangerous and is a common experience for most humans."
+  ],
+  "character": "\nKai si Ilmuwan:\nA young male anime scientist, black hair, same recognizable face,\nsame eye shape, white laboratory coat with purple accents,\nsame body proportions and original anime art style.\nFriendly, curious, intelligent expression.\nDo not redesign Kai or create a different character.\n",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai di dalam kamar tidur malam hari, berbaring di kasur dengan mata terpejam, lalu tiba-tiba tubuhnya tersentak kaget dan matanya terbuka lebar sambil memegang dadanya karena terkejut.",
+      "subtitle": "Pernah nggak, pas mau tidur, badanmu tiba-tiba tersentak kaget seolah jatuh?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai berdiri di laboratorium dengan latar belakang hologram otak manusia, menunjuk ke bagian otak dengan ekspresi serius namun ramah.",
+      "subtitle": "Fenomena ini dalam sains disebut sebagai Hypnic Jerk."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Animasi sederhana di layar hologram menunjukkan grafik detak jantung Kai yang melambat, diikuti oleh garis saraf yang menurun drastis.",
+      "subtitle": "Saat tubuh rileks dan detak jantung melambat, otak kadang salah mengartikannya."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai mengetuk-ngetuk dagunya sambil berpikir, lalu menunjukkan gestur tangan seolah-olah sedang menangkis sesuatu untuk menggambarkan refleks pertahanan diri.",
+      "subtitle": "Sistem saraf mengirim sinyal darurat ke otot agar kita langsung waspada."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai tersenyum lebar dan mengacungkan jempol ke arah penonton di depan meja laboratoriumnya yang rapi dengan latar belakang cahaya futuristik.",
+      "subtitle": "Jadi, sentakan itu sebenarnya cara tubuhmu menyelamatkan diri!"
+    }
+  ]
+}
