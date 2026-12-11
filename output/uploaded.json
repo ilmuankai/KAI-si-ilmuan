@@ -1,29 +1,62 @@
+
 {
   "uploaded": {
     "kai_20261209_051524.mp4": {
       "video_id": "c8uYMu8qr5g",
       "title": "Apa Jadinya Jika Kamu Menangis di Luar Angkasa?",
-      "uploaded_at": "2026-12-11T10:41:39.720290+00:00"
+      "uploaded_at": "2026-12-11T10:41:39.720290+00:00",
+      "status": "uploaded"
     },
     "kai_20261209_053140.mp4": {
       "video_id": "Gtl0moG2ziM",
       "title": "Kenapa Kita Kaget Seolah Jatuh Saat Mau Tidur?",
-      "uploaded_at": "2026-12-11T11:27:06.926187+00:00"
+      "uploaded_at": "2026-12-11T11:27:06.926187+00:00",
+      "status": "uploaded"
     },
     "kai_20261209_053907.mp4": {
       "video_id": "gb7nc-yLizg",
       "title": "Bumi Berputar 1.600 Km/Jam, Kenapa Kita Tidak Pusing?",
-      "uploaded_at": "2026-12-11T13:21:08.307455+00:00"
+      "uploaded_at": "2026-12-11T13:21:08.307455+00:00",
+      "status": "uploaded"
     },
     "kai_20261209_054552.mp4": {
       "video_id": "Lw-yq70S1dY",
       "title": "Kenapa Suara Kita di Rekaman Terdengar Sangat Asing?",
-      "uploaded_at": "2026-12-11T15:28:26.664955+00:00"
+      "uploaded_at": "2026-12-11T15:28:26.664955+00:00",
+      "status": "uploaded"
     },
     "kai_20261209_091513.mp4": {
       "video_id": "JiLetajx5XI",
       "title": "Kenapa Luar Angkasa Gelap Padahal Penuh Bintang?",
-      "uploaded_at": "2026-12-11T17:58:19.607969+00:00"
+      "uploaded_at": "2026-12-11T17:58:19.607969+00:00",
+      "status": "uploaded",
+      "duplicate_video_ids": [
+        "VqswvNgqeC4"
+      ]
+    },
+    "kai_20261209_094406.mp4": {
+      "video_id": "r0V-Eoh_7Bs",
+      "title": "Kenapa Jarimu Berkerut Saat Mandi? Bukan Karena Meresap Air!",
+      "uploaded_at": null,
+      "status": "uploaded"
+    },
+    "kai_20261209_104044.mp4": {
+      "video_id": "03iGrQrFzeI",
+      "title": "Di Planet Ini, Hujannya Berlian! Kok Bisa?",
+      "uploaded_at": null,
+      "status": "uploaded"
+    },
+    "kai_20261209_123548.mp4": {
+      "video_id": "kppSEt57Y80",
+      "title": "Berapa Lama Waktu yang Dibutuhkan Cahaya Matahari untuk Sampai ke Bumi?",
+      "uploaded_at": null,
+      "status": "uploaded"
+    },
+    "kai_20261210_105215.mp4": {
+      "video_id": "HvNjPsrxCu4",
+      "title": "Berapa Detik Bertahan di Luar Angkasa Tanpa Baju Astronot?",
+      "uploaded_at": null,
+      "status": "uploaded"
     }
   }
 }
