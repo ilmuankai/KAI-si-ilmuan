@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Ambil repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Siapkan Python
         uses: actions/setup-python@v5
@@ -30,14 +32,10 @@ jobs:
         run: |
           pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 
-      - name: Upload satu video
-        env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: python upload_youtube.py
+      - name: Kunci video sebelum upload
+        run: python upload_youtube.py reserve
 
-      - name: Simpan riwayat upload
+      - name: Simpan kunci ke GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+users.noreply.github.com"
@@ -45,7 +43,27 @@ jobs:
           git add output/uploaded.json
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update YouTube upload history"
+            git commit -m "Reserve video before YouTube upload"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Upload video yang sudah dikunci
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python upload_youtube.py upload
+
+      - name: Simpan hasil upload
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+
+          git add output/uploaded.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Save completed YouTube upload"
             git pull --rebase origin main
             git push
           fi
