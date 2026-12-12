@@ -78,9 +78,11 @@
       "uploaded_at": "2026-12-12T13:43:11.912126+00:00"
     },
     "kai_48837277724_02.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Asam Lambung Tidak Melarutkan Perut Kita Sendiri?",
-      "reserved_at": "2026-12-12T14:53:51.920143+00:00"
+      "reserved_at": "2026-12-12T14:53:51.920143+00:00",
+      "video_id": "FZeg61olgCo",
+      "uploaded_at": "2026-12-12T14:53:55.801618+00:00"
     }
   }
 }
