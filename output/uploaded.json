@@ -71,9 +71,11 @@
       "uploaded_at": "2026-12-12T13:38:22.393137+00:00"
     },
     "kai_48837277724_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Urat Kita Berwarna Biru Padahal Darah Itu Merah?",
-      "reserved_at": "2026-12-12T13:43:07.898029+00:00"
+      "reserved_at": "2026-12-12T13:43:07.898029+00:00",
+      "video_id": "71dysGb4qM4",
+      "uploaded_at": "2026-12-12T13:43:11.912126+00:00"
     }
   }
 }
