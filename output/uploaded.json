@@ -85,9 +85,11 @@
       "uploaded_at": "2026-12-12T14:53:55.801618+00:00"
     },
     "kai_48837277724_03.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Kita Tidak Bisa Menggelitik Diri Sendiri?",
-      "reserved_at": "2026-12-12T23:51:17.333260+00:00"
+      "reserved_at": "2026-12-12T23:51:17.333260+00:00",
+      "video_id": "Tu7uMpUKx-E",
+      "uploaded_at": "2026-12-12T23:51:21.263348+00:00"
     }
   }
 }
