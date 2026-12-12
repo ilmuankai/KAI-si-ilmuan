@@ -1,3 +1,4 @@
+
 import os
 import json
 import base64
@@ -37,16 +38,14 @@ VIDEO_HEIGHT = 1920
 FPS = 25
 VIDEO_DURATION = 45
 
-# Total 8 keyframes for the whole video:
-# two images for scenes 1-3, then one image for scenes 4-5.
-# This is 8 images per video, NOT 8 images per scene.
+# Total 6 keyframes for the whole video.
+# Scene 1 uses two images.
+# Scenes 2-5 each use one image.
 KEYFRAMES = [
     (1, "opening", "beginning of the action, clear readable composition"),
     (1, "ending", "later moment of the same action, visibly changed pose"),
-    (2, "opening", "beginning of the scene action, clear readable composition"),
-    (2, "ending", "later moment of the same action, visibly changed pose"),
-    (3, "opening", "beginning of the scene action, clear readable composition"),
-    (3, "ending", "later moment of the same action, visibly changed pose"),
+    (2, "key", "the most expressive and informative moment of the scene"),
+    (3, "key", "the most expressive and informative moment of the scene"),
     (4, "key", "the most expressive and informative moment of the scene"),
     (5, "key", "the final memorable moment of the story"),
 ]
@@ -511,7 +510,7 @@ def create_video(story, timestamp):
         str(output_file)
     ])
 
-    print("Merangkai video dari 8 keyframe dengan transisi pose...")
+    print(f"Merangkai video dari {TOTAL_IMAGES} keyframe dengan transisi pose...")
     print(f"Target: {VIDEO_DURATION}s, {FPS} FPS, {TOTAL_IMAGES} keyframe.")
     subprocess.run(command, check=True)
 
