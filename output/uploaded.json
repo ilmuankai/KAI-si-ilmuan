@@ -64,9 +64,11 @@
       "status": "uploaded"
     },
     "kai_48765178492_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Kita Merasa Jatuh Saat Mau Tidur? Ini Penjelasan Sainsnya!",
-      "reserved_at": "2026-12-12T13:38:18.328852+00:00"
+      "reserved_at": "2026-12-12T13:38:18.328852+00:00",
+      "video_id": "Ha8zcsMPcEQ",
+      "uploaded_at": "2026-12-12T13:38:22.393137+00:00"
     }
   }
 }
