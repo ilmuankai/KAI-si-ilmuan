@@ -16,6 +16,10 @@ from google.genai import errors, types
 from arbotts.synthesizer import ArboTTS
 
 
+# ==================================================
+# KONFIGURASI MODEL DAN RETRY
+# ==================================================
+
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 FALLBACK_MODEL = os.getenv(
     "GEMINI_FALLBACK_MODEL",
@@ -29,14 +33,21 @@ OPENING_LINE = (
     "kenalin, gua Kai! dan lu pernah nggak sih kepikiran, kenapa"
 )
 
-ALLOWED_TOPICS = """
-1. Sains: fisika, kimia, biologi, astronomi, dan ilmu alam.
-2. Psikologi: otak, perilaku, emosi, ingatan, persepsi, dan tidur.
-3. Fenomena sehari-hari: kejadian pada tubuh, benda, makanan,
-   suara, cahaya, cuaca, dan lingkungan yang dapat dijelaskan secara ilmiah.
-"""
-
 MIN_RESEARCH_SOURCES = 3
+
+ALLOWED_TOPICS = """
+Fokus hanya pada sains yang dekat dengan kehidupan sehari-hari:
+1. Fenomena pada tubuh manusia.
+2. Fisika sederhana dalam kehidupan sehari-hari.
+3. Kimia pada makanan, minuman, dan benda sekitar.
+4. Biologi, hewan, tumbuhan, dan alam.
+5. Cahaya, suara, suhu, air, udara, dan cuaca.
+6. Fenomena alam yang dapat dijelaskan secara ilmiah.
+
+Hindari sejarah, konspirasi, misteri yang tidak teruji,
+teknologi umum, dan psikologi umum yang tidak berkaitan
+dengan fenomena sains sehari-hari.
+"""
 
 CHARACTER = """
 Kai si Ilmuwan:
@@ -52,19 +63,13 @@ VIDEO_HEIGHT = 1920
 FPS = 25
 VIDEO_DURATION = 45
 
-KEYFRAMES = [
-    (1, "opening", "beginning of the action, clear readable composition"),
-    (1, "ending", "later moment of the same action, visibly changed pose"),
-    (2, "key", "the most expressive and informative moment of the scene"),
-    (3, "key", "the most expressive and informative moment of the scene"),
-    (4, "key", "the most expressive and informative moment of the scene"),
-    (5, "key", "the final memorable moment of the story"),
-]
+TOTAL_SCENES = 5
+TOTAL_IMAGES = 5
+TRANSITION_DURATION = 0.5
 
-TOTAL_IMAGES = len(KEYFRAMES)
-FADE = 0.25
 CLIP_DURATION = (
-    VIDEO_DURATION + (TOTAL_IMAGES - 1) * FADE
+    VIDEO_DURATION
+    + (TOTAL_IMAGES - 1) * TRANSITION_DURATION
 ) / TOTAL_IMAGES
 
 OUTPUT_DIR = Path("output")
@@ -72,17 +77,24 @@ IMAGE_DIR = OUTPUT_DIR / "images"
 VIDEO_DIR = OUTPUT_DIR / "videos"
 
 
+# ==================================================
+# IDENTITAS DAN NAMA FILE VIDEO
+# ==================================================
+
 def timestamp_for_video(index):
-    """
-    GitHub reruns keep the same GITHUB_RUN_ID, so each batch slot
-    reuses its original filename and can resume without duplicating work.
-    """
     run_id = os.getenv("GITHUB_RUN_ID")
+
     if run_id:
         return f"{run_id}_{index:02d}"
 
-    return datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f")
+    return datetime.now(timezone.utc).strftime(
+        "%Y%m%d_%H%M%S_%f"
+    )
 
+
+# ==================================================
+# GEMINI: RETRY DAN PEMBACAAN RESPONS
+# ==================================================
 
 def generate_with_retry(client, model_name, prompt, config=None):
     for attempt in range(len(RETRY_DELAYS) + 1):
@@ -104,6 +116,7 @@ def generate_with_retry(client, model_name, prompt, config=None):
 
         except errors.APIError as error:
             status_code = getattr(error, "code", None)
+
             if status_code is None:
                 status_code = getattr(error, "status_code", None)
 
@@ -118,7 +131,7 @@ def generate_with_retry(client, model_name, prompt, config=None):
                 return None
 
             delay = RETRY_DELAYS[attempt]
-            print(f"{model_name} sedang bermasalah: {error}")
+            print(f"Gemini bermasalah: {error}")
             print(f"Mencoba lagi dalam {delay} detik...")
             time.sleep(delay)
 
@@ -126,19 +139,32 @@ def generate_with_retry(client, model_name, prompt, config=None):
 
 
 def response_text(response):
-    """Mengambil teks respons dengan aman."""
     text = getattr(response, "text", None)
+
     if text:
         return text.strip()
 
     return ""
 
 
+def parse_json_response(raw):
+    if not raw:
+        raise ValueError("Respons Gemini kosong.")
+
+    raw = raw.strip()
+
+    if raw.startswith("```"):
+        raw = re.sub(r"^```(?:json)?\s*", "", raw)
+        raw = re.sub(r"\s*```$", "", raw)
+
+    return json.loads(raw)
+
+
+# ==================================================
+# GOOGLE SEARCH GROUNDING: AMBIL SUMBER ASLI
+# ==================================================
+
 def extract_grounding_sources(response):
-    """
-    Mengambil sumber asli dari metadata Google Search grounding.
-    Tidak membuat atau menebak URL sumber.
-    """
     sources = []
     seen_urls = set()
 
@@ -163,13 +189,14 @@ def extract_grounding_sources(response):
 
             for chunk in chunks:
                 web_data = getattr(chunk, "web", None)
+
                 if web_data is None:
                     continue
 
                 url = getattr(web_data, "uri", None)
                 title = getattr(web_data, "title", None)
 
-                if not url or not isinstance(url, str):
+                if not isinstance(url, str):
                     continue
 
                 url = url.strip()
@@ -183,35 +210,23 @@ def extract_grounding_sources(response):
                 seen_urls.add(url)
 
                 sources.append({
-                    "title": str(title or "Sumber referensi").strip(),
+                    "title": str(
+                        title or "Sumber referensi"
+                    ).strip(),
                     "url": url
                 })
 
     except Exception as error:
-        print("Peringatan saat membaca metadata sumber:", error)
+        print("Gagal membaca metadata sumber:", error)
 
     return sources
 
 
-def parse_json_response(raw):
-    """Membersihkan markdown fence dan membaca JSON Gemini."""
-    if not raw:
-        raise ValueError("Respons Gemini kosong.")
-
-    raw = raw.strip()
-
-    if raw.startswith("```"):
-        raw = re.sub(r"^```(?:json)?\s*", "", raw)
-        raw = re.sub(r"\s*```$", "", raw)
-
-    return json.loads(raw)
-
+# ==================================================
+# RISET TOPIK SEBELUM MENULIS NASKAH
+# ==================================================
 
 def research_topic(client):
-    """
-    Melakukan riset dengan Google Search grounding sebelum penulisan.
-    Produksi tidak dilanjutkan jika sumber unik kurang dari 3.
-    """
     research_config = types.GenerateContentConfig(
         tools=[
             types.Tool(
@@ -222,53 +237,46 @@ def research_topic(client):
     )
 
     research_prompt = f"""
-Kamu adalah peneliti sains untuk kanal edukasi Indonesia KAI SI ILMUWAN.
+Kamu adalah peneliti sains untuk kanal edukasi Indonesia
+KAI SI ILMUWAN.
 
-PILIH SATU TOPIK MENARIK DARI RUANG LINGKUP INI SAJA:
+PILIH SATU TOPIK DARI RUANG LINGKUP INI:
 {ALLOWED_TOPICS}
 
-TUGAS:
-Lakukan pencarian Google Search dan riset mendalam sebelum membuat naskah.
+LAKUKAN RISET GOOGLE SEARCH SEBELUM MENULIS NASKAH.
 
-Cari setidaknya 3 sumber berbeda yang relevan dan dapat dipercaya.
-Utamakan:
-- Jurnal ilmiah atau publikasi penelitian.
-- Universitas dan lembaga penelitian.
-- Organisasi ilmiah atau lembaga resmi.
-- Publikasi sains tepercaya.
+Cari minimal 3 sumber berbeda dan relevan.
+Utamakan jurnal ilmiah, universitas, lembaga penelitian,
+organisasi resmi, dan publikasi sains tepercaya.
 
-Jangan mengarang sumber, judul penelitian, angka, atau kutipan.
 Bandingkan informasi dari beberapa sumber.
-Jika terdapat perbedaan pendapat, jelaskan perbedaannya.
-Bedakan fakta yang sudah mapan, teori, dan hal yang belum pasti.
+Jangan mengarang sumber, angka, penelitian, atau kutipan.
+Bedakan fakta mapan, teori, dan hal yang belum pasti.
 
-Pilih topik yang bisa dijelaskan dengan menarik dalam video 45 detik.
+Pilih topik yang menarik dan bisa dijelaskan dalam 45 detik.
 
-KELUARKAN HASIL DALAM BAHASA INDONESIA DENGAN STRUKTUR:
+KELUARKAN DALAM BAHASA INDONESIA:
 
 TOPIK:
-Nama topik yang dipilih.
+Nama topik.
 
 PERTANYAAN UTAMA:
-Pertanyaan menarik yang akan dijawab.
+Pertanyaan yang akan dijawab.
 
 RINGKASAN RISET:
-Penjelasan ilmiah berdasarkan sumber yang ditemukan.
-Sertakan fakta utama, mekanisme penyebab, dan konteks penting.
+Penjelasan ilmiah, mekanisme penyebab, dan konteks penting.
 
 PERBANDINGAN SUMBER:
-Jelaskan bagaimana sumber-sumber yang ditemukan saling mendukung
-atau memiliki perbedaan.
+Bagaimana sumber saling mendukung atau berbeda.
 
 FAKTA YANG BOLEH DIUCAPKAN:
-Daftar klaim yang didukung oleh hasil pencarian.
+Klaim yang benar-benar didukung hasil pencarian.
 
 HAL YANG BELUM PASTI:
-Daftar keterbatasan, teori, atau ketidakpastian yang perlu dijaga.
+Keterbatasan dan ketidakpastian.
 
-Jangan menulis naskah video dahulu.
-Jangan memasukkan topik sejarah, misteri yang tidak teruji,
-atau teknologi umum yang tidak masuk ruang lingkup.
+Jangan membuat naskah video dahulu.
+Jangan keluar dari ruang lingkup topik yang diberikan.
 """
 
     response = generate_with_retry(
@@ -278,13 +286,8 @@ atau teknologi umum yang tidak masuk ruang lingkup.
         config=research_config
     )
 
-    if response is None:
-        if FALLBACK_MODEL == MODEL:
-            raise RuntimeError(
-                "Riset gagal dan model cadangan sama dengan model utama."
-            )
-
-        print("Riset beralih ke model cadangan:", FALLBACK_MODEL)
+    if response is None and FALLBACK_MODEL != MODEL:
+        print("Riset beralih ke model cadangan.")
 
         response = generate_with_retry(
             client,
@@ -302,22 +305,20 @@ atau teknologi umum yang tidak masuk ruang lingkup.
     sources = extract_grounding_sources(response)
 
     if len(sources) < MIN_RESEARCH_SOURCES:
-        print(
-            f"Sumber riset baru {len(sources)}. "
-            "Mencoba pencarian tambahan..."
-        )
+        print("Sumber belum cukup. Melakukan pencarian tambahan...")
 
         followup_prompt = f"""
-Lakukan pencarian Google Search tambahan untuk memperdalam riset berikut.
+Lakukan pencarian Google Search tambahan untuk riset berikut:
 
 {research_text}
 
-Cari sumber independen tambahan yang membahas topik yang sama.
-Utamakan jurnal, universitas, lembaga penelitian, dan organisasi resmi.
-Jangan mengulang sumber yang sama jika memungkinkan.
-Bandingkan temuan tambahan dengan informasi sebelumnya.
+Cari sumber independen tambahan yang relevan.
+Utamakan jurnal, universitas, lembaga penelitian,
+dan organisasi resmi.
+
+Bandingkan temuan tambahan dengan riset sebelumnya.
 Jangan mengarang URL atau sumber.
-Tulis ringkasan tambahan dalam bahasa Indonesia.
+Jangan menulis naskah video.
 """
 
         followup_response = generate_with_retry(
@@ -337,9 +338,6 @@ Tulis ringkasan tambahan dalam bahasa Indonesia.
 
         if followup_response is not None:
             additional_text = response_text(followup_response)
-            additional_sources = extract_grounding_sources(
-                followup_response
-            )
 
             if additional_text:
                 research_text += (
@@ -347,19 +345,21 @@ Tulis ringkasan tambahan dalam bahasa Indonesia.
                     + additional_text
                 )
 
-            known_urls = {item["url"] for item in sources}
+            known_urls = {
+                item["url"] for item in sources
+            }
 
-            for source in additional_sources:
+            for source in extract_grounding_sources(
+                followup_response
+            ):
                 if source["url"] not in known_urls:
                     sources.append(source)
                     known_urls.add(source["url"])
 
     if len(sources) < MIN_RESEARCH_SOURCES:
         raise RuntimeError(
-            "Riset dibatalkan: hanya ditemukan "
-            f"{len(sources)} sumber unik. "
-            f"Minimal {MIN_RESEARCH_SOURCES} sumber diperlukan. "
-            "Tidak ada video yang diproduksi."
+            f"Riset dibatalkan: hanya ditemukan {len(sources)} "
+            f"sumber unik. Minimal {MIN_RESEARCH_SOURCES} diperlukan."
         )
 
     print("\nRISET SELESAI")
@@ -374,28 +374,19 @@ Tulis ringkasan tambahan dalam bahasa Indonesia.
         "research_source_count": len(sources)
     }
 
-
-def load_existing_story(timestamp):
-    story_file = OUTPUT_DIR / f"kai_{timestamp}.json"
-    if not story_file.exists():
-        return None
-
-    try:
-        story = json.loads(story_file.read_text(encoding="utf-8"))
-        if isinstance(story, dict) and len(story.get("scenes", [])) == 5:
-            print("Story sudah ada, melanjutkan batch:", story_file)
-            return story
-    except (json.JSONDecodeError, OSError):
-        pass
-
-    return None
-
+# ==================================================
+# VALIDASI CERITA DAN RISET
+# ==================================================
 
 def validate_story(story):
+    if not isinstance(story, dict):
+        raise ValueError("Format cerita harus berupa JSON object.")
+
     required = [
         "title",
         "description",
         "hashtags",
+        "tags",
         "topic",
         "narration",
         "scenes"
@@ -403,98 +394,226 @@ def validate_story(story):
 
     for field in required:
         if field not in story:
-            raise ValueError(f"Field wajib tidak ditemukan: {field}")
-
-    if not isinstance(story["scenes"], list):
-        raise ValueError("Scenes harus berupa list.")
-
-    if len(story["scenes"]) != 5:
-        raise ValueError("Harus tepat 5 adegan!")
+            raise ValueError(
+                f"Field wajib tidak ditemukan: {field}"
+            )
 
     narration = str(story.get("narration", "")).strip()
 
     if not narration.lower().startswith(OPENING_LINE):
         raise ValueError(
-            "Narasi tidak diawali kalimat pembuka wajib Kai: "
-            + OPENING_LINE
+            "Narasi tidak diawali pembuka wajib Kai."
         )
 
-    for index, scene in enumerate(story["scenes"], start=1):
+    scenes = story.get("scenes")
+
+    if not isinstance(scenes, list):
+        raise ValueError("Scenes harus berupa list.")
+
+    if len(scenes) != TOTAL_SCENES:
+        raise ValueError(
+            f"Harus tepat {TOTAL_SCENES} adegan."
+        )
+
+    for index, scene in enumerate(scenes, start=1):
         if not isinstance(scene, dict):
             raise ValueError(f"Adegan {index} tidak valid.")
 
-        scene["scene_number"] = index
-        scene["duration_seconds"] = 9
+        visual_prompt = str(
+            scene.get("visual_prompt", "")
+        ).strip()
 
-        if not str(scene.get("visual_prompt", "")).strip():
+        subtitle = str(
+            scene.get("subtitle", "")
+        ).strip()
+
+        if not visual_prompt:
             raise ValueError(
-                f"visual_prompt adegan {index} kosong."
+                f"Visual prompt adegan {index} kosong."
             )
 
-        if not str(scene.get("subtitle", "")).strip():
+        if not subtitle:
             raise ValueError(
                 f"Subtitle adegan {index} kosong."
             )
 
-    if not isinstance(story.get("hashtags"), list):
-        story["hashtags"] = []
+        scene["scene_number"] = index
+        scene["duration_seconds"] = 9
 
-    hashtags = []
-    for tag in story["hashtags"]:
+    hashtags = story.get("hashtags", [])
+
+    if not isinstance(hashtags, list):
+        raise ValueError("Hashtags harus berupa list.")
+
+    clean_hashtags = []
+
+    for tag in hashtags:
         tag = str(tag).strip()
-        if tag:
-            if not tag.startswith("#"):
-                tag = "#" + tag.replace(" ", "")
-            if tag not in hashtags:
-                hashtags.append(tag)
 
-    story["hashtags"] = hashtags[:5]
+        if not tag:
+            continue
+
+        if not tag.startswith("#"):
+            tag = "#" + tag.replace(" ", "")
+
+        if tag not in clean_hashtags:
+            clean_hashtags.append(tag)
+
+    story["hashtags"] = clean_hashtags[:5]
 
     if len(story["hashtags"]) < 3:
-        raise ValueError("Hashtag harus berjumlah minimal 3.")
+        raise ValueError("Minimal harus ada 3 hashtag.")
 
-    if not isinstance(story.get("tags"), list):
-        story["tags"] = []
+    tags = story.get("tags", [])
+
+    if not isinstance(tags, list):
+        raise ValueError("YouTube tags harus berupa list.")
 
     story["tags"] = [
         str(tag).strip()
-        for tag in story["tags"]
+        for tag in tags
         if str(tag).strip()
     ][:15]
 
     if len(story["tags"]) < 8:
-        raise ValueError("YouTube tags harus berjumlah minimal 8.")
+        raise ValueError(
+            "Minimal harus ada 8 YouTube search tags."
+        )
 
-    if not isinstance(story.get("fact_check_notes"), list):
-        story["fact_check_notes"] = []
+    if not isinstance(
+        story.get("fact_check_notes", []),
+        list
+    ):
+        raise ValueError("Fact check notes harus berupa list.")
 
     return story
 
+
+def validate_research_sources(sources):
+    if not isinstance(sources, list):
+        raise ValueError("Data sumber riset tidak valid.")
+
+    unique_sources = []
+    seen_urls = set()
+
+    for source in sources:
+        if not isinstance(source, dict):
+            continue
+
+        url = source.get("url")
+
+        if not isinstance(url, str):
+            continue
+
+        url = url.strip()
+
+        if not url.startswith(("https://", "http://")):
+            continue
+
+        if url in seen_urls:
+            continue
+
+        seen_urls.add(url)
+
+        unique_sources.append({
+            "title": str(
+                source.get("title", "Sumber referensi")
+            ).strip(),
+            "url": url
+        })
+
+    if len(unique_sources) < MIN_RESEARCH_SOURCES:
+        raise ValueError(
+            "Cerita tidak memiliki minimal 3 sumber riset unik."
+        )
+
+    return unique_sources
+
+
+# ==================================================
+# MELANJUTKAN CERITA LAMA JIKA BENAR-BENAR VALID
+# ==================================================
+
+def load_existing_story(timestamp):
+    story_file = OUTPUT_DIR / f"kai_{timestamp}.json"
+
+    if not story_file.exists():
+        return None
+
+    try:
+        story = json.loads(
+            story_file.read_text(encoding="utf-8")
+        )
+
+        if not isinstance(story, dict):
+            return None
+
+        story["research_sources"] = validate_research_sources(
+            story.get("research_sources", [])
+        )
+
+        if not str(
+            story.get("research_summary", "")
+        ).strip():
+            raise ValueError("Ringkasan riset tidak ditemukan.")
+
+        story = validate_story(story)
+
+        story["research_source_count"] = len(
+            story["research_sources"]
+        )
+
+        print(
+            "Story lama valid, melanjutkan batch:",
+            story_file
+        )
+
+        return story
+
+    except (
+        json.JSONDecodeError,
+        OSError,
+        ValueError,
+        TypeError
+    ) as error:
+        print(
+            "Story lama tidak valid, akan dibuat ulang:",
+            error
+        )
+
+        return None
+
+
+# ==================================================
+# MEMBUAT NASKAH BERDASARKAN HASIL RISET
+# ==================================================
 
 def generate_story(timestamp):
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     existing_story = load_existing_story(timestamp)
+
     if existing_story is not None:
         return existing_story, timestamp
 
     api_key = os.getenv("GEMINI_API_KEY")
+
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY belum dipasang!")
 
     client = genai.Client(api_key=api_key)
 
-    # Tahap 1: Riset harus selesai sebelum naskah dibuat.
+    # Tahap 1: Riset Google Search.
     research = research_topic(client)
 
-    # Tahap 2: Penulisan naskah berdasarkan hasil riset.
+    # Tahap 2: Penulisan naskah berdasarkan riset.
     prompt = f"""
 Kamu adalah penulis naskah utama kanal KAI SI ILMUWAN.
 
 KARAKTER:
 {CHARACTER}
 
-RUANG LINGKUP TOPIK YANG DIIZINKAN:
+RUANG LINGKUP TOPIK:
 {ALLOWED_TOPICS}
 
 HASIL RISET YANG WAJIB DIGUNAKAN:
@@ -504,37 +623,36 @@ SUMBER RISET:
 {json.dumps(research["research_sources"], ensure_ascii=False, indent=2)}
 
 ATURAN FAKTA:
-1. Gunakan hasil riset di atas sebagai dasar utama.
-2. Jangan menambahkan klaim ilmiah yang tidak didukung riset.
+1. Gunakan hasil riset sebagai dasar utama.
+2. Jangan menambahkan klaim yang tidak didukung riset.
 3. Jangan mengarang angka, penelitian, nama ilmuwan, atau kutipan.
 4. Bedakan fakta mapan, teori, dan hal yang belum pasti.
-5. Jika suatu hal belum diketahui pasti, katakan secara jujur.
+5. Jika belum diketahui pasti, katakan secara jujur.
 6. Jangan mengubah dugaan menjadi fakta.
 7. Jangan membuat klaim sensasional yang menyesatkan.
 
 GAYA NARASI:
 - Bahasa Indonesia percakapan sehari-hari.
 - Gunakan "gua" dan "lu" secara natural.
-- Jangan kaku, formal, atau seperti membaca buku pelajaran.
+- Jangan kaku atau seperti membaca buku pelajaran.
 - Boleh sedikit humor jika cocok.
 - Tetap jelas, akurat, dan mudah dipahami.
 - Hindari kalimat bertele-tele.
 
 KALIMAT PEMBUKA WAJIB:
-Narasi HARUS dimulai persis dengan kalimat:
+Narasi HARUS dimulai persis dengan:
 
 "{OPENING_LINE}"
 
 Setelah kata "kenapa", lanjutkan dengan pertanyaan spesifik
 yang sesuai dengan topik video.
-Jangan menambahkan salam atau kalimat lain sebelum pembuka tersebut.
+Jangan menambahkan salam sebelum pembuka.
 
 FORMAT VIDEO:
 - Durasi tepat 45 detik.
 - Tepat 5 adegan.
 - Sekitar 9 detik per adegan.
-- Narasi bahasa Indonesia.
-- Cerita mengalir dari pertanyaan, penjelasan, hingga kesimpulan.
+- Cerita mengalir dari pertanyaan hingga kesimpulan.
 - Kai menjadi karakter utama.
 - Visual anime sinematik orisinal.
 - Tidak menggunakan karakter atau waralaba berhak cipta.
@@ -547,10 +665,10 @@ METADATA:
 - Berikan 8-15 YouTube search tags relevan.
 
 VISUAL:
-Setiap visual_prompt harus menggambarkan aksi fisik yang jelas,
-mudah divisualisasikan, dan cocok untuk anime vertikal.
+Setiap visual_prompt harus menggambarkan aksi fisik yang jelas.
+Mudah divisualisasikan dan cocok untuk anime vertikal.
 Jaga identitas Kai tetap konsisten.
-Scene pertama harus paling menarik perhatian.
+Adegan pertama harus paling menarik perhatian.
 
 KELUARKAN HANYA JSON VALID DENGAN STRUKTUR:
 
@@ -569,7 +687,7 @@ KELUARKAN HANYA JSON VALID DENGAN STRUKTUR:
     "kata kunci delapan"
   ],
   "topic": "Topik utama",
-  "narration": "Narasi lengkap yang dimulai dengan kalimat pembuka wajib",
+  "narration": "Narasi lengkap dengan pembuka wajib",
   "fact_check_notes": [
     "Klaim utama dan batas kepastiannya"
   ],
@@ -585,18 +703,18 @@ KELUARKAN HANYA JSON VALID DENGAN STRUKTUR:
 }}
 
 Buat tepat 5 adegan.
-Pastikan narasi dimulai dengan kalimat pembuka wajib.
+Pastikan pembuka narasi sesuai aturan.
 """
 
-    response = generate_with_retry(client, MODEL, prompt)
+    response = generate_with_retry(
+        client,
+        MODEL,
+        prompt
+    )
 
-    if response is None:
-        if FALLBACK_MODEL == MODEL:
-            raise RuntimeError(
-                "Model utama gagal dan model cadangan sama dengan model utama."
-            )
+    if response is None and FALLBACK_MODEL != MODEL:
+        print("Penulisan naskah beralih ke model cadangan.")
 
-        print(f"Beralih ke model cadangan: {FALLBACK_MODEL}")
         response = generate_with_retry(
             client,
             FALLBACK_MODEL,
@@ -605,21 +723,29 @@ Pastikan narasi dimulai dengan kalimat pembuka wajib.
 
     if response is None:
         raise RuntimeError(
-            "Gemini utama dan cadangan gagal membuat naskah."
+            "Gemini gagal membuat naskah."
         )
 
-    story = parse_json_response(response_text(response))
+    story = parse_json_response(
+        response_text(response)
+    )
 
-    # Simpan data riset asli bersama cerita.
     story["research_summary"] = research["research_summary"]
     story["research_sources"] = research["research_sources"]
-    story["research_source_count"] = research["research_source_count"]
+    story["research_source_count"] = research[
+        "research_source_count"
+    ]
 
     story = validate_story(story)
 
     story_file = OUTPUT_DIR / f"kai_{timestamp}.json"
+
     story_file.write_text(
-        json.dumps(story, ensure_ascii=False, indent=2),
+        json.dumps(
+            story,
+            ensure_ascii=False,
+            indent=2
+        ),
         encoding="utf-8"
     )
 
@@ -633,13 +759,17 @@ Pastikan narasi dimulai dengan kalimat pembuka wajib.
     return story, timestamp
 
 
+# ==================================================
+# GENERATE AUDIO DENGAN ARBOTTS
+# ==================================================
+
 def generate_audio(story, timestamp):
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     audio_path = OUTPUT_DIR / f"kai_{timestamp}.wav"
 
     if audio_path.exists() and audio_path.stat().st_size > 1000:
-        print(f"Audio sudah ada, lanjut: {audio_path}")
+        print("Audio sudah ada, melanjutkan:", audio_path)
         return audio_path
 
     print("Membuat narasi suara...")
@@ -654,69 +784,103 @@ def generate_audio(story, timestamp):
     )
 
     if not audio_path.exists() or audio_path.stat().st_size < 1000:
-        raise RuntimeError("Audio gagal dibuat atau file terlalu kecil.")
+        raise RuntimeError(
+            "Audio gagal dibuat atau ukuran file terlalu kecil."
+        )
 
     return audio_path
 
 
-def find_existing_image(image_path):
-    if image_path.exists() and image_path.stat().st_size > 1000:
-        return image_path
+# ==================================================
+# MEMBACA HASIL GAMBAR CLOUDFLARE
+# ==================================================
 
-    return None
+def extract_image_bytes(response_data):
+    # Cloudflare dapat mengembalikan PNG secara langsung.
+    if response_data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return response_data
 
+    # Beberapa respons mengembalikan JSON berisi base64.
+    try:
+        result = json.loads(
+            response_data.decode("utf-8")
+        )
+
+        image_base64 = result.get("result", {}).get("image")
+
+        if not image_base64:
+            image_base64 = result.get("image")
+
+        if image_base64:
+            image_data = base64.b64decode(image_base64)
+
+            if image_data.startswith(b"\x89PNG\r\n\x1a\n"):
+                return image_data
+
+    except (
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+        ValueError,
+        TypeError
+    ):
+        pass
+
+    raise RuntimeError(
+        "Respons Cloudflare bukan PNG atau JSON gambar yang valid."
+    )
+
+
+# ==================================================
+# GENERATE 5 GAMBAR UNTUK 5 ADEGAN
+# ==================================================
 
 def generate_images(story, timestamp):
     IMAGE_DIR.mkdir(parents=True, exist_ok=True)
 
-    if not os.getenv("CLOUDFLARE_ACCOUNT_ID"):
-        raise RuntimeError("CLOUDFLARE_ACCOUNT_ID belum diatur.")
-
-    if not os.getenv("CLOUDFLARE_API_TOKEN"):
-        raise RuntimeError("CLOUDFLARE_API_TOKEN belum diatur.")
-
     account_id = os.getenv("CLOUDFLARE_ACCOUNT_ID")
     api_token = os.getenv("CLOUDFLARE_API_TOKEN")
 
+    if not account_id:
+        raise RuntimeError(
+            "CLOUDFLARE_ACCOUNT_ID belum diatur."
+        )
+
+    if not api_token:
+        raise RuntimeError(
+            "CLOUDFLARE_API_TOKEN belum diatur."
+        )
+
     image_paths = []
 
-    for index, keyframe in enumerate(KEYFRAMES):
-        image_path = IMAGE_DIR / f"kai_{timestamp}_{index + 1}.png"
+    url = (
+        "https://api.cloudflare.com/client/v4/accounts/"
+        f"{account_id}/ai/run/"
+        "@cf/black-forest-labs/flux-1-schnell"
+    )
 
-        existing_image = find_existing_image(image_path)
+    for index, scene in enumerate(story["scenes"]):
+        image_path = IMAGE_DIR / (
+            f"kai_{timestamp}_{index + 1}.png"
+        )
 
-        if existing_image:
-            print(f"Gambar {index + 1}/6 sudah ada, dilewati.")
-            image_paths.append(existing_image)
+        if image_path.exists() and image_path.stat().st_size > 1000:
+            print(
+                f"Gambar {index + 1}/{TOTAL_IMAGES} sudah ada."
+            )
+            image_paths.append(image_path)
             continue
-
-        scene_number = keyframe["scene"]
-
-        scene = story["scenes"][scene_number - 1]
-
-        visual_prompt = scene["visual_prompt"]
 
         prompt = (
             f"{CHARACTER}\n\n"
-            f"Scene description: {visual_prompt}\n\n"
-            f"Camera framing: {keyframe['framing']}\n"
+            f"Scene description: {scene['visual_prompt']}\n\n"
             "Vertical 9:16 composition, cinematic anime illustration, "
             "high detail, consistent character design, "
-            "clear subject, no text, no watermark."
-        )
-
-        prompt = prompt[:2048]
-
-        print(f"Membuat gambar {index + 1}/6...")
-
-        url = (
-            "https://api.cloudflare.com/client/v4/accounts/"
-            f"{account_id}/ai/run/"
-            "@cf/black-forest-labs/flux-1-schnell"
+            "clear subject, expressive pose, "
+            "no text, no watermark."
         )
 
         payload = json.dumps({
-            "prompt": prompt
+            "prompt": prompt[:2048]
         }).encode("utf-8")
 
         request = urllib.request.Request(
@@ -733,46 +897,47 @@ def generate_images(story, timestamp):
 
         for attempt in range(len(RETRY_DELAYS) + 1):
             try:
+                print(
+                    f"Membuat gambar {index + 1}/{TOTAL_IMAGES}..."
+                )
+
                 with urllib.request.urlopen(
                     request,
                     timeout=180
                 ) as response:
-                    image_data = response.read()
+                    response_data = response.read()
 
-                if not image_data:
-                    raise RuntimeError("Cloudflare mengembalikan gambar kosong.")
+                image_data = extract_image_bytes(response_data)
 
-                if image_data[:8] != b"\x89PNG\r\n\x1a\n":
+                if len(image_data) < 1000:
                     raise RuntimeError(
-                        "Respons Cloudflare bukan file PNG yang valid."
+                        "Hasil gambar terlalu kecil."
                     )
 
-                with open(image_path, "wb") as image_file:
-                    image_file.write(image_data)
-
-                if image_path.stat().st_size < 1000:
-                    raise RuntimeError("File gambar terlalu kecil.")
+                image_path.write_bytes(image_data)
 
                 last_error = None
                 break
 
             except urllib.error.HTTPError as error:
-                last_error = error
                 error_body = error.read().decode(
                     "utf-8",
                     errors="replace"
                 )
 
-                print(
-                    f"Cloudflare error {error.code}: {error_body[:500]}"
+                last_error = RuntimeError(
+                    f"Cloudflare HTTP {error.code}: "
+                    f"{error_body[:500]}"
                 )
 
+                print(last_error)
+
                 if error.code not in RETRYABLE_STATUS_CODES:
-                    raise
+                    raise last_error
 
             except Exception as error:
                 last_error = error
-                print(f"Gagal membuat gambar: {error}")
+                print("Gagal membuat gambar:", error)
 
             if attempt < len(RETRY_DELAYS):
                 delay = RETRY_DELAYS[attempt]
@@ -786,11 +951,16 @@ def generate_images(story, timestamp):
 
         image_paths.append(image_path)
 
-    if len(image_paths) != 6:
-        raise RuntimeError("Jumlah gambar tidak sesuai: harus 6 gambar.")
+    if len(image_paths) != TOTAL_IMAGES:
+        raise RuntimeError(
+            f"Jumlah gambar salah: {len(image_paths)}."
+        )
 
     return image_paths
 
+# ==================================================
+# MERENDER VIDEO DENGAN FFMPEG
+# ==================================================
 
 def create_video(story, timestamp, audio_path, image_paths):
     VIDEO_DIR.mkdir(parents=True, exist_ok=True)
@@ -798,8 +968,18 @@ def create_video(story, timestamp, audio_path, image_paths):
     output_path = VIDEO_DIR / f"kai_{timestamp}.mp4"
 
     if output_path.exists() and output_path.stat().st_size > 10000:
-        print("Video sudah ada, proses dilewati.")
+        print("Video sudah ada, proses rendering dilewati.")
         return output_path
+
+    if len(image_paths) != TOTAL_IMAGES:
+        raise ValueError(
+            f"Video membutuhkan {TOTAL_IMAGES} gambar."
+        )
+
+    if not audio_path.exists():
+        raise FileNotFoundError(
+            f"File audio tidak ditemukan: {audio_path}"
+        )
 
     print("Mulai merender video...")
 
@@ -808,97 +988,156 @@ def create_video(story, timestamp, audio_path, image_paths):
     fps = FPS
     duration = VIDEO_DURATION
 
-    command = ["ffmpeg", "-y"]
+    command = [
+        "ffmpeg",
+        "-y",
+        "-filter_complex_threads",
+        "1"
+    ]
 
+    # Masukkan lima gambar sebagai input video.
     for image_path in image_paths:
         command.extend([
             "-loop", "1",
-            "-t", str(duration / 6 + 2),
+            "-framerate", str(fps),
+            "-t", str(CLIP_DURATION + TRANSITION_DURATION),
             "-i", str(image_path)
         ])
 
+    # Input audio berada pada indeks 5.
     command.extend([
         "-i", str(audio_path)
     ])
 
     filter_parts = []
 
-    for index in range(6):
+    # Persiapan masing-masing gambar.
+    for index in range(TOTAL_IMAGES):
         filter_parts.append(
             f"[{index}:v]"
             f"scale={width}:{height}:"
             "force_original_aspect_ratio=increase,"
             f"crop={width}:{height},"
-            f"zoompan=z='min(zoom+0.0008,1.12)':"
+            f"zoompan="
+            "z='min(zoom+0.0008,1.12)':"
+            "x='iw/2-(iw/zoom/2)':"
+            "y='ih/2-(ih/zoom/2)':"
             "d=1:"
             f"s={width}x{height}:"
             f"fps={fps},"
             "setsar=1,"
-            "format=yuv420p"
+            "format=yuv420p,"
+            "settb=AVTB,"
+            "setpts=PTS-STARTPTS"
             f"[v{index}]"
         )
 
-    transition_duration = 0.5
-    scene_duration = duration / 6
-
+    # Gabungkan lima gambar dengan transisi.
     previous = "[v0]"
 
-    for index in range(1, 6):
+    for index in range(1, TOTAL_IMAGES):
         output_label = f"[x{index}]"
 
         offset = (
-            scene_duration * index
-            - transition_duration * index
+            CLIP_DURATION * index
+            - TRANSITION_DURATION * index
         )
 
         filter_parts.append(
             f"{previous}[v{index}]"
-            f"xfade=transition=fade:"
-            f"duration={transition_duration}:"
+            "xfade=transition=fade:"
+            f"duration={TRANSITION_DURATION}:"
             f"offset={offset}"
             f"{output_label}"
         )
 
         previous = output_label
 
+    # Pastikan durasi video tepat 45 detik.
     filter_parts.append(
-        f"{previous}trim=duration={duration},"
-        f"setpts=PTS-STARTPTS[vout]"
+        f"{previous}"
+        f"trim=duration={duration},"
+        "setpts=PTS-STARTPTS"
+        "[vout]"
+    )
+
+    # Sesuaikan audio agar tidak lebih atau kurang dari video.
+    filter_parts.append(
+        "[5:a]"
+        "aresample=async=1:first_pts=0,"
+        "apad,"
+        f"atrim=duration={duration},"
+        "asetpts=PTS-STARTPTS"
+        "[aout]"
     )
 
     filter_complex = ";".join(filter_parts)
 
     command.extend([
-        "-filter_complex", filter_complex,
+        "-filter_complex",
+        filter_complex,
+
         "-map", "[vout]",
-        "-map", "6:a",
+        "-map", "[aout]",
+
         "-t", str(duration),
+
         "-r", str(fps),
         "-c:v", "libx264",
         "-preset", "veryfast",
         "-crf", "23",
         "-pix_fmt", "yuv420p",
+
         "-c:a", "aac",
         "-b:a", "192k",
-        "-shortest",
+
         "-movflags", "+faststart",
+
         str(output_path)
     ])
 
-    subprocess.run(
-        command,
-        check=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE
-    )
+    try:
+        subprocess.run(
+            command,
+            check=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True
+        )
 
-    if not output_path.exists() or output_path.stat().st_size < 10000:
-        raise RuntimeError("Video gagal dibuat atau file terlalu kecil.")
+    except subprocess.CalledProcessError as error:
+        error_message = (
+            error.stderr[-5000:]
+            if error.stderr
+            else str(error)
+        )
 
-    print(f"Video selesai: {output_path}")
+        print("FFmpeg gagal merender video:")
+        print(error_message)
+
+        if output_path.exists():
+            output_path.unlink()
+
+        raise RuntimeError(
+            "Proses rendering FFmpeg gagal."
+        ) from error
+
+    if (
+        not output_path.exists()
+        or output_path.stat().st_size < 10000
+    ):
+        raise RuntimeError(
+            "Video gagal dibuat atau ukuran file terlalu kecil."
+        )
+
+    print("Video selesai:", output_path)
 
     return output_path
 
+
+# ==================================================
+# PRODUKSI SATU VIDEO KAI
+# ==================================================
 
 def generate_one_video(index):
     print("=" * 50)
@@ -907,12 +1146,22 @@ def generate_one_video(index):
 
     timestamp = timestamp_for_video(index)
 
+    # Tahap 1: Riset dan pembuatan naskah.
     story, timestamp = generate_story(timestamp)
 
-    audio_path = generate_audio(story, timestamp)
+    # Tahap 2: Membuat audio narasi.
+    audio_path = generate_audio(
+        story,
+        timestamp
+    )
 
-    image_paths = generate_images(story, timestamp)
+    # Tahap 3: Membuat lima gambar.
+    image_paths = generate_images(
+        story,
+        timestamp
+    )
 
+    # Tahap 4: Merender video 45 detik.
     video_path = create_video(
         story,
         timestamp,
@@ -921,22 +1170,33 @@ def generate_one_video(index):
     )
 
     print("=" * 50)
-    print(f"VIDEO SELESAI: {video_path}")
+    print("VIDEO KAI BERHASIL DIPRODUKSI")
+    print("Judul:", story["title"])
+    print("Topik:", story["topic"])
+    print("File:", video_path)
     print("=" * 50)
 
     return video_path
 
 
+# ==================================================
+# PROGRAM UTAMA
+# ==================================================
+
 if __name__ == "__main__":
     try:
-        videos_per_run = int(os.getenv("VIDEOS_PER_RUN", "1"))
+        videos_per_run = int(
+            os.getenv("VIDEOS_PER_RUN", "1")
+        )
 
         if videos_per_run < 1 or videos_per_run > 16:
             raise ValueError(
                 "VIDEOS_PER_RUN harus antara 1 sampai 16."
             )
 
-        print(f"Target produksi: {videos_per_run} video")
+        print(
+            f"Target produksi: {videos_per_run} video"
+        )
 
         for video_index in range(videos_per_run):
             generate_one_video(video_index)
@@ -944,5 +1204,8 @@ if __name__ == "__main__":
         print("SEMUA PROSES PRODUKSI SELESAI.")
 
     except Exception as error:
-        print(f"PRODUKSI GAGAL: {error}")
+        print("=" * 50)
+        print("PRODUKSI GAGAL")
+        print(error)
+        print("=" * 50)
         raise
