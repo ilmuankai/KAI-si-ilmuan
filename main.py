@@ -33,7 +33,7 @@ OPENING_LINE = (
     "kenalin, gua Kai! dan lu pernah nggak sih kepikiran, kenapa"
 )
 
-MIN_RESEARCH_SOURCES = 3
+MIN_RESEARCH_SOURCES = 2
 
 ALLOWED_TOPICS = """
 Fokus hanya pada sains yang dekat dengan kehidupan sehari-hari:
