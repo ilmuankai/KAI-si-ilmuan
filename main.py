@@ -524,7 +524,7 @@ def validate_research_sources(sources):
 
     if len(unique_sources) < MIN_RESEARCH_SOURCES:
         raise ValueError(
-            "Cerita tidak memiliki minimal 3 sumber riset unik."
+            f"Cerita tidak memiliki minimal {MIN_RESEARCH_SOURCES} sumber riset unik."
         )
 
     return unique_sources
