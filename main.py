@@ -245,7 +245,7 @@ PILIH SATU TOPIK DARI RUANG LINGKUP INI:
 
 LAKUKAN RISET GOOGLE SEARCH SEBELUM MENULIS NASKAH.
 
-Cari minimal 3 sumber berbeda dan relevan.
+Cari minimal 2 sumber berbeda dan relevan.
 Utamakan jurnal ilmiah, universitas, lembaga penelitian,
 organisasi resmi, dan publikasi sains tepercaya.
 
