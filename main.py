@@ -159,6 +159,76 @@ def parse_json_response(raw):
 
     return json.loads(raw)
 
+def generate_with_openrouter(prompt):
+    api_key = os.getenv("OPENROUTER_API_KEY")
+
+    if not api_key:
+        raise RuntimeError(
+            "OPENROUTER_API_KEY belum dipasang."
+        )
+
+    url = "https://openrouter.ai/api/v1/chat/completions"
+
+    payload = {
+        "model": "meta/muse-ember-1.1:free",
+        "messages": [
+            {
+                "role": "user",
+                "content": prompt
+            }
+        ],
+        "temperature": 0.7,
+        "max_tokens": 5000,
+        "reasoning": {
+            "effort": "low"
+        }
+    }
+
+    request = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+            "HTTP-Referer": "https://github.com/ilmuankai/KAI-si-ilmuan",
+            "X-Title": "Kai si Ilmuwan"
+        },
+        method="POST"
+    )
+
+    print("Menghubungi OpenRouter...")
+
+    try:
+        with urllib.request.urlopen(
+            request,
+            timeout=180
+        ) as response:
+            result = json.loads(
+                response.read().decode("utf-8")
+            )
+
+        content = (
+            result["choices"][0]["message"]["content"]
+        )
+
+        if not content:
+            raise RuntimeError(
+                "OpenRouter memberikan respons kosong."
+            )
+
+        return content.strip()
+
+    except urllib.error.HTTPError as error:
+        detail = error.read().decode(
+            "utf-8",
+            errors="replace"
+        )
+
+        raise RuntimeError(
+            f"OpenRouter HTTP {error.code}: {detail[:1000]}"
+        ) from error
+
+
 
 # ==================================================
 # GOOGLE SEARCH GROUNDING: AMBIL SUMBER ASLI
