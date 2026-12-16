@@ -55,13 +55,16 @@ jobs:
           init_file.write_text(content + "\n")
           PY
 
-      - name: Produksi 1 video
+      
+      - name: Produksi 2 video
         env:
-          VIDEOS_PER_RUN: "1"
+          VIDEOS_PER_RUN: "2"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: python main.py
+
 
       - name: Simpan hasil produksi
         run: |
