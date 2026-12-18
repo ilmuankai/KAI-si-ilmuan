@@ -1,4 +1,3 @@
-
 import argparse
 import json
 import os
@@ -14,7 +13,6 @@ from googleapiclient.http import MediaFileUpload
 OUTPUT = Path("output")
 VIDEO_DIR = OUTPUT / "videos"
 STATE_FILE = OUTPUT / "uploaded.json"
-
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
 # ID video lama yang sudah terlanjur ter-upload dua kali.
@@ -46,31 +44,26 @@ def load_upload_state():
             f"Riwayat upload tidak bisa dibaca: {STATE_FILE}"
         ) from exc
 
-    if not isinstance(state, dict):
-        raise RuntimeError("Format riwayat upload tidak valid.")
+    if not isinstance(state, dict) or not isinstance(state.get("uploaded"), dict):
+        raise RuntimeError("Format uploaded.json tidak valid.")
 
-    if not isinstance(state.get("uploaded"), dict):
-        raise RuntimeError("Bagian 'uploaded' tidak valid.")
+    for filename, entry in state["uploaded"].items():
+        if not isinstance(entry, dict):
+            raise RuntimeError(f"Format riwayat {filename} tidak valid.")
 
     return state
 
 
 def save_upload_state(state):
     OUTPUT.mkdir(parents=True, exist_ok=True)
-
     fd, temporary_name = tempfile.mkstemp(
-        prefix="uploaded_",
-        suffix=".tmp",
-        dir=str(STATE_FILE.parent),
+        prefix="uploaded_", suffix=".tmp", dir=str(STATE_FILE.parent)
     )
-
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as file:
             json.dump(state, file, ensure_ascii=False, indent=2)
             file.write("\n")
-
         os.replace(temporary_name, STATE_FILE)
-
     finally:
         if os.path.exists(temporary_name):
             os.remove(temporary_name)
@@ -83,28 +76,16 @@ def migrate_history(state):
     for filename, video_ids in KNOWN_DUPLICATES.items():
         if filename not in uploaded:
             raise RuntimeError(
-                f"Riwayat utama {filename} tidak ditemukan. "
-                "Periksa uploaded.json sebelum melanjutkan."
+                f"Riwayat utama {filename} tidak ditemukan. Periksa uploaded.json."
             )
-
         entry = uploaded[filename]
-
-        if not isinstance(entry, dict):
-            raise RuntimeError(
-                f"Format riwayat {filename} tidak valid."
-            )
-
         duplicates = entry.setdefault("duplicate_video_ids", [])
-
         for video_id in video_ids:
             if video_id not in duplicates:
                 duplicates.append(video_id)
                 changed = True
 
     for entry in uploaded.values():
-        if not isinstance(entry, dict):
-            raise RuntimeError("Ada entri riwayat yang formatnya tidak valid.")
-
         if entry.get("video_id") and entry.get("status") != "uploaded":
             entry["status"] = "uploaded"
             changed = True
@@ -114,18 +95,14 @@ def migrate_history(state):
 
 def get_metadata(video_path):
     json_path = OUTPUT / f"{video_path.stem}.json"
-
     if not json_path.exists():
-        raise FileNotFoundError(
-            f"Metadata tidak ditemukan: {json_path}"
-        )
+        raise FileNotFoundError(f"Metadata tidak ditemukan: {json_path}")
 
     with json_path.open("r", encoding="utf-8") as file:
         data = json.load(file)
 
     title = str(data.get("title", "Kai si Ilmuwan"))
     description = str(data.get("description", ""))
-
     hashtags = data.get("hashtags", [])
     tags = data.get("tags", [])
 
@@ -133,26 +110,16 @@ def get_metadata(video_path):
         hashtags = " ".join(str(tag) for tag in hashtags)
     else:
         hashtags = str(hashtags)
-
     description = f"{description.strip()}\n\n{hashtags.strip()}".strip()
 
     if not isinstance(tags, list):
         tags = []
-
-    clean_tags = []
-    seen = set()
-    total_chars = 0
-
+    clean_tags, seen, total_chars = [], set(), 0
     for tag in tags:
         tag = str(tag).strip()
         normalized = tag.casefold()
-
-        if not tag or normalized in seen:
+        if not tag or normalized in seen or total_chars + len(tag) > 450:
             continue
-
-        if total_chars + len(tag) > 450:
-            continue
-
         clean_tags.append(tag)
         seen.add(normalized)
         total_chars += len(tag)
@@ -162,20 +129,11 @@ def get_metadata(video_path):
 
 def build_youtube_client():
     required = [
-        "YOUTUBE_CLIENT_ID",
-        "YOUTUBE_CLIENT_SECRET",
-        "YOUTUBE_REFRESH_TOKEN",
+        "YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"
     ]
-
-    missing = [
-        name for name in required
-        if not os.environ.get(name)
-    ]
-
+    missing = [name for name in required if not os.environ.get(name)]
     if missing:
-        raise RuntimeError(
-            "GitHub Secrets belum tersedia: " + ", ".join(missing)
-        )
+        raise RuntimeError("GitHub Secrets belum tersedia: " + ", ".join(missing))
 
     credentials = Credentials(
         token=None,
@@ -185,14 +143,12 @@ def build_youtube_client():
         client_secret=os.environ["YOUTUBE_CLIENT_SECRET"],
         scopes=SCOPES,
     )
-
     return build("youtube", "v3", credentials=credentials)
 
 
 def reserve_video():
     OUTPUT.mkdir(parents=True, exist_ok=True)
     VIDEO_DIR.mkdir(parents=True, exist_ok=True)
-
     state = load_upload_state()
     changed = migrate_history(state)
 
@@ -200,59 +156,42 @@ def reserve_video():
         name for name, entry in state["uploaded"].items()
         if entry.get("status") == "uploading"
     ]
-
     if uploading:
         if changed:
             save_upload_state(state)
-
         raise RuntimeError(
-            "ADA VIDEO YANG MASIH BERSTATUS UPLOADING: "
-            + ", ".join(uploading)
-            + ". Periksa YouTube Studio sebelum melanjutkan. "
-              "Jangan upload ulang secara otomatis."
+            "ADA VIDEO BERSTATUS UPLOADING: " + ", ".join(uploading)
+            + ". Periksa YouTube Studio dan gunakan mode recover hanya setelah "
+              "memastikan video benar-benar tidak ada di channel."
         )
 
-    videos = sorted(
-        VIDEO_DIR.glob("*.mp4"),
-        key=natural_sort_key,
-    )
-
+    videos = sorted(VIDEO_DIR.glob("*.mp4"), key=natural_sort_key)
     video_path = next(
-        (
-            video for video in videos
-            if video.name not in state["uploaded"]
-        ),
-        None,
+        (video for video in videos if video.name not in state["uploaded"]), None
     )
-
     if video_path is None:
         if changed:
             save_upload_state(state)
-
         print("ANTREAN KOSONG: tidak ada video baru.")
-        return
+        return 2
 
     title, _, _ = get_metadata(video_path)
-
     state["uploaded"][video_path.name] = {
         "status": "uploading",
         "title": title,
         "reserved_at": now_utc(),
     }
-
     save_upload_state(state)
-
     print("VIDEO BERHASIL DIKUNCI.")
     print("File:", video_path.name)
     print("Judul:", title)
     print("Status: uploading")
-    print("Riwayat harus di-commit dan di-push sebelum upload.")
+    return 0
 
 
 def upload_reserved_video():
     state = load_upload_state()
     changed = migrate_history(state)
-
     uploading = [
         name for name, entry in state["uploaded"].items()
         if entry.get("status") == "uploading"
@@ -261,27 +200,20 @@ def upload_reserved_video():
     if not uploading:
         if changed:
             save_upload_state(state)
-
         print("TIDAK ADA VIDEO YANG DIKUNCI. Tidak ada upload.")
         return
-
     if len(uploading) != 1:
         raise RuntimeError(
-            "Ditemukan lebih dari satu video berstatus uploading. "
-            "Upload dihentikan demi keamanan."
+            "Ditemukan lebih dari satu video berstatus uploading. Upload dihentikan."
         )
 
     filename = uploading[0]
     video_path = VIDEO_DIR / filename
-
-    if not video_path.exists():
-        raise FileNotFoundError(
-            f"Video yang sudah dikunci tidak ditemukan: {video_path}"
-        )
+    if not video_path.is_file():
+        raise FileNotFoundError(f"Video yang sudah dikunci tidak ditemukan: {video_path}")
 
     title, description, tags = get_metadata(video_path)
     youtube = build_youtube_client()
-
     body = {
         "snippet": {
             "title": title,
@@ -294,29 +226,22 @@ def upload_reserved_video():
             "selfDeclaredMadeForKids": False,
         },
     }
-
     media = MediaFileUpload(
-        str(video_path),
-        mimetype="video/mp4",
-        chunksize=8 * 1024 * 1024,
+        str(video_path), mimetype="video/mp4", chunksize=8 * 1024 * 1024,
         resumable=True,
     )
-
     request = youtube.videos().insert(
-        part="snippet,status",
-        body=body,
-        media_body=media,
+        part="snippet,status", body=body, media_body=media
     )
 
-    # Jika proses gagal setelah YouTube menerima video,
-    # status tetap uploading agar tidak dikirim ulang otomatis.
+    # Jika koneksi terputus setelah YouTube menerima video, status tetap uploading.
+    # Jangan reset otomatis: lakukan pemeriksaan manual untuk mencegah duplikasi.
     response = request.execute()
     video_id = response.get("id")
-
     if not video_id:
         raise RuntimeError(
-            "YouTube tidak mengembalikan video ID. "
-            "Status tetap uploading. Periksa YouTube Studio."
+            "YouTube tidak mengembalikan video ID. Status tetap uploading. "
+            "Periksa YouTube Studio sebelum pemulihan."
         )
 
     entry = state["uploaded"][filename]
@@ -326,31 +251,69 @@ def upload_reserved_video():
         "title": title,
         "uploaded_at": now_utc(),
     })
-
     save_upload_state(state)
-
     print("UPLOAD BERHASIL!")
     print("File:", filename)
     print("Video ID:", video_id)
     print("Judul:", title)
     print("Status: PUBLIC")
-    print("Riwayat tersimpan:", STATE_FILE)
+
+
+def recover_stuck_video(filename, confirmed_not_found):
+    if not confirmed_not_found:
+        raise RuntimeError(
+            "Pemulihan dibatalkan. Tambahkan --confirm-not-found hanya setelah "
+            "memastikan video tidak ada di YouTube Studio, termasuk Private dan Scheduled."
+        )
+    if Path(filename).name != filename or not filename.lower().endswith(".mp4"):
+        raise RuntimeError("Nama file tidak valid.")
+
+    state = load_upload_state()
+    entry = state["uploaded"].get(filename)
+    if not entry:
+        raise RuntimeError(f"Entri {filename} tidak ditemukan di uploaded.json.")
+    if entry.get("status") != "uploading":
+        raise RuntimeError(
+            f"Status {filename} adalah {entry.get('status')!r}, bukan uploading. "
+            "Tidak diubah."
+        )
+    if entry.get("video_id"):
+        raise RuntimeError(
+            "Entri sudah memiliki video_id. Tidak aman untuk di-reset."
+        )
+    if not (VIDEO_DIR / filename).is_file():
+        raise FileNotFoundError(f"File video tidak ditemukan: {VIDEO_DIR / filename}")
+
+    del state["uploaded"][filename]
+    save_upload_state(state)
+    print("PEMULIHAN BERHASIL.")
+    print("Entri reservasi macet dihapus:", filename)
+    print("File MP4 tidak dihapus dan dapat di-reserve ulang.")
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "mode",
-        choices=["reserve", "upload"],
-        help="reserve untuk mengunci video, upload untuk mengirim video terkunci",
+    parser = argparse.ArgumentParser(
+        description="Antrean upload YouTube Kai si Ilmuwan"
+    )
+    subparsers = parser.add_subparsers(dest="mode", required=True)
+    subparsers.add_parser("reserve", help="Kunci satu video baru")
+    subparsers.add_parser("upload", help="Upload video yang sudah dikunci")
+    recover_parser = subparsers.add_parser(
+        "recover", help="Pulihkan satu reservasi macet setelah pemeriksaan manual"
+    )
+    recover_parser.add_argument("--filename", required=True)
+    recover_parser.add_argument(
+        "--confirm-not-found", action="store_true",
+        help="Konfirmasi bahwa video tidak ada di YouTube Studio"
     )
 
     args = parser.parse_args()
-
     if args.mode == "reserve":
-        reserve_video()
-    elif args.mode == "upload":
+        raise SystemExit(reserve_video())
+    if args.mode == "upload":
         upload_reserved_video()
+    elif args.mode == "recover":
+        recover_stuck_video(args.filename, args.confirm_not_found)
 
 
 if __name__ == "__main__":
