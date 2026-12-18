@@ -106,9 +106,11 @@
       "uploaded_at": "2026-12-18T19:40:18.690163+00:00"
     },
     "kai_50215258533_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Makan Es Bikin Kepala Pusing Mendadak?",
-      "reserved_at": "2026-12-18T22:56:34.703699+00:00"
+      "reserved_at": "2026-12-18T22:56:34.703699+00:00",
+      "video_id": "dB6l6cEFk0Q",
+      "uploaded_at": "2026-12-18T22:56:37.945205+00:00"
     }
   }
 }
