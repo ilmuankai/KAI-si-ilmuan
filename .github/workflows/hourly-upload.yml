@@ -3,8 +3,15 @@ name: Kai Hourly YouTube Upload
 
 on:
   workflow_dispatch:
+
   schedule:
     - cron: "0 23,0-14 * * *"
+
+  workflow_run:
+    workflows:
+      - "Kai Batch Video Production"
+    types:
+      - completed
 
 permissions:
   contents: write
@@ -15,6 +22,10 @@ concurrency:
 
 jobs:
   upload:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
+
     runs-on: ubuntu-latest
 
     steps:
