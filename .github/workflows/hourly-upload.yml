@@ -3,6 +3,16 @@ name: Kai Hourly YouTube Upload
 
 on:
   workflow_dispatch:
+    inputs:
+      recover_filename:
+        description: "Nama file MP4 yang reservasinya macet"
+        required: false
+        type: string
+      confirm_not_found:
+        description: "Centang hanya jika video sudah dipastikan tidak ada di YouTube Studio"
+        required: false
+        type: boolean
+        default: false
 
   schedule:
     - cron: "0 23,0-14 * * *"
@@ -42,6 +52,21 @@ jobs:
       - name: Install kebutuhan YouTube
         run: |
           pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - name: Pulihkan reservasi macet jika diminta
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.recover_filename != '' }}
+        env:
+          RECOVER_FILENAME: ${{ inputs.recover_filename }}
+          CONFIRM_NOT_FOUND: ${{ inputs.confirm_not_found }}
+        run: |
+          if [ "$CONFIRM_NOT_FOUND" != "true" ]; then
+            echo "Pemulihan dibatalkan. Konfirmasi belum dicentang."
+            exit 1
+          fi
+
+          python upload_youtube.py recover \
+            --filename "$RECOVER_FILENAME" \
+            --confirm-not-found
 
       - name: Kunci video sebelum upload
         run: python upload_youtube.py reserve
