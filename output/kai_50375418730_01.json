@@ -1,0 +1,65 @@
+{
+  "title": "Kenapa Suara Kita di Rekaman Kedengeran Aneh Banget?",
+  "description": "Pernah dengar voice note sendiri terus ngerasa malu karena suaranya beda banget? Ternyata ada alasan ilmiah di balik fenomena ini! Kira-kira menurut lu suara lu di rekaman lebih mirip siapa?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktatubuh",
+    "#edukasi"
+  ],
+  "tags": [
+    "kenapa suara di rekaman aneh",
+    "alasan suara rekaman beda",
+    "konduksi tulang telinga",
+    "sains tubuh manusia",
+    "fakta unik suara",
+    "kai si ilmuwan",
+    "edukasi sains",
+    "biologi suara manusia"
+  ],
+  "topic": "Penyebab suara manusia terdengar berbeda pada rekaman audio akibat konduksi tulang",
+  "narration": "Pernah nggak sih lu denger voice note lu sendiri, terus langsung cringe dan mikir, 'Ih, suara gua kok cempreng banget?' Tenang, lu nggak sendirian dan mic lu nggak rusak. Pas lu lagi ngomong langsung, lu sebenarnya denger suara lu lewat dua jalur sekaligus. Jalur pertama lewat udara ke telinga luar, dan jalur kedua lewat getaran tulang tengkorak langsung ke telinga dalam. Getaran tulang ini bikin suara lu terdengar lebih ngebass dan bulat di kepala lu sendiri. Nah, rekaman cuma nangkep gelombang suara yang lewat udara, persis kayak yang didengar orang lain. Jadi gak usah insecure lagi ya!",
+  "fact_check_notes": [
+    "Suara saat berbicara didengar melalui hantaran udara (air conduction) dan hantaran tulang (bone conduction).",
+    "Hantaran tulang cenderung memperkuat frekuensi rendah (nada bass), membuat suara internal terdengar lebih dalam daripada aslinya.",
+    "Mikrofon dan rekaman hanya menangkap suara melalui hantaran udara, yang mencerminkan apa yang sebenarnya didengar orang lain.",
+    "Istilah psikologis untuk perasaan tidak nyaman mendengar suara sendiri adalah 'voice confrontation'."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style, Kai si Ilmuwan, a young anime scientist with black hair and a white lab coat with purple accents, holding a smartphone near his ear, squinting in playful embarrassment with sweatdrop anime reaction, modern cozy lab interior background.",
+      "subtitle": "Pernah nggak lu denger voice note sendiri terus mikir, 'Kok suara gua cempreng banget?!'"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style, Kai smiling warmly while gesturing with two fingers raised, a gentle curious expression, floating glowing holographic sound wave icon appearing between his fingers in the bright laboratory.",
+      "subtitle": "Tenang, lu gak sendirian. Pas ngomong, lu dengar suara lu lewat dua jalur sekaligus."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style, Kai gently touching the side of his jaw and throat, an artistic anime anatomical cutaway glowing softly showing sound vibrations travelling through the skull bones directly into the inner ear.",
+      "subtitle": "Selain lewat udara, getaran suara merambat lewat tulang kepala yang memperkuat nada bass."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style, Kai pointing toward a studio microphone on a stand, eyes wide with an amused and insightful look, soft anime depth of field with ambient lab lighting.",
+      "subtitle": "Nah, mic cuma nangkep suara dari udara, persis seperti yang didengar orang lain ke lu!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style, Kai smiling confidently at the camera, giving a friendly thumbs up with one hand in his lab coat pocket, cheerful anime lighting with sparkly dust particles in the air.",
+      "subtitle": "Jadi gak usah insecure lagi ya! Menurut lu, suara rekaman lu mirip siapa nih?"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
