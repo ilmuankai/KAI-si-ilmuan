@@ -1,8 +1,10 @@
-
 name: Kai Batch Video Production
 
 on:
   workflow_dispatch:
+
+  schedule:
+    - cron: "0 1,9 * * *"
 
 permissions:
   contents: write
