@@ -99,9 +99,11 @@
       "uploaded_at": "2026-12-13T01:09:56.747568+00:00"
     },
     "kai_50215258533_00.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Kulit Tiba-Tiba Gatal Padahal Gak Ada Nyamuk?",
-      "reserved_at": "2026-12-18T19:40:14.934379+00:00"
+      "reserved_at": "2026-12-18T19:40:14.934379+00:00",
+      "video_id": "y2syNHw0R6A",
+      "uploaded_at": "2026-12-18T19:40:18.690163+00:00"
     }
   }
 }
