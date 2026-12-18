@@ -1,0 +1,68 @@
+{
+  "title": "Kenapa Makan Es Bikin Kepala Pusing Mendadak?",
+  "description": "Lagi asik makan es krim, tiba-tiba jidat lu cenat-cenut kayak ditusuk es? Fenomena brain freeze ini ternyata cuma trik sinyal dari saraf tubuh kita sendiri. Simak penjelasannya bareng Kai! Lu biasanya ngapain kalau tiba-tiba kena brain freeze?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#brainfreeze",
+    "#biologi"
+  ],
+  "tags": [
+    "brain freeze",
+    "kenapa makan es bikin pusing",
+    "sains tubuh manusia",
+    "kai si ilmuwan",
+    "fakta unik es krim",
+    "penyebab brain freeze",
+    "sains sehari-hari",
+    "edukasi sains populer",
+    "trik mengatasi brain freeze",
+    "saraf trigeminal"
+  ],
+  "topic": "Penyebab Terjadinya Brain Freeze pada Tubuh Manusia",
+  "narration": "Lu pernah nggak, lagi enak-enak nyendok es krim, tiba-tiba dahi lu serasa ditusuk jarum es? Ini yang biasa kita sebut brain freeze! Pas makanan sedingin es nyentuh langit-langit mulut secara mendadak, suhu di area itu langsung anjlok drastis. Tubuh lu otomatis merespons: pembuluh darah di langit-langit mulut langsung melebar cepat buat ngirim darah hangat. Nah, sinyal perubahan ini dikirim lewat saraf trigeminal, tapi otak salah nangkep dan ngira rasa nyerinya datang dari dahi! Trik simpelnya: tempel lidah hangat lu ke langit-langit mulut sampai suhunya normal lagi.",
+  "fact_check_notes": [
+    "Brain freeze secara medis sering dikaitkan dengan stimulasi saraf trigeminal (disebut juga sphenopalatine ganglioneuralgia).",
+    "Pelebaran cepat pembuluh darah di langit-langit mulut diyakini memicu nosiseptor.",
+    "Rasa sakit di dahi atau pelipis merupakan 'referred pain' karena saraf trigeminal juga menyarafi area wajah bagian atas.",
+    "Menempelkan lidah hangat ke langit-langit mulut terbukti secara praktis membantu menormalkan suhu jaringan lebih cepat."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical 9:16 cinematic anime format. Kai, a young male anime scientist with black hair, sharp expressive eyes, wearing a white laboratory coat with purple accents, eagerly takes a big bite of an ice cream cone in a bright kitchen lab, then suddenly winces and clutches his forehead in comical shock.",
+      "subtitle": "Lu pernah nggak, lagi enak-enak nyendok es krim, tiba-tiba dahi lu serasa ditusuk jarum es?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical 9:16 cinematic anime format. Kai points beside him toward a glowing holographic diagram showing a side-profile cross section of the human oral cavity, highlighting the roof of the mouth turning frosty blue from cold temperature.",
+      "subtitle": "Ini yang biasa kita sebut brain freeze! Pas makanan sedingin es nyentuh langit-langit mulut secara mendadak, suhu di area itu langsung anjlok drastis."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical 9:16 cinematic anime format. Kai, still in his white coat with purple accents, observes a close-up holographic animation of tiny blood vessels suddenly dilating and surging with warm red blood cells to counter the sudden freezing cold.",
+      "subtitle": "Tubuh lu otomatis merespons: pembuluh darah di langit-langit mulut langsung melebar cepat buat ngirim darah hangat."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical 9:16 cinematic anime format. Kai gestures toward a stylized anime diagram of the nervous system, showing a glowing pulse traveling up the trigeminal nerve and flashing red right at the forehead area of a silhouette head.",
+      "subtitle": "Nah, sinyal perubahan ini dikirim lewat saraf trigeminal, tapi otak salah nangkep dan ngira rasa nyerinya datang dari dahi!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical 9:16 cinematic anime format. Kai smiles cheerfully, pointing to his mouth demonstrating pressing his tongue flat against the palate, then gives a friendly thumbs-up to the viewer with a wink and relaxed posture.",
+      "subtitle": "Trik simpelnya: tempel lidah hangat lu ke langit-langit mulut sampai suhunya normal lagi."
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

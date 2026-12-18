@@ -5,6 +5,9 @@
   "message_id": 6,
   "received_at": "2026-12-15T15:37:41.816584+00:00",
   "text": "kenapa kita kadang ngerasa gatal tiba tiba",
-  "status": "pending",
-  "type": "idea_or_script"
+  "status": "completed",
+  "type": "idea_or_script",
+  "started_at": "2026-12-18T03:12:51.821056+00:00",
+  "finished_at": "2026-12-18T03:17:14.290523+00:00",
+  "video_path": "output/videos/kai_50215258533_00.mp4"
 }

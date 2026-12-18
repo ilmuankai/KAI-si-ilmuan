@@ -1,0 +1,67 @@
+{
+  "title": "Kenapa Kulit Tiba-Tiba Gatal Padahal Gak Ada Nyamuk?",
+  "description": "Lagi santai tapi tiba-tiba kulit terasa gatal tanpa sebab yang jelas? Ternyata ini cara sistem saraf dan otak melindungi tubuh kita. Kira-kira bagian tubuh mana yang mendadak gatal pas lu nonton video ini?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktatubuh",
+    "#biologi"
+  ],
+  "tags": [
+    "kenapa tiba tiba gatal",
+    "penyebab gatal tanpa sebab",
+    "fakta sains tubuh manusia",
+    "alasan kulit gatal",
+    "sains gatal dan garuk",
+    "kai si ilmuwan",
+    "edukasi sains",
+    "rahasia tubuh manusia",
+    "fakta unik biologi"
+  ],
+  "topic": "Mekanisme terjadinya sensasi gatal tiba-tiba pada kulit",
+  "narration": "Pernah gak, lagi diem santai, tiba-tiba kulit lu ngerasa gatal banget padahal gak ada nyamuk sama sekali? Sebenernya, kulit kita itu dipenuhi jutaan sensor saraf yang super sensitif. Gesekan serat baju, debu mikroskopis, atau kulit yang agak kering aja udah cukup buat ngetrigger ujung saraf ini. Otak kita refleks nganggep sentuhan sepele tadi sebagai ancaman, kayak ada serangga atau parasit yang nempel, jadi alarm gatal langsung dinyalain. Lucunya, saraf kita juga kadang salah kirim sinyal tanpa alasan jelas, bahkan ngebahas soal gatal kayak gini aja bisa bikin otak lu kepancing ngerasa gatal beneran! Nah, pas digaruk, sensasi perih ringannya bakal ngeblokir sinyal gatal itu di saraf tulang belakang. Jujur deh, pas denger penjelasan gua barusan, bagian tubuh mana nih yang mendadak gatal?",
+  "fact_check_notes": [
+    "Gatal spontan sering dipicu oleh rangsangan mekanik mikro (serat pakaian, partikel debu) atau pengeringan mikro lapisan stratum korneum.",
+    "Sistem saraf sensorik kulit (khususnya serabut saraf C yang peka gatal) memicu sensasi gatal sebagai mekanisme protektif evolusioner terhadap parasit atau zat iritan.",
+    "Menggaruk menghasilkan rasa nyeri ringan yang mengaktifkan interneuron penghambat di sumsum tulang belakang untuk memblokir sementara transmisi sinyal gatal ke otak.",
+    "Fenomena 'contagious itch' atau gatal psikogenik nyata secara neurologis; membayangkan atau mendengar topik gatal dapat memicu aktivitas di korteks somatosensori."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan, a young anime scientist with messy black hair and a white lab coat with purple accents, sitting peacefully in his modern laboratory. Suddenly, he twitches, furrowing his brows in mild confusion as he instinctively scratches his forearm, looking around for any invisible insect.",
+      "subtitle": "Pernah gak, lagi santai, tiba-tiba kulit lu gatal padahal gak ada nyamuk sama sekali?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai stands and points upward as a high-tech glowing holographic cross-section of human skin appears beside him. Tiny floating microscopic dust specks and soft clothing fibers gently touch glowing nerve endings near the skin surface, making the nerve receptors flash light.",
+      "subtitle": "Kulit kita punya jutaan sensor peka. Serat baju atau debu mikro aja udah cukup buat ngetrigger saraf."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai gestures with his open hand toward a holographic diagram of a human spine and brain. A vivid pulse of yellow-orange light travels rapidly from the skin diagram up toward the brain, which flashes a small alert pulse representing an evolutionary defense alarm.",
+      "subtitle": "Otak lu nganggep itu ancaman parasit, jadi alarm gatal dinyalain biar lu refleks ngecek kulit."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai smiles sheepishly and rubs the back of his neck with one hand. Beside his head, a humorous chibi-style thought bubble shows a brain looking startled and inadvertently pressing a glowing 'itch button', illustrating psychological itch.",
+      "subtitle": "Kadang saraf cuma salah kirim sinyal. Bahkan denger kata 'gatal' aja bisa bikin otak lu kepancing!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai gently taps his chin in curiosity, then steps closer to the camera with a playful and friendly smirk, pointing his index finger slightly forward toward the viewer in a conversational laboratory setting.",
+      "subtitle": "Pas digaruk, sinyalnya keblokir sesaat. Hayo ngaku, pas nonton ini, bagian mana yang mendadak gatal?"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
