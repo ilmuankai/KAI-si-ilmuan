@@ -5,6 +5,9 @@
   "message_id": 7,
   "received_at": "2026-12-18T20:43:29.143030+00:00",
   "text": "kenapa kita susah tidur setelah lewat jam 12 malam?",
-  "status": "pending",
-  "type": "idea_or_script"
+  "status": "completed",
+  "type": "idea_or_script",
+  "started_at": "2026-12-18T22:51:59.721049+00:00",
+  "finished_at": "2026-12-18T22:54:31.494970+00:00",
+  "video_path": "output/videos/kai_50405160742_00.mp4"
 }

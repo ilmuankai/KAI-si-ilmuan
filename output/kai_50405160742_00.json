@@ -1,0 +1,66 @@
+{
+  "title": "Kenapa Lewat Jam 12 Malam Malah Susah Tidur?",
+  "description": "Pernah gak ngerasa jam 10 malem ngantuk banget, tapi pas maksain melek sampai lewat jam 12 malam, mata malah melek seger? Ternyata tubuh kita punya mekanisme darurat yang bikin fenomena ini terjadi. Lu sering ngalamin 'second wind' kayak gini juga gak?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#biologi"
+  ],
+  "tags": [
+    "kenapa susah tidur",
+    "insomnia malam",
+    "second wind tidur",
+    "jam biologis manusia",
+    "ritme sirkadian",
+    "hormon melatonin",
+    "hormon kortisol",
+    "sains tubuh manusia",
+    "alasan melek tengah malam",
+    "kai si ilmuwan"
+  ],
+  "topic": "Fenomena second wind dan ritme sirkadian tubuh manusia saat begadang",
+  "narration": "Jam sepuluh malam mata udah berat banget, tapi pas dipaksain melek sampai lewat jam dua belas, kok malah seger bugar? Tenang, ini bukan mistis, tapi murni sains di tubuh lu! Normalnya, pas malam makin larut, otak memproduksi hormon melatonin yang bikin rasa kantuk memuncak. Tapi kalau rasa kantuk itu sengaja lu lawan, tubuh bakal ngira lagi ada situasi darurat. Otomatis, hormon stres seperti kortisol dan adrenalin langsung dipompa biar lu tetep siaga. Ditambah lagi paparan layar HP yang bikin otak ngira hari masih siang. Akhirnya lu kena fenomena 'second wind'. Jadi pas ngantuk pertama dateng, mending langsung merem sebelum tubuh lu nyalain alarm darurat!",
+  "fact_check_notes": [
+    "Fenomena 'second wind' terjadi saat seseorang menahan kantuk melampaui jendela tidur alami ritme sirkadian.",
+    "Melatonin mengatur sinyal kantuk saat gelap, namun bila ditekan atau dilawan, sistem saraf simpatik dapat memicu pelepasan kortisol/adrenalin ringan untuk mempertahankan kewaspadaan.",
+    "Cahaya biru dari gawai turut menghambat sekresi melatonin, memperparah kesulitan tidur setelah lewat tengah malam."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. A young male anime scientist, Kai, black hair, wearing a white laboratory coat with purple accents. He sits on his bed yawning heavily at 10 PM, then the scene transitions to him lying wide awake at midnight with eyes wide open, staring at the ceiling in mild confusion. No text.",
+      "subtitle": "Jam sepuluh malam mata udah berat banget, tapi pas dipaksain melek sampai lewat jam dua belas, kok malah seger bugar?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan stands in his modern laboratory with a friendly, curious expression. He points toward a floating glowing holographic model of a human brain releasing gentle purple light particles symbolizing sleep hormones. Cinematic lighting, no text.",
+      "subtitle": "Tenang, ini bukan mistis! Normalnya, otak memproduksi hormon melatonin yang bikin rasa kantuk memuncak pas malam hari."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai raises his finger explaining intensely. Behind him, a holographic danger icon flickers playfully, showing an alert adrenal system. Kai acts out being suddenly energized, demonstrating alertness. Anime aesthetic, dynamic poses, no text.",
+      "subtitle": "Tapi kalau kantuk itu dilawan, tubuh ngira lagi ada bahaya, lalu ngelepas kortisol dan adrenalin biar lu tetep siaga."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai looks down at a glowing smartphone in a dark room. The sharp blue light illuminates Kai's face as he shakes his head gently to warn the viewer about screen glare tricking the circadian cycle. No text on screen.",
+      "subtitle": "Ditambah lagi paparan cahaya layar HP yang bikin otak ngira hari masih siang, bikin melatonin makin tertekan."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan comfortably pulls a soft blanket over himself in bed, giving a warm smile and a friendly thumbs-up toward the camera as the room turns into calm, cozy ambient lighting. No text.",
+      "subtitle": "Akhirnya lu dapet fenomena second wind. Makanya pas ngantuk pertama dateng, langsung merem sebelum alarm darurat nyala!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
