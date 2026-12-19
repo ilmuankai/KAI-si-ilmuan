@@ -1,0 +1,68 @@
+{
+  "title": "Kenapa Kepala Ngilu Pas Makan Es Krim Terlalu Cepat?",
+  "description": "Pernah ngerasain sensasi kepala mendadak ngilu alias brain freeze saat makan es krim atau minum es buru-buru? Tenang, otak lu gak beneran beku kok! Cari tahu penyebab ilmiahnya bareng Kai. Lu sendiri sering ngalamin ini juga gak?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktatubuh",
+    "#funfact"
+  ],
+  "tags": [
+    "brain freeze",
+    "kenapa makan es ngilu",
+    "penyebab brain freeze",
+    "saraf trigeminal",
+    "sains tubuh manusia",
+    "fakta sains seru",
+    "kai si ilmuwan",
+    "fenomena sehari hari",
+    "sains es krim",
+    "biologi manusia"
+  ],
+  "topic": "Mekanisme sains di balik fenomena brain freeze pada tubuh manusia",
+  "narration": "Pernah gak, lagi asyik makan es krim atau minum es serut buru-buru, tiba-tiba jidat lu rasanya beku dan ngilu parah? Fenomena ini biasa disebut brain freeze. Tenang, otak lu gak beneran beku kok! Ini semua gara-gara langit-langit mulut lu kaget. Suhu dingin mendadak bikin pembuluh darah di langit-langit mulut menyempit drastis, lalu melebar cepat buat ngalirkan darah hangat. Respon cepat ini bikin saraf trigeminal di dekatnya salah paham, dan ngirim sinyal nyeri seolah-olah berasal dari dahi lu. Trik cepetnya: tempelin lidah lu yang hangat ke langit-langit mulut, ngilunya bakal reda seketika!",
+  "fact_check_notes": [
+    "Brain freeze (secara medis: sphenopalatine ganglioneuralgia) terjadi karena stimulasi suhu dingin mendadak pada langit-langit mulut (palate).",
+    "Vasokonstriksi cepat diikuti vasodilatasi pembuluh darah merangsang reseptor nyeri di sekitar saraf trigeminal.",
+    "Nyeri terasa di dahi/pelipis karena fenomena referred pain (nyeri alih) pada jalur saraf trigeminal.",
+    "Menempelkan lidah ke langit-langit mulut efektif membantu menghangatkan kembali area saraf tersebut."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 format. Kai si Ilmuwan, a young anime scientist with black hair and a white lab coat with purple accents, eagerly takes a big bite of an ice pop, then suddenly pauses with a comical shocked expression, dropping the ice pop and clutching both sides of his forehead.",
+      "subtitle": "Pernah gak, lagi asyik makan es krim buru-buru, tiba-tiba jidat lu rasanya beku dan ngilu parah?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 format. Kai stands in his modern laboratory, waving his hand playfully with a reassuring smile, activating a floating glowing blue holographic cross-section of a human mouth and palate.",
+      "subtitle": "Fenomena ini biasa disebut brain freeze. Tenang, otak lu gak beku kok! Ini gara-gara langit-langit mulut lu kaget."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 format. Kai points with an analytical expression at a stylized anatomical hologram showing tiny blood vessels suddenly shrinking with frosty blue effects, then rapidly glowing bright warm red as they expand.",
+      "subtitle": "Suhu dingin mendadak bikin pembuluh darah menyempit drastis, lalu melebar cepat buat ngalirkan darah hangat."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 format. Kai holds up his hand beside a holographic silhouette of a head, showing electric yellow neural signal pulses traveling from the palate straight up toward the forehead area.",
+      "subtitle": "Respon cepat ini bikin saraf trigeminal salah paham, ngirim sinyal nyeri seolah-olah asalnya dari dahi lu."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 format. Kai smiles cheerfully, opening his mouth slightly to demonstrate pressing his tongue against the roof of his mouth, giving a thumbs-up to the camera in a friendly posture.",
+      "subtitle": "Trik cepetnya: tempelin lidah lu yang hangat ke langit-langit mulut, ngilunya langsung reda!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
