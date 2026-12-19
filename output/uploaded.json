@@ -127,9 +127,11 @@
       "uploaded_at": "2026-12-19T00:25:46.257781+00:00"
     },
     "kai_50405160742_00.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Lewat Jam 12 Malam Malah Susah Tidur?",
-      "reserved_at": "2026-12-19T00:42:29.214001+00:00"
+      "reserved_at": "2026-12-19T00:42:29.214001+00:00",
+      "video_id": "5q7JZdAsFXg",
+      "uploaded_at": "2026-12-19T00:42:34.956336+00:00"
     }
   }
 }
