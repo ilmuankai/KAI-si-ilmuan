@@ -1,0 +1,67 @@
+{
+  "title": "Kenapa Jari Lu Keriput Pas Kelamaan Main Air?",
+  "description": "Pernah merhatiin jari tangan lu mendadak keriput kayak kismis sehabis mandi lama atau berenang? Ternyata ini bukan karena kulit lu menyerap air, lho! Cari tahu penjelasan sains di balik fitur canggih tubuh kita ini. Jari lu biasanya butuh waktu berapa lama sampai mulai berkerut?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktatubuh",
+    "#kaisielmuwan"
+  ],
+  "tags": [
+    "kenapa jari keriput",
+    "jari keriput saat berenang",
+    "sains tubuh manusia",
+    "vasokonstriksi",
+    "fakta sains harian",
+    "kai si ilmuwan",
+    "edukasi sains indonesia",
+    "biologi manusia",
+    "sains sederhana",
+    "rahasia tubuh"
+  ],
+  "topic": "Penyebab biologis jari keriput setelah terendam air",
+  "narration": "Pernah nggak lu lagi asyik mandi atau berenang, tiba-tiba ujung jari lu jadi berkerut kayak kismis? Santai, kulit lu nggak bocor kok! Dulu banyak yang ngira ini karena kulit kita nyerap air kayak spons, padahal fakta aslinya jauh lebih keren. Ini sebenarnya perintah langsung dari sistem saraf lu! Pas sensor di kulit mendeteksi basah dalam waktu lama, saraf otonom langsung bikin pembuluh darah di bawah jari menyempit. Karena volume darah di situ berkurang, lapisan kulit bagian atas bakal melipat dan membentuk kerutan. Nah, kerutan ini fungsinya persis alur pada ban kendaraan, yaitu membuang jalur air supaya cengkeraman tangan lu ke benda basah jadi lebih kuat dan nggak licin. Keren banget kan adaptasi tubuh kita?",
+  "fact_check_notes": [
+    "Kerutan air pada jari (water-induced wrinkling) dikendalikan secara aktif oleh sistem saraf otonom, bukan akibat osmosis pasif semata; individu dengan kerusakan saraf pada jari tertentu terbukti tidak mengalami pengerutan.",
+    "Penyempitan pembuluh darah (vasokonstriksi) di bantalan jari menyebabkan volume jaringan berkurang, menarik lapisan epidermis ke bawah dan membentuk lipatan kerutan.",
+    "Hipotesis fungsi cengkeraman basah (menyerupai alur tapak ban) didukung berbagai pengujian ilmiah, meski variasi efisiensi antar individu tetap wajar."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai, a young male anime scientist with black hair, wearing his signature white lab coat with purple accents. He is standing in a brightly lit lab, holding out his hands toward the camera with a puzzled, curious expression, examining his visibly wrinkled fingertips after pulling them out of a clear glass basin of water. Cinematic lighting, soft water droplets glistening on his skin.",
+      "subtitle": "Pernah nggak lu lagi asyik mandi atau berenang, tiba-tiba ujung jari lu jadi berkerut kayak kismis?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai shaking his head with a slight, friendly grin while waving an index finger playfully. In the background behind him, a transparent holographic visual of a dry yellow kitchen sponge getting soaked with water dissolves away, replaced with a subtle digital cross mark to show that the popular myth is inaccurate.",
+      "subtitle": "Santai, kulit lu nggak bocor! Dulu orang ngira kulit nyerap air kayak spons, padahal bukan itu alasannya."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai pointing with genuine fascination toward a floating neon diagram beside him. The visual shows a detailed stylized cross-section of a fingertip with glowing blue nerve pathways activating and tiny red blood vessels gently contracting, pulling the outer skin layer inward into neat folds.",
+      "subtitle": "Ini perintah sistem saraf! Pembuluh darah kecil di bawah kulit sengaja menyempit, bikin kulit atasnya melipat."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai gripping a wet, smooth glass beaker firmly with one hand without slipping, while holding up an illustration of a carved tire tread with the other hand. He nods confidently with a lively, insightful expression as small water droplets channel smoothly through the finger grooves.",
+      "subtitle": "Mirip alur ban kendaraan, lipatan ini membuang air biar cengkeraman tangan lu di benda licin jadi jauh lebih kuat!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai smiling warmly into the camera, leaning slightly forward with his hands back to smooth and normal, resting playfully on his lab coat waistline. The clean lab sparkles in the background with bright, optimistic tones.",
+      "subtitle": "Jadi tubuh lu otomatis berubah biar nggak gampang kepeleset. Keren banget kan mekanismenya?"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

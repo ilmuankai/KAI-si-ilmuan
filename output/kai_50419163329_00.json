@@ -1,0 +1,67 @@
+{
+  "title": "Kenapa Suara Sendiri di Rekaman Terdengar Asing dan Cringe?",
+  "description": "Pernah kaget atau malu pas denger suara sendiri di voice note atau video rekaman? Ternyata ada penjelasan biologis dan fisika getaran di baliknya! Kalau lu sendiri, lebih suka dengar suara asli di rekaman atau suara yang biasa terdengar di kepala lu?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktatubuh",
+    "#edukasi"
+  ],
+  "tags": [
+    "kenapa suara rekaman aneh",
+    "suara sendiri cringe di rekaman",
+    "fakta suara manusia",
+    "konduksi tulang telinga",
+    "sains suara rekaman",
+    "pita suara manusia",
+    "edukasi sains shorts",
+    "kai si ilmuwan",
+    "fisika suara sehari hari",
+    "biologi telinga manusia"
+  ],
+  "topic": "Persepsi suara manusia dan fenomena konduksi tulang dalam kehidupan sehari-hari",
+  "narration": "Lu pernah ga sih denger rekaman suara sendiri, terus langsung mikir, 'Masa suara gua seaneh ini?!' Tenang, lu ga sendirian, dan ada alasan ilmiahnya. Pas lu lagi ngomong, telinga lu nerima suara lewat dua jalur sekaligus: getaran udara dari luar, dan getaran yang merambat langsung lewat tulang tengkorak lu. Nah, getaran tulang ini ngasih efek ekstra, yaitu memperkuat frekuensi rendah alias nada bass. Makanya, di kepala lu sendiri, suara lu terdengar lebih tebel, berat, dan hangat. Tapi mikrofon cuma bisa nangkep gelombang yang merambat lewat udara. Jadi, suara cempreng di rekaman itu sebenarnya adalah suara asli lu yang selama ini didenger orang lain! Otak lu cuma kaget karena beda ekspektasi. Santai aja, orang lain mah udah biasa dengernya!",
+  "fact_check_notes": [
+    "Suara manusia saat berbicara sendiri dipersepsikan melalui dua rute: konduksi udara (air conduction) dan konduksi tulang tengkorak (bone conduction).",
+    "Konduksi tulang secara alami memfilter dan meningkatkan frekuensi yang lebih rendah (nada bass), membuat suara terdengar lebih berat di telinga pembicara.",
+    "Mikrofon dan alat perekam hanya menangkap getaran suara melalui udara, yang identik dengan cara orang lain mendengarkan suara pembicara.",
+    "Rasa tidak nyaman atau 'cringe' murni berasal dari efek disonansi ekspektasi sensorik otak, bukan karena suara aslinya rusak atau buruk."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, vibrant science aesthetic. Kai si Ilmuwan, a young anime scientist with black hair and a white lab coat with purple accents, holds a smartphone close to his ear, grimacing with a funny, embarrassed cringe expression while listening to an audio recording.",
+      "subtitle": "Pernah denger rekaman suara sendiri terus ngerasa geli atau aneh? Tenang, lu ga sendirian!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic shot. Kai points gently to his own jaw and cheekbone with an insightful expression, while luminous illustrated sound ripples show paths going into his ear canal and through the skull bones.",
+      "subtitle": "Pas kita ngomong, telinga nerima suara lewat dua jalur: getaran udara dan rambatan tulang tengkorak."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime shot inside a bright lab setting. Kai holds a glowing holographic waveform of deep bass sound, smiling warmly as he explains how low frequencies resonate inside the human head.",
+      "subtitle": "Rambatan tulang tengkorak ini memperkuat nada bass, bikin suara kita kedengeran lebih berat dan tebel."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime scene. Kai gestures towards an elegant studio condenser microphone on a stand, looking directly at the viewer with an amused and revealing facial expression.",
+      "subtitle": "Tapi mikrofon cuma nangkep getaran udara—dan itulah suara asli lu yang selama ini didenger orang lain."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime medium portrait. Kai crosses his arms in his white lab coat with purple accents, winking with a friendly, reassuring smile, surrounded by soft bokeh laboratory lights.",
+      "subtitle": "Otak lu cuma kaget karena beda ekspektasi. Ga usah minder, orang lain udah biasa dengernya kok!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
