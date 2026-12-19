@@ -1,0 +1,66 @@
+{
+  "title": "Kenapa Suara Rekaman Terdengar Beda Banget?",
+  "description": "Pernah ngerasa jijik atau aneh pas denger suara sendiri di voice note? Ternyata sains punya jawabannya lewat fenomena konduksi tulang. Lu sendiri lebih suka denger suara rekaman lu atau suara di dalam kepala lu?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#suara",
+    "#edukasi"
+  ],
+  "tags": [
+    "kenapa suara rekaman beda",
+    "konduksi tulang",
+    "sains suara",
+    "biologi telinga",
+    "kai si ilmuwan",
+    "edukasi sains",
+    "fenomena tubuh manusia",
+    "voice note aneh",
+    "fisika suara",
+    "fakta sains harian"
+  ],
+  "topic": "Alasan ilmiah mengapa suara rekaman terdengar asing bagi diri sendiri (konduksi udara vs. konduksi tulang)",
+  "narration": "Lu pernah denger rekaman suara lu sendiri terus mikir, 'Ih, kok suara gua cempreng banget gini sih?' Tenang, lu nggak sendirian. Pas lu lagi ngomong langsung, lu denger suara lewat dua jalur sekaligus: rambatan udara dan getaran tulang tengkorak. Getaran tulang ini bikin suara lu kedengeran lebih ngebass, berat, dan hangat di kepala lu. Tapi pas denger rekaman, lu cuma denger suara lewat udara doang tanpa filter tulang tadi. Jadi, suara cempreng di rekaman itu justru suara asli lu yang didenger orang lain selama ini!",
+  "fact_check_notes": [
+    "Manusia mendengar suaranya sendiri lewat kombinasi konduksi udara (air conduction) dan konduksi tulang (bone conduction).",
+    "Tulang tengkorak manusia cenderung memperkuat frekuensi rendah (bass), membuat suara internal terdengar lebih dalam daripada suara eksternal.",
+    "Mikrofon hanya menangkap gelombang udara, sehingga suara rekaman identik dengan apa yang didengar orang lain di sekitar kita."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 cinematic shot, Kai a young male anime scientist with black hair and white laboratory coat with purple accents, holding a smartphone playing audio, making a funny cringing expression while slightly covering one ear in a modern cozy anime science room.",
+      "subtitle": "Lu pernah denger rekaman suara lu sendiri terus mikir, 'Ih, kok suara gua cempreng gini?' Tenang, lu nggak sendirian."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 cinematic shot, Kai pointing one finger to his jaw and cheekbone with a curious explanatory expression, stylized subtle glowing sound ripples vibrating across his jawbone up toward his inner ear.",
+      "subtitle": "Pas lu ngomong langsung, lu denger suara lewat dua jalur sekaligus: rambatan udara dan getaran tulang tengkorak."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 cinematic shot, Kai demonstrating with both hands wide apart, smiling intelligently as glowing warm deep acoustic waveforms resonate around his head, illustrating rich bass frequencies inside his skull.",
+      "subtitle": "Getaran tulang ini bikin suara lu kedengeran lebih ngebass, berat, dan hangat di kepala lu."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 cinematic shot, Kai holding a small desktop recording microphone in one hand and looking at it thoughtfully, visualizing faint sound waves traveling strictly through the air straight into the mic.",
+      "subtitle": "Tapi pas denger rekaman, lu cuma denger suara lewat udara doang tanpa filter tulang tadi."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime 9:16 cinematic shot, Kai giving a cheerful, friendly thumbs up to the viewer with a warm confident smile, standing comfortably in his signature lab coat with purple accents inside his anime science lab.",
+      "subtitle": "Jadi, suara cempreng di rekaman itu justru suara asli lu yang didenger orang lain selama ini!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

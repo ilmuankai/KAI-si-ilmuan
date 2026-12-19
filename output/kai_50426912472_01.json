@@ -1,0 +1,64 @@
+{
+  "title": "Kenapa Makanan Pedas Bikin Hidung Lu Meler?",
+  "description": "Lagi asyik makan mie pedas, eh tiba-tiba hidung ikutan banjir padahal nggak lagi pilek. Ternyata tubuh lu punya alarm darurat otomatis buat ngadepin rasa pedas! Lu tim yang tahan pedas atau yang langsung habis sekotak tisu?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktatubuh"
+  ],
+  "tags": [
+    "kenapa makan pedas hidung meler",
+    "kapsaisin cabai",
+    "fakta sains tubuh",
+    "reaksi tubuh makan pedas",
+    "kai si ilmuwan",
+    "sains sehari hari",
+    "edukasi biologi",
+    "gustatory rhinitis"
+  ],
+  "topic": "Penyebab hidung berair saat mengonsumsi makanan pedas akibat stimulasi kapsaisin",
+  "narration": "Lu lagi asyik makan mie pedas level dewa, eh tiba-tiba ingus ikutan ngucur padahal lu nggak lagi flu. Biang keroknya ada di senyawa bernama kapsaisin di dalam cabai. Pas kapsaisin nempel di lidah, reseptor panas tubuh lu langsung ketipu dan panik. Otak ngira ada zat berbahaya yang lagi ngebakar jaringan mulut dan hidung lu. Akhirnya, pembuluh darah melebar dan kelenjar langsung bikin lendir ekstra buat ngebilas zat pedas itu keluar!",
+  "fact_check_notes": [
+    "Kapsaisin mengikat reseptor TRPV1 yang mendeteksi sensasi panas dan rasa sakit.",
+    "Rangsangan pada selaput lendir mulut dan nasofaring memicu refleks gustatory rhinitis non-alergi.",
+    "Pelepasan lendir adalah respon defensif alami tubuh untuk mengencerkan dan membasuh iritan."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic shot. Kai si Ilmuwan, a young anime scientist with black hair wearing a white lab coat with purple accents, sits at a wooden table looking curiously at a steaming bowl of bright red spicy noodles while holding a tissue box.",
+      "subtitle": "Lu lagi asyik makan mie pedas level dewa, eh tiba-tiba ingus ikutan ngucur padahal lu nggak lagi flu."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic shot. Kai points with a glowing hologram pointer to a floating 3D molecular structure of capsaicin next to a sliced fiery red chili pepper, with an inquisitive and lively expression.",
+      "subtitle": "Biang keroknya ada di senyawa bernama kapsaisin di dalam cabai."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic shot. Stylized anime cross-section visualization behind Kai, showing sensory nerve pathways lighting up rapidly like flashing orange warning lights from the tongue directly to the brainstem.",
+      "subtitle": "Pas kapsaisin nempel di lidah, reseptor panas tubuh lu langsung ketipu dan panik."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic shot. Kai observes an animated anatomical diagram showing micro blood vessels in the nasal cavity expanding and mucus glands activating to wash away particles.",
+      "subtitle": "Otak ngira ada zat berbahaya, jadi sistem pertahanan langsung nyuruh hidung lu bikin cairan ekstra."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic shot. Kai smiles warmly towards the camera in his white lab coat with purple trim, giving a thumbs-up while holding a pair of chopsticks next to a safe glass of milk.",
+      "subtitle": "Jadi hidung meler itu cara keren tubuh ngebilas zat pedas biar lu tetap aman!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
