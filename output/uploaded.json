@@ -148,9 +148,11 @@
       "uploaded_at": "2026-12-19T01:48:01.090779+00:00"
     },
     "kai_50419163329_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Jari Lu Keriput Pas Kelamaan Main Air?",
-      "reserved_at": "2026-12-19T02:29:36.899275+00:00"
+      "reserved_at": "2026-12-19T02:29:36.899275+00:00",
+      "video_id": "7l4tPLhNWo0",
+      "uploaded_at": "2026-12-19T02:29:41.377925+00:00"
     }
   }
 }
