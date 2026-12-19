@@ -1,0 +1,66 @@
+{
+  "title": "Kenapa Jari Kita Keriput Pas Main Air?",
+  "description": "Pernah mikir nggak kenapa cuma jari tangan dan kaki yang keriput kalau kelamaan kena air? Ternyata ini bukan karena kulit bocor atau kemasukan air, lho! Menurut lu, fitur tubuh ini sengaja diciptain buat apa?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#belajarsains",
+    "#faktatubuh"
+  ],
+  "tags": [
+    "kenapa jari keriput",
+    "kulit keriput kena air",
+    "fakta tubuh manusia",
+    "sains sehari-hari",
+    "edukasi sains",
+    "kai si ilmuwan",
+    "sistem saraf otonom",
+    "fenomena sains",
+    "biologi manusia",
+    "alasan jari keriput di air"
+  ],
+  "topic": "Penyebab jari tangan dan kaki berkerut saat terendam air",
+  "narration": "Pernah nggak lu merhatiin jari lu mendadak keriput abis kelamaan mandi atau main air? Banyak yang ngira kulit kita nyerap air kayak spons sampai bengkak. Tapi faktanya bukan itu! Buktinya, orang yang punya gangguan saraf di jari, kulitnya nggak bakal keriput walau direndam berjam-jam. Fenomena ini sebenernya dikontrol sama sistem saraf otonom kita. Waktu kulit mendeteksi air dalam waktu lama, otak ngirim sinyal ke pembuluh darah kecil di ujung jari buat menyempit. Karena volume di bawah kulit menyusut, lapisan kulit luar ketarik ke dalam dan ngebentuk lipatan keriput. Para peneliti nemuin lipatan ini mirip alur ban mobil, ngebantu kita megang benda basah biar nggak gampang licin. Canggih banget, kan?",
+  "fact_check_notes": [
+    "Jari keriput di air bukan disebabkan oleh osmosis pasif jaringan kulit saja, melainkan respon aktif sistem saraf otonom yang memicu vasokonstriksi (penyempitan pembuluh darah).",
+    "Studi klinis membuktikan pasien dengan saraf median atau saraf perifer terputus pada jari tidak mengalami pengerutan saat direndam air.",
+    "Fungsi cengkeraman (grip) seperti alur ban air didukung oleh beberapa penelitian biomekanika, meski intensitas adaptasi evolusionernya masih terus dipelajari secara ilmiah."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan with black hair, wearing his white lab coat with purple accents, lifting both hands from a basin of clean water in his laboratory. Kai stares closely at his wrinkly fingertips with an amused and curious expression. Cinematic lighting, vertical 9:16 composition, no text in image.",
+      "subtitle": "Pernah nggak lu merhatiin jari lu mendadak keriput abis kelamaan mandi atau main air? Banyak yang ngira kulit kita nyerap air kayak spons."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan stands in front of a futuristic transparent display screen showing a glowing digital diagram of a human hand and nerve pathways. Kai wags his index finger playfully, debunking the myth with a confident smile. Vertical 9:16 composition, clean anime laboratory aesthetic, no text in image.",
+      "subtitle": "Tapi faktanya bukan itu! Buktinya, orang yang punya gangguan saraf di jari, kulitnya nggak bakal keriput walau direndam berjam-jam."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Close-up on Kai si Ilmuwan pointing a holographic scanner at his palm. The scanner projects an anime cutaway graphic showing tiny red blood vessels gently narrowing beneath the skin layers. Kai looks fascinated as he explains. Vertical 9:16 composition, vibrant details, no text in image.",
+      "subtitle": "Fenomena ini dikontrol sama sistem saraf otonom. Pas kulit kerendem lama, otak ngirim sinyal ke pembuluh darah kecil buat menyempit."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan bends slightly, observing a detailed cross-section hologram where shrinking blood vessels pull the outer skin downward into distinct wave-like creases. Kai touches his chin thoughtfully. Vertical 9:16 composition, sharp anime lines, no text in image.",
+      "subtitle": "Karena volume di bawah kulit menyusut, lapisan luar ketarik ke dalam dan ngebentuk lipatan keriput."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan submerged his wrinkled hand underwater and easily grips a slippery smooth glass beaker without dropping it. Kai looks toward the viewer with a broad friendly grin and a sparkling eye. Vertical 9:16 composition, crisp water reflections, no text in image.",
+      "subtitle": "Pola ini mirip alur ban mobil, ngebantu kita megang benda basah biar nggak gampang licin. Canggih banget, kan?"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Kenapa Kepala Pusing Pas Makan Es Krim Kecepatan?",
+  "description": "Pernah ngalamin sensasi kepala nyut-nyutan pas makan atau minum yang dingin banget? Fenomena ini sering disebut brain freeze! Yuk simak penjelasan ilmiahnya bareng Kai. Lu sendiri kalau lagi brain freeze biasanya diapain?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#brainfreeze",
+    "#serunyabelajar"
+  ],
+  "tags": [
+    "brain freeze",
+    "kenapa makan es krim pusing",
+    "penyebab brain freeze",
+    "sains tubuh manusia",
+    "kai si ilmuwan",
+    "edukasi sains shorts",
+    "nyeri alih",
+    "fakta unik es krim",
+    "kenapa kepala sakit minum dingin"
+  ],
+  "topic": "Fenomena Brain Freeze pada Tubuh Manusia",
+  "narration": "Lu pernah nggak, lagi enak-enak nyendok es krim, tiba-tiba dahi lu kayak ditusuk jarum es? Tenang, otak lu nggak beneran beku kok. Fenomena ini muncul karena langit-langit mulut lu kaget kena suhu dingin yang mendadak. Pembuluh darah di area itu langsung menyempit cepat, lalu buru-buru melebar lagi buat ngalirin darah hangat. Nah, saraf utama di wajah kaget nerima sinyal perubahan ekstrem ini. Lucunya, otak lu salah ngebaca sinyal itu dan ngira rasa nyeri datang dari dahi, fenomena ini namanya referred pain. Solusinya gampang banget, tinggal tempelin lidah hangat lu ke langit-langit mulut!",
+  "fact_check_notes": [
+    "Brain freeze secara medis dikenal sebagai sphenopalatine ganglioneuralgia.",
+    "Rasa sakit di dahi terjadi akibat referred pain (nyeri alih) yang dimediasi oleh saraf trigeminal saat pembuluh darah di langit-langit mulut menyempit dan melebar mendadak.",
+    "Menempelkan lidah hangat ke langit-langit mulut adalah metode praktis yang terbukti membantu menormalkan suhu pembuluh darah."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai, a young anime scientist with black hair and a white lab coat featuring purple accents, happily eats a spoonful of ice cream, then instantly stops and clutches his forehead with a comical shock expression, frost particle effects surrounding his head.",
+      "subtitle": "Lu pernah nggak, lagi enak-enak nyendok es krim, tiba-tiba dahi lu kayak ditusuk jarum es?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai stands in his modern laboratory, pointing upward at a glowing holographic cross-section of a human mouth and palate showing cold temperatures triggering nerve points.",
+      "subtitle": "Tenang, otak lu nggak beneran beku kok. Fenomena ini muncul karena langit-langit mulut lu kaget kena suhu dingin mendadak."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai points to a holographic diagram showing blood vessels rapidly contracting then expanding with red pulses, traveling along glowing nerve pathways.",
+      "subtitle": "Pembuluh darah di sana langsung menyempit cepat, terus melebar lagi buat ngalirin darah hangat sampai saraf kaget."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai touches his temple inquisitively while a glowing schematic overlay highlights sensory signals misdirected from the palate straight to the forehead area.",
+      "subtitle": "Lucunya, otak lu salah ngebaca sinyal itu dan ngira rasa nyeri datang dari dahi. Ini namanya referred pain."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai gives a friendly smile, pressing his tongue upward in demonstration, giving a relaxed thumbs-up with his ice cream cup in hand.",
+      "subtitle": "Solusinya gampang banget, tinggal tempelin lidah hangat lu ke langit-langit mulut sampai nyerinya hilang!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
