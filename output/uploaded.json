@@ -120,9 +120,11 @@
       "uploaded_at": "2026-12-18T23:17:26.127029+00:00"
     },
     "kai_50375418730_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Suara Kita di Rekaman Kedengeran Aneh Banget?",
-      "reserved_at": "2026-12-19T00:25:42.131276+00:00"
+      "reserved_at": "2026-12-19T00:25:42.131276+00:00",
+      "video_id": "retANTlsXZw",
+      "uploaded_at": "2026-12-19T00:25:46.257781+00:00"
     }
   }
 }
