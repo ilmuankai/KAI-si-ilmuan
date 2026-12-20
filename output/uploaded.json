@@ -218,9 +218,11 @@
       "uploaded_at": "2026-12-20T07:41:48.660228+00:00"
     },
     "kai_50575803165_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Permen Mint Bikin Mulut Berasa Dingin Kayak Es?",
-      "reserved_at": "2026-12-20T08:29:41.836323+00:00"
+      "reserved_at": "2026-12-20T08:29:41.836323+00:00",
+      "video_id": "u3GXCmmQAHE",
+      "uploaded_at": "2026-12-20T08:29:46.275691+00:00"
     }
   }
 }
