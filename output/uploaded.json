@@ -190,9 +190,11 @@
       "uploaded_at": "2026-12-20T04:28:04.715055+00:00"
     },
     "kai_50438978327_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Kepala Ngilu Pas Makan Es Krim Terlalu Cepat?",
-      "reserved_at": "2026-12-20T05:23:14.213387+00:00"
+      "reserved_at": "2026-12-20T05:23:14.213387+00:00",
+      "video_id": "ylpJEOoX4B8",
+      "uploaded_at": "2026-12-20T05:23:17.788071+00:00"
     }
   }
 }
