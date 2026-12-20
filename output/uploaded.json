@@ -183,9 +183,11 @@
       "uploaded_at": "2026-12-20T03:38:10.048109+00:00"
     },
     "kai_50438978327_00.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Hidung Meler Pas Makan Pedas?",
-      "reserved_at": "2026-12-20T04:28:00.704688+00:00"
+      "reserved_at": "2026-12-20T04:28:00.704688+00:00",
+      "video_id": "UBlFv7ZmaXs",
+      "uploaded_at": "2026-12-20T04:28:04.715055+00:00"
     }
   }
 }
