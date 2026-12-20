@@ -169,9 +169,11 @@
       "uploaded_at": "2026-12-19T03:48:50.549762+00:00"
     },
     "kai_50426912472_00.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Suara Rekaman Terdengar Beda Banget?",
-      "reserved_at": "2026-12-20T03:32:29.304701+00:00"
+      "reserved_at": "2026-12-20T03:32:29.304701+00:00",
+      "video_id": "prU_yPRqlQs",
+      "uploaded_at": "2026-12-20T03:32:32.651511+00:00"
     }
   }
 }
