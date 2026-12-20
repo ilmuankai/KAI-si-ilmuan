@@ -176,9 +176,11 @@
       "uploaded_at": "2026-12-20T03:32:32.651511+00:00"
     },
     "kai_50426912472_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Makanan Pedas Bikin Hidung Lu Meler?",
-      "reserved_at": "2026-12-20T03:38:05.917646+00:00"
+      "reserved_at": "2026-12-20T03:38:05.917646+00:00",
+      "video_id": "L8X9aol40HE",
+      "uploaded_at": "2026-12-20T03:38:10.048109+00:00"
     }
   }
 }
