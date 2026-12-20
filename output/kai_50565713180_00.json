@@ -1,0 +1,66 @@
+{
+  "title": "Kenapa Hidung Meler Pas Makan Pedas?",
+  "description": "Pernah heran kenapa hidung langsung meler tiap kali makan pedas, padahal lagi nggak flu sama sekali? Ternyata otak kita kena prank sama cabai! Yuk cari tahu cara kerja tubuh kita bareng Kai. Kalo lu sendiri, biasanya tahan pedas level berapa sebelum butuh tisu?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktatubuh",
+    "#biologi"
+  ],
+  "tags": [
+    "kenapa hidung meler makan pedas",
+    "efek makan pedas",
+    "kapsaisin cabai",
+    "fakta sains tubuh",
+    "kai si ilmuwan",
+    "sains sehari hari",
+    "biologi manusia",
+    "reaksi tubuh pedas",
+    "kenapa ingusan makan pedas"
+  ],
+  "topic": "Penyebab fisiologis hidung berair saat mengonsumsi makanan pedas",
+  "narration": "Pernah nggak lu lagi asyik makan mie pedas, eh tiba-tiba hidung lu ikutan meler kayak air terjun? Padahal lu lagi nggak flu sama sekali! Biang keroknya ada di zat kimia alami bernama kapsaisin, senyawa yang bikin cabai terasa pedas dan panas. Pas kapsaisin nempel di reseptor lidah, otak lu ketipu dan ngira rongga mulut lu beneran lagi kebakar. Karena panik, otak langsung ngirim sinyal darurat ke kelenjar lendir buat memproduksi cairan ekstra demi membilas zat pengiritasi itu keluar. Jadi, hidung meler itu bukti sistem pertahanan tubuh lu lagi kerja keras. Kalo lu, sanggup makan pedas level berapa sebelum tisu habis?",
+  "fact_check_notes": [
+    "Kapsaisin pada cabai mengikat reseptor TRPV1 (reseptor panas/nyeri) pada saraf sensorik.",
+    "Aktivasi reseptor ini memicu respon protektif sistem saraf parasimpatis, termasuk vasodilatasi dan peningkatan sekresi mukus (gustatory rhinitis) untuk mengeluarkan zat iritan.",
+    "Tidak ada klaim berlebihan atau angka spekulatif yang tidak terbukti secara fisiologis."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic frame. Kai si Ilmuwan, a young anime scientist with black hair, wearing his signature white lab coat with purple accents, sitting at a table with a steaming bowl of spicy red noodles. He holds a tissue to his nose with an amused yet startled expression as his nose turns slightly pink.",
+      "subtitle": "Pernah nggak lu lagi asyik makan mie pedas, tiba-tiba hidung ikutan meler padahal nggak flu?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic frame. Kai holding a glowing red chili pepper in his hand, observing it curiously with a small magnifying glass in a futuristic bright laboratory setting.",
+      "subtitle": "Biang keroknya ada di zat bernama kapsaisin, senyawa alami yang bikin cabai terasa membakar."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic frame. Kai pointing to a stylized holographic cross-section of a human head and mouth showing nerve pathways glowing in bright orange and red alarm signals.",
+      "subtitle": "Pas kapsaisin nempel di reseptor lidah, otak lu ketipu dan ngira mulut beneran lagi kebakaran."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic frame. Kai gesturing enthusiastically beside an anime-style visual showing nasal glands activating a gentle water-splash effect that flushes away glowing irritant particles.",
+      "subtitle": "Karena panik, otak memicu kelenjar lendir buat bikin cairan ekstra demi ngebilas zat pedas itu keluar."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic frame. Kai smiling warmly at the camera in his lab coat, holding chopsticks ready to eat again while a small box of tissues sits neatly beside his spicy bowl.",
+      "subtitle": "Jadi hidung meler itu tanda pertahanan tubuh lu lagi kerja. Kalo lu, seberapa tahan makan pedas?"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

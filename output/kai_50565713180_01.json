@@ -1,0 +1,65 @@
+{
+  "title": "Kenapa Kepala Pusing Pas Makan Es Terlalu Cepat?",
+  "description": "Pernah ngalamin jidat mendadak cenat-cenut gara-gara makan es krim buru-buru? Ternyata otak lu gak beku beneran! Simak penjelasan ilmiah fenomena brain freeze bareng Kai si Ilmuwan. Makanan dingin apa yang paling sering bikin lu kena brain freeze?",
+  "hashtags": [
+    "#sains",
+    "#edukasi",
+    "#brainfreeze",
+    "#biologi"
+  ],
+  "tags": [
+    "brain freeze",
+    "kenapa makan es bikin pusing",
+    "sains tubuh manusia",
+    "fakta unik es krim",
+    "edukasi sains",
+    "kai si ilmuwan",
+    "biologi sehari hari",
+    "penyebab sakit kepala es",
+    "sains populer indonesia"
+  ],
+  "topic": "Fenomena Brain Freeze pada Tubuh Manusia",
+  "narration": "Pernah gak lu lagi asyik makan es krim, tiba-tiba jidat lu mendadak cenat-cenut kayak ditusuk jarum es? Tenang, otak lu gak beku beneran kok! Ini namanya brain freeze. Pas benda super dingin nyentuh langit-langit mulut lu secara mendadak, pembuluh darah di area itu langsung kaget dan menyempit kilat, lalu melebar dengan cepat buat ngirimin darah hangat. Nah, saraf utama di mulut lu kebingungan nerjemahin sinyal panik ini, sampai akhirnya ngirim sinyal rasa sakit seolah-olah itu berasal dari dahi lu. Trik cepet ngatasinnya gampang: langsung tempelin lidah hangat lu ke langit-langit mulut biar suhunya netral lagi!",
+  "fact_check_notes": [
+    "Brain freeze secara medis sering dikaitkan dengan sphenopalatine ganglioneuralgia.",
+    "Rasa sakit di dahi atau pelipis merupakan contoh 'referred pain' karena stimulasi saraf trigeminal di langit-langit mulut.",
+    "Menempelkan lidah ke langit-langit mulut membantu menghangatkan jaringan dan meredakan vasokonstriksi secara bertahap."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime shot. Kai si Ilmuwan, a young male scientist with neat black hair and a white lab coat with purple accents, happily eats a big spoonful of shaved ice, but suddenly freezes and clutches his forehead with a comical, pained expression.",
+      "subtitle": "Pernah gak lu lagi asyik makan es krim, tiba-tiba jidat lu mendadak cenat-cenut kayak ditusuk jarum es?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime shot. Kai recovers, adjusts his posture, and points curious finger upward as a soft glowing hologram of the roof of a mouth (palate) floats beside him in his modern lab.",
+      "subtitle": "Tenang, otak lu gak beku beneran kok! Ini namanya brain freeze pas suhu dingin nyentuh langit-langit mulut."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime cinematic closeup. The holographic illustration clearly shows tiny blood vessels rapidly shrinking, turning icy blue, and then rapidly expanding in bright warm red.",
+      "subtitle": "Pembuluh darah di sana langsung kaget dan menyempit kilat, terus mendadak melebar buat ngalirin darah hangat."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime shot. Kai taps his temples knowingly while an energetic yellow line of nerve signal visually travels from his mouth area to his forehead on the hologram.",
+      "subtitle": "Saraf di mulut lu salah baca sinyal panik ini dan ngira rasa sakitnya itu datang langsung dari jidat lu!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime shot. Kai smiles warmly, demonstrates pressing the tip of his tongue firmly against the roof of his mouth, and gives a cheerful thumbs-up to the camera.",
+      "subtitle": "Trik cepetnya gampang: tempelin lidah hangat lu ke langit-langit mulut biar suhunya balik normal!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
