@@ -1,0 +1,65 @@
+{
+  "title": "Kenapa Permen Mint Bikin Mulut Berasa Dingin Kayak Es?",
+  "description": "Pernah ngerasain minum air biasa setelah makan permen mint dan rasanya langsung dingin banget? Padahal suhunya nggak berubah sama sekali, lho! Yuk, simak penjelasan ilmiah di balik ilusi dingin ini bareng Kai. Menurut lu, makanan apa lagi yang bisa bikin sensasi aneh di lidah?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktamenarik"
+  ],
+  "tags": [
+    "kenapa mint dingin",
+    "fakta mint",
+    "sains sehari-hari",
+    "mentol",
+    "kai si ilmuwan",
+    "edukasi sains",
+    "biologi tubuh",
+    "fakta unik tubuh",
+    "eksperimen sederhana"
+  ],
+  "topic": "Sensasi dingin senyawa mentol pada reseptor sensorik mulut",
+  "narration": "Pernah nggak lu makan permen mint, terus pas minum air biasa, rasanya langsung nusuk dingin kayak es kutub? Padahal kalau diukur pakai termometer, suhunya biasa aja! Di mulut kita, ada sensor saraf pendeteksi dingin bernama TRPM8. Tugas aslinya ngasih tahu otak kalau ada penurunan suhu nyata. Nah, daun mint punya senyawa kimia bernama mentol. Molekul mentol ini pas banget buat nempel dan ngebuka sensor dingin tadi secara paksa. Sensor itu langsung kirim sinyal ke otak: 'Woy, dingin banget nih!' Padahal suhu mulut lu nggak turun sedrajat pun. Jadi, lidah dan otak lu barusan kena prank kimiawi!",
+  "fact_check_notes": [
+    "Mentol mengikat dan mengaktifkan saluran ion TRPM8 (transient receptor potential melastatin 8) pada saraf sensorik, yang normalnya aktif pada suhu di bawah ~26°C.",
+    "Aktivasi ini memicu potensial aksi yang diterima otak sebagai sensasi dingin tanpa adanya penurunan suhu fisik yang sesungguhnya.",
+    "Air dingin setelah mentol terasa jauh lebih dingin karena reseptor TRPM8 sudah tersensitisasi oleh mentol sebelumnya."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition. Kai, a young male anime scientist with black hair, wearing his white lab coat with purple accents, pops a small round mint candy into his mouth, his eyes widening in exaggerated shock as cold frosty mist humorously puffs out of his mouth in a warm laboratory, dynamic cinematic lighting, no text.",
+      "subtitle": "Pernah nggak lu makan permen mint, terus pas minum air biasa, rasanya langsung nusuk dingin kayak es kutub?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime framing. Kai gestures with his hand toward a translucent floating hologram showing a simplified sensory nerve receptor shaped like a tiny lock, Kai looking curious and smart, vibrant purple and blue ambient glow reflecting on his coat, no text.",
+      "subtitle": "Padahal suhunya biasa aja! Di mulut kita, ada sensor saraf pendeteksi dingin bernama TRPM8."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime framing. Kai holds a glowing chemical key model labeled mentally as menthol, fitting it neatly into the holographic lock receptor with a satisfying visual click effect, smiling enthusiastically in his anime art style, no text.",
+      "subtitle": "Nah, daun mint punya senyawa mentol. Molekul mentol ini pas banget buat nempel dan ngebuka sensor dingin tadi."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime shot. Kai holds a transparent glass of normal room-temperature water while shivering comically, clutching his throat playfully as cold blue stylized energy waves radiate from his chest, cozy background laboratory, no text.",
+      "subtitle": "Sensor itu langsung kirim sinyal ke otak: 'Woy, dingin banget nih!' Padahal suhu mulut lu nggak turun sedrajat pun."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime portrait. Kai holds a fresh green mint sprig delicately between two fingers, smiling warmly and giving a friendly wink toward the viewer, white lab coat with purple trim crisp and neat, bright laboratory atmosphere, no text.",
+      "subtitle": "Jadi, lidah dan otak lu barusan kena prank kimiawi!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
