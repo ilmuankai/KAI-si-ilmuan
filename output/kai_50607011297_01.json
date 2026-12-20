@@ -1,0 +1,65 @@
+{
+  "title": "Bukan Karena Nyerep Air! Kenapa Jari Bisa Keriput?",
+  "description": "Pernah mikir jari lu mengkerut pas mandi gara-gara kulit kemasukan air? Ternyata tubuh lu punya mekanisme cerdas lain di baliknya! Menurut lu, fitur otomatis tubuh apa lagi yang nggak kalah keren?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktatubuh",
+    "#edukasi"
+  ],
+  "tags": [
+    "kenapa jari keriput",
+    "jari berkerut kena air",
+    "fakta unik tubuh manusia",
+    "biologi sehari hari",
+    "kai si ilmuwan",
+    "sains populer",
+    "edukasi sains",
+    "sistem saraf otonom",
+    "eksperimen sederhana"
+  ],
+  "topic": "Penyebab jari berkerut saat terendam air",
+  "narration": "Lu pasti mikir jari keriput pas kelamaan main air itu karena kulit lu nyerep air kayak spons, kan? Ternyata anggapan itu salah besar. Kerutan ini sebenarnya dikontrol sengaja sama sistem saraf otonom di dalam tubuh lu. Saat kulit kerendem lama di air, saraf bakal ngasih sinyal buat nyempitin pembuluh darah di ujung jari. Volume daging di bawah kulit berkurang, makanya permukaan kulit ketarik dan bikin lipatan kerutan. Tujuannya jenius banget: buat bikin jalur pembuangan air biar cengkeraman tangan lu nggak licin di benda basah, mirip alur pada ban mobil. Buktinya, orang yang saraf tangannya putus nggak bakal ngalamin jari keriput ini!",
+  "fact_check_notes": [
+    "Jari keriput di air bukan efek osmosis murni, melainkan respons aktif sistem saraf otonom yang memicu vasokonstriksi (penyempitan pembuluh darah).",
+    "Orang dengan kerusakan saraf median atau simpatis terbukti tidak mengalami kerutan saat jarinya direndam.",
+    "Fungsi cengkeraman yang lebih baik pada objek basah didukung oleh beberapa penelitian biomekanik, berfungsi mirip 'tread' atau alur ban."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "A young male anime scientist, Kai, with black hair, wearing a white laboratory coat with purple accents, inspecting his own pruney wrinkled fingertips with a puzzled expression in a vertical anime composition, warm soft lighting.",
+      "subtitle": "Lu pasti mikir jari keriput pas kelamaan main air itu karena kulit nyerep air kayak spons, kan? Salah besar!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai pointing curiously toward a glowing holographic blueprint of a human hand showing glowing neural pathways running from the spinal cord to the fingertips, vertical anime style.",
+      "subtitle": "Kerutan ini sebenarnya dikontrol sengaja sama sistem saraf otonom di dalam tubuh lu."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Close-up of Kai explaining with his hands, visual effect behind him showing tiny blood vessels constricting under the skin layer, anime art style, dynamic lighting.",
+      "subtitle": "Pas kerendem lama, saraf nyempitin pembuluh darah di bawah jari. Daging menyusut, kulit pun ketarik jadi lipatan."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai firmly grasping a slippery wet glass beaker without dropping it, water droplets flying, showing a comparison visual to a tire tread gripping wet asphalt, vibrant anime style.",
+      "subtitle": "Fungsinya jenius: bikin cengkeraman tangan makin pakem di benda basah, mirip alur ban mobil biar nggak selip!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai smiling warmly and intelligently at the camera, crossing his arms proudly in his white lab coat with purple accents, laboratory background softly blurred, vertical cinematic anime frame.",
+      "subtitle": "Buktinya, orang yang saraf jarinya putus nggak bakal keriput. Keren kan cara tubuh lu beradaptasi?"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

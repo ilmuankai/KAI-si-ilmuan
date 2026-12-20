@@ -1,0 +1,65 @@
+{
+  "title": "Kenapa Suara Rekaman Sendiri Terdengar Aneh?",
+  "description": "Pernah kaget pas denger rekaman suara sendiri karena ngerasa cempreng atau asing banget? Ternyata ada alasan ilmiah di balik fenomena ini yang berkaitan dengan tulang tengkorak lu! Lu lebih suka suara di kepala sendiri atau rekaman?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktatubuh",
+    "#edukasi"
+  ],
+  "tags": [
+    "kenapa suara rekaman aneh",
+    "suara sendiri cempreng",
+    "konduksi tulang",
+    "bone conduction",
+    "sains tubuh manusia",
+    "biologi suara",
+    "kai si ilmuwan",
+    "fakta sains sehari hari",
+    "kenapa benci suara rekaman"
+  ],
+  "topic": "Akustik dan Konduksi Suara pada Tubuh Manusia",
+  "narration": "Pernah nggak lu denger rekaman suara sendiri terus langsung meringis karena kedengeran cempreng banget? Tenang, lu nggak sendirian! Pas lagi ngomong, lu ngedenger suara lu lewat dua jalur sekaligus: lewat udara ke lubang telinga, dan lewat getaran tulang tengkorak lu. Nah, tulang kepala lu ini berfungsi kayak filter alami yang memperkuat nada-nada rendah. Makanya di kepala lu, suara lu kerasa lebih ngebass dan mantap. Tapi mikrofon HP cuma nangkep gelombang yang lewat udara doang tanpa getaran tulang lu. Jadi, suara di rekaman itu sebenernya suara asli lu yang selama ini didenger orang lain!",
+  "fact_check_notes": [
+    "Saat berbicara, manusia mendengar suaranya melalui kombinasi air conduction (udara) dan bone conduction (getaran tulang tengkorak langsung ke koklea).",
+    "Tulang dan jaringan tubuh mentransmisikan frekuensi rendah (bass) lebih efisien dibanding udara terbuka, membuat seseorang mempersepsikan suaranya sendiri lebih berat daripada aslinya.",
+    "Mikrofon hanya menangkap transmisi udara (air conduction), sehingga hasil rekaman merepresentasikan apa yang didengar orang luar, bukan persepsi internal si pembicara."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan, a young male scientist with black hair, wearing his white lab coat with purple accents, listening to a voice note on his smartphone and making an exaggerated cringe-shivering face, relatable and expressive indoor setting.",
+      "subtitle": "Pernah nggak lu denger rekaman suara sendiri terus langsung meringis karena kedengeran cempreng banget? Tenang, lu nggak sendirian!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan talking naturally while pointing one finger up, surrounded by glowing diagrammatic waves showing sound traveling into his ears through the air and through his jawbones.",
+      "subtitle": "Pas lagi ngomong, lu ngedenger suara lu lewat dua jalur sekaligus: lewat udara, dan lewat getaran tulang tengkorak lu."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan placing a palm on his cheekbone with a confident smirk, accompanied by warm glowing bass-wave graphics vibrating softly inside an anatomical skull silhouette.",
+      "subtitle": "Nah, tulang kepala lu ini berfungsi kayak filter yang memperkuat nada rendah. Makanya di kepala lu, suara lu kerasa lebih ngebass dan mantap."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan looking at a vintage studio microphone sitting on a desk, pointing toward the microphone as cool blue ripples of air enter it without any bone vibrations.",
+      "subtitle": "Tapi mikrofon HP cuma nangkep gelombang yang lewat udara doang tanpa getaran tulang lu."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai si Ilmuwan smiling warmly at the camera with an intelligent and friendly expression, giving a casual shrug and a small chuckle, bright laboratory background.",
+      "subtitle": "Jadi, suara di rekaman itu sebenernya suara asli lu yang selama ini didenger orang lain!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
