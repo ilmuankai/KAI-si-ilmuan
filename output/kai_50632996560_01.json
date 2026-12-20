@@ -1,0 +1,66 @@
+{
+  "title": "Kenapa Minum Air Es Gak Mempan Pas Kepedesan?",
+  "description": "Pernah gak sengaja makan cabai terus buru-buru neken air dingin seember, tapi lidah malah makin kebakar? Ternyata ada alasan kimiawi sederhana di balik sifat kapsaisin! Lu sendiri biasanya redain pedas pakai apa nih?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#faktamenarik"
+  ],
+  "tags": [
+    "sains sehari-hari",
+    "kapsaisin cabai",
+    "kenapa pedas",
+    "cara meredakan pedas",
+    "manfaat susu",
+    "kai si ilmuwan",
+    "fakta sains unik",
+    "kimia makanan",
+    "reseptor lidah",
+    "edukasi sains indonesia"
+  ],
+  "topic": "Sains di balik rasa pedas kapsaisin dan alasan air dingin tidak efektif meredakannya",
+  "narration": "Lagi kepedesan parah terus langsung glek air dingin seember? Tahan, lu cuma bikin lidah makin kebakar! Rasa pedas itu asalnya dari zat namanya kapsaisin. Nah, zat ini sifatnya mirip minyak, alias gak bisa larut dalam air biasa. Pas lu minum air dingin, rasanya emang adem sedetik. Tapi abis itu, si kapsaisin malah kesebar makin luas ke seluruh lidah lu! Solusinya, lu butuh sesuatu yang berlemak atau punya protein kasein, kayak susu sapi. Kasein bakal ngiket kapsaisin dan nyapu bersih dari reseptor lidah. Jadi kalau besok kepedesan, cari susu ya, bukan air es!",
+  "fact_check_notes": [
+    "Kapsaisin adalah senyawa non-polar (hidrofobik) yang berikatan dengan reseptor rasa sakit/panas TRPV1 di lidah.",
+    "Air bersifat polar sehingga tidak melarutkan kapsaisin, melainkan hanya memberikan efek dingin sementara dan dapat menyebarkan molekul kapsaisin ke area reseptor lain.",
+    "Protein kasein dalam susu memiliki sifat lipofilik yang mampu mengikat molekul kapsaisin dan melepaskannya dari reseptor lidah."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai, a young anime scientist with black hair and a white lab coat with purple accents, sweating and fanning his open burning mouth in a bright kitchen, looking in distress at an icy glass of water on the table.",
+      "subtitle": "Lagi kepedesan parah terus langsung glek air dingin seember? Tahan, lu cuma bikin lidah makin kebakar!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai points his finger upward as an educational hologram of a red chili pepper floats beside him, breaking apart into glowing oily droplet molecules representing capsaicin.",
+      "subtitle": "Rasa pedas itu asalnya dari zat namanya kapsaisin. Nah, zat ini sifatnya mirip minyak, alias gak bisa larut dalam air biasa."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai gestures a stern no with his hands as an animated visual behind him shows water splashing over oily droplets, causing the spicy droplets to scatter across a surface.",
+      "subtitle": "Pas lu minum air dingin, rasanya emang adem sedetik. Tapi abis itu, si kapsaisin malah kesebar makin luas ke seluruh lidah lu!"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai holds up a chilled bottle of milk with a proud smile, as a glowing microscopic animation demonstrates casein proteins wrapping around and lifting the spicy oil molecules away.",
+      "subtitle": "Solusinya, lu butuh sesuatu yang berlemak atau punya protein kasein, kayak susu sapi. Kasein bakal ngiket kapsaisin dan nyapu bersih dari reseptor lidah."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai sips calmly from a glass of milk, letting out a relieved sigh with a friendly wink and giving an encouraging thumbs up directly to the viewer.",
+      "subtitle": "Jadi kalau besok kepedesan, cari susu ya, bukan air es!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

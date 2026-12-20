@@ -1,0 +1,67 @@
+{
+  "title": "Kenapa Kepala Pusing Tiba-Tiba Pas Makan Es Krim?",
+  "description": "Pernah ngerasain jidat mendadak ngilu banget pas makan es krim buru-buru? Ternyata otak lu nggak beneran beku, lho! Ini penjelasan ilmiah di balik fenomena brain freeze dan cara gampang ngatasinnya. Lu sendiri paling sering kena brain freeze pas makan es apa?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#biologi",
+    "#faktamenarik"
+  ],
+  "tags": [
+    "brain freeze",
+    "kenapa makan es bikin pusing",
+    "penyebab pusing makan es krim",
+    "sains tubuh manusia",
+    "fakta biologi sehari-hari",
+    "cara mengatasi brain freeze",
+    "kai si ilmuwan",
+    "edukasi sains indonesia",
+    "referred pain",
+    "fenomena tubuh"
+  ],
+  "topic": "Mekanisme terjadinya brain freeze pada tubuh manusia",
+  "narration": "Pernah nggak, lagi asyik makan es krim, tiba-tiba jidat lu serasa ditusuk jarum es? Fenomena ini biasa disebut brain freeze! Tenang, otak lu nggak beneran beku kok. Pas makanan super dingin nyentuh langit-langit mulut, pembuluh darah di sana langsung kaget dan menyempit drastis. Begitu suhu mulai hangat lagi, pembuluh darah itu melebar dengan cepat, bikin reseptor saraf mengirim sinyal darurat. Kocaknya, otak lu salah nangkep lokasi sinyal dan ngira rasa ngilu itu datang dari kening, alias referred pain. Trik gampangnya: tempel permukaan lidah lu yang hangat ke langit-langit mulut buat redain ngilunya!",
+  "fact_check_notes": [
+    "Brain freeze secara medis sering dikaitkan dengan stimulasi dingin mendadak pada langit-langit mulut (palate) yang memicu vasokonstriksi dan vasodilatasi cepat pada pembuluh darah.",
+    "Rasa sakit di dahi atau pelipis merupakan fenomena 'referred pain' yang dihantarkan melalui jalur saraf trigeminal.",
+    "Menempelkan lidah hangat ke langit-langit mulut adalah pertolongan pertama berbasis akal sehat fisika-biologi untuk menaikkan suhu jaringan secara bertahap."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16 aspect ratio. Kai si Ilmuwan, a young male anime scientist with black hair, friendly eyes, wearing a white laboratory coat with purple accents. He sits at a cafe table, holding an ice cream spoon, suddenly freezing in comedic shock and clutching his forehead with one hand, a small sweat drop anime effect near his brow.",
+      "subtitle": "Pernah nggak, lagi asyik makan es krim, tiba-tiba jidat lu serasa ditusuk jarum es? Fenomena ini biasa disebut brain freeze!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16 aspect ratio. Kai si Ilmuwan stands in his high-tech laboratory with purple ambient lighting. He gestures toward a semi-transparent blue holographic model of a human mouth and palate showing cold temperatures causing small blood vessels to narrow.",
+      "subtitle": "Tenang, otak lu nggak beneran beku kok. Pas makanan super dingin nyentuh langit-langit mulut, pembuluh darah di sana langsung kaget dan menyempit drastis."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16 aspect ratio. Close-up on the glowing holographic visual showing blood vessels expanding rapidly with warm red light pulsing, sending glowing electric signal lines traveling along the trigeminal nerve pathway.",
+      "subtitle": "Begitu suhu mulai hangat lagi, pembuluh darah itu melebar dengan cepat, bikin reseptor saraf mengirim sinyal darurat."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16 aspect ratio. Kai si Ilmuwan pointing one finger playfully to his temple with a curious, clever expression. Behind him, a stylized anime graphic shows a signal confusingly routed from the roof of the mouth up to the forehead area.",
+      "subtitle": "Kocaknya, otak lu salah nangkep lokasi sinyal dan ngira rasa ngilu itu datang dari kening, alias referred pain."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16 aspect ratio. Kai si Ilmuwan smiling warmly at the camera, gesturing with his hand tapping the underside of his chin to demonstrate warming the palate, holding his cup of ice cream happily ready to eat properly.",
+      "subtitle": "Trik gampangnya: tempel permukaan lidah lu yang hangat ke langit-langit mulut buat redain ngilunya!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
