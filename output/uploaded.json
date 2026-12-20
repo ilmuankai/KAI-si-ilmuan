@@ -211,9 +211,11 @@
       "uploaded_at": "2026-12-20T07:39:40.609813+00:00"
     },
     "kai_50575803165_00.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Suara Sendiri di Rekaman Kedengeran Aneh?",
-      "reserved_at": "2026-12-20T07:41:45.173347+00:00"
+      "reserved_at": "2026-12-20T07:41:45.173347+00:00",
+      "video_id": "8oKpJxRCNGA",
+      "uploaded_at": "2026-12-20T07:41:48.660228+00:00"
     }
   }
 }
