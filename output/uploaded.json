@@ -204,9 +204,11 @@
       "uploaded_at": "2026-12-20T06:27:27.685455+00:00"
     },
     "kai_50565713180_01.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Kepala Pusing Pas Makan Es Terlalu Cepat?",
-      "reserved_at": "2026-12-20T07:39:35.824531+00:00"
+      "reserved_at": "2026-12-20T07:39:35.824531+00:00",
+      "video_id": "P69Sa8afC6k",
+      "uploaded_at": "2026-12-20T07:39:40.609813+00:00"
     }
   }
 }
