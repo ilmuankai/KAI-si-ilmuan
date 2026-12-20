@@ -1,0 +1,65 @@
+{
+  "title": "Kenapa Makan Es Krim Bisa Bikin Kepala Nyut-nyutan?",
+  "description": "Pernah gak lagi asik makan es krim tiba-tiba kening lu langsung cenat-cenut? Itu namanya brain freeze! Yuk bongkar penjelasan ilmiahnya bareng Kai si Ilmuwan. Menurut lu, cara paling ampuh buat ngilangin rasa ngilu ini gimana?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#serunyabelajar"
+  ],
+  "tags": [
+    "brain freeze",
+    "kenapa makan es krim pusing",
+    "otak beku",
+    "sains tubuh manusia",
+    "kai si ilmuwan",
+    "edukasi sains",
+    "fakta unik tubuh",
+    "fenomena sehari hari",
+    "biologi sederhana"
+  ],
+  "topic": "Fenomena brain freeze pada tubuh manusia",
+  "narration": "Lu pernah gak, lagi asik nyendok es krim dingin, tiba-tiba kening lu kayak ditusuk jarum es? Rasa ngilu mendadak ini biasa disebut brain freeze! Tenang, otak lu gak beneran beku kok. Pas makanan super dingin nyentuh langit-langit mulut, pembuluh darah kecil di sana langsung menyempit drastis karena kaget. Gak lama kemudian, tubuh lu refleks melebarkan pembuluh darah itu dengan cepat buat ngalirin darah hangat. Nah, perubahan ukuran pembuluh darah yang mendadak ini memicu sinyal rasa sakit lewat saraf kranial. Karena saraf ini juga terhubung ke area wajah, otak lu keliru ngira rasa sakitnya datang dari kening! Trik simpelnya: tempel lidah hangat lu ke langit-langit mulut biar suhunya balik normal.",
+  "fact_check_notes": [
+    "Brain freeze secara medis sering dikaitkan dengan istilah sphenopalatine ganglioneuralgia.",
+    "Rasa sakit terjadi akibat vasokonstriksi cepat lalu vasodilatasi pembuluh darah di langit-langit mulut, memicu sinyal saraf trigeminal.",
+    "Sensasi nyeri di dahi merupakan fenomena referred pain (nyeri alih), bukan karena otak benar-benar membeku."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16. Kai si Ilmuwan, a young male anime scientist with black hair, friendly eyes, wearing a white laboratory coat with purple accents. He sits at a colorful lab desk, enthusiastically swallowing a spoonful of cold ice cream, then instantly squeezes his eyes shut and holds his forehead in dramatic, comedic shock.",
+      "subtitle": "Lu pernah gak, lagi asik nyendok es krim dingin, tiba-tiba kening lu kayak ditusuk jarum es? Rasa ngilu mendadak ini biasa disebut brain freeze!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16. Kai si Ilmuwan stands pointing curiously at a glowing blue anatomical hologram beside him showing a cross-section of a human mouth. Tiny capillaries on the roof of the mouth are depicted tightening and turning frosty blue under an ice icon.",
+      "subtitle": "Tenang, otak lu gak beneran beku kok. Pas makanan super dingin nyentuh langit-langit mulut, pembuluh darah kecil di sana langsung menyempit drastis karena kaget."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16. Close-up on the holographic display, where the constricted blood vessels suddenly widen, glowing with warm red and orange tones as warm blood rushes through. Kai leans forward, observing the reaction with an expressive, analytical face.",
+      "subtitle": "Gak lama kemudian, tubuh lu refleks melebarkan pembuluh darah itu dengan cepat buat ngalirin darah hangat."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16. Kai si Ilmuwan taps the side of his temple thoughtfully. Behind him, an anime-style visual line chart shows glowing yellow nerve signals traveling from the palate straight to the forehead region, illustrating miscommunicated signals to the brain.",
+      "subtitle": "Nah, perubahan ukuran pembuluh darah yang mendadak ini memicu sinyal rasa sakit lewat saraf kranial. Karena saraf ini juga terhubung ke area wajah, otak lu keliru ngira rasa sakitnya datang dari kening!"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime composition, 9:16. Kai smiles warmly, pointing his finger to his mouth demonstrating pushing his tongue upward, then gives a relaxed thumbs up with a confident wink, back in his brightly lit laboratory setting.",
+      "subtitle": "Trik simpelnya: tempel lidah hangat lu ke langit-langit mulut biar suhunya balik normal."
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Kenapa Jari Lu Keriput Pas Kelamaan Kena Air?",
+  "description": "Bukan karena kulit lu nyerap air kayak spons, ternyata jari yang mengerut pas berenang atau mandi punya fungsi rahasia yang jenius dari tubuh kita! Lu sering ngalamin ini juga nggak?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#faktatubuh",
+    "#edukasi"
+  ],
+  "tags": [
+    "kenapa jari keriput",
+    "jari keriput kena air",
+    "sains tubuh manusia",
+    "fakta sains sehari hari",
+    "kai si ilmuwan",
+    "edukasi sains populer",
+    "biologi tubuh",
+    "alasan kulit mengkerut",
+    "sistem saraf otonom"
+  ],
+  "topic": "Mekanisme biologis di balik jari tangan yang berkerut saat terendam air",
+  "narration": "Pernah merhatiin nggak, kenapa ujung jari lu bisa keriput begini kalau kelamaan main air? Dulu banyak yang ngira kulit kita nyerap air sampai melar kayak spons. Padahal bukan itu alasannya! Ini respon aktif dari sistem saraf otonom lu. Begitu basah kelamaan, pembuluh darah kecil di bawah kulit bakal menyempit. Daging di ujung jari menyusut sedikit, otomatis narik lapisan kulit luar dan ngebentuk alur mirip tapak ban mobil. Tujuannya jenius banget: biar cengkeraman tangan lu tetap mantap waktu megang benda basah atau licin. Keren banget kan adaptasi tubuh kita?",
+  "fact_check_notes": [
+    "Jari berkerut dalam air bukan akibat osmosis pasif, melainkan proses aktif yang dikendalikan oleh sistem saraf otonom (simpatis).",
+    "Proses ini terjadi melalui vasokonstriksi (penyempitan pembuluh darah di bantalan jari) yang menurunkan volume di bawah kulit, menyebabkan kulit tertarik membentuk lipatan.",
+    "Studi menunjukkan pola kerutan berfungsi mirip alur ban kendaraan untuk mengalirkan air dan meningkatkan daya cengkeram (grip) pada permukaan licin/basah."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai, a young anime scientist with messy black hair, expressive eyes, and a white lab coat featuring purple accents, holds up his wet hands toward the camera with a puzzled and curious expression, closely inspecting his wrinkled fingertips in a brightly lit modern laboratory with gentle water droplets falling around.",
+      "subtitle": "Pernah merhatiin nggak, kenapa ujung jari lu bisa keriput begini kalau kelamaan main air?"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai shakes his head and waves his index finger playfully, smiling intelligently. In the background, a translucent soft hologram shows a yellow kitchen sponge soaking up water, which Kai lightly swipes away with his hand to dismiss the old myth.",
+      "subtitle": "Dulu banyak yang ngira kulit kita nyerap air sampai melar kayak spons. Padahal bukan itu alasannya!"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai points his finger upward as a glowing anatomical anime hologram of a finger appears beside him. Inside the cross-section, tiny red blood vessels visibly narrow and contract, while Kai explains with focused and animated gestures.",
+      "subtitle": "Ini respon aktif dari sistem saraf otonom lu. Begitu basah kelamaan, pembuluh darah kecil di bawah kulit bakal menyempit."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai firmly grasps a wet, slippery glass beaker without dropping it. A close-up cinematic shot focuses on his wrinkled fingertips channeling micro-streams of water outward like treads on a rain tire, dynamic anime lighting highlighting the grip.",
+      "subtitle": "Daging jari menyusut dikit, narik kulit dan bikin alur mirip tapak ban mobil biar air gampang keluar."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Vertical anime style. Kai steps closer to the camera, wearing his iconic white lab coat with purple accents, smiling warmly and giving a confident thumbs-up with his wrinkled thumb, eyes sparkling with enthusiasm for everyday science.",
+      "subtitle": "Tujuannya jenius banget: biar cengkeraman tangan lu tetap mantap di benda licin. Keren kan tubuh kita?"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
