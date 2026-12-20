@@ -1,0 +1,65 @@
+{
+  "title": "Kenapa Suara Rekaman Sendiri Terdengar Aneh?",
+  "description": "Pernah kaget pas denger rekaman suara lu sendiri karena kedengeran cempreng dan asing? Tenang, ada penjelasan sains di balik fenomena ini! Lu sendiri lebih suka suara asli atau suara rekaman?",
+  "hashtags": [
+    "#shorts",
+    "#sains",
+    "#edukasi",
+    "#tubuhmanusia"
+  ],
+  "tags": [
+    "kenapa suara rekaman aneh",
+    "suara sendiri cempreng",
+    "bone conduction suara",
+    "sains tubuh manusia",
+    "biologi telinga",
+    "gelombang suara",
+    "kai si ilmuwan",
+    "edukasi sains",
+    "fakta sains seru"
+  ],
+  "topic": "Penjelasan sains di balik persepsi suara sendiri melalui bone conduction",
+  "narration": "Pernah nggak lu denger rekaman suara sendiri, terus langsung mikir: buset, seaneh ini kah suara gua?! Tenang, itu wajar banget. Pas kita ngomong langsung, kita denger suara lewat dua jalur: getaran udara dan getaran tulang kepala kita. Tulang tengkorak lu itu jago banget nerusin frekuensi rendah. Hasilnya, suara lu kerasa lebih tebel, dalem, dan ngebass di telinga lu sendiri. Nah, rekaman mikrofon cuma nangkep suara yang merambat lewat udara. Nggak ada bonus getaran tulang, makanya kedengeran lebih cempreng dan asing buat lu. Padahal, suara rekaman itu justru yang beneran didenger orang lain tiap hari. Jadi bukan suara lu aneh, cuma kuping lu aja yang belum terbiasa!",
+  "fact_check_notes": [
+    "Mekanisme mendengar suara sendiri melibatkan dua jalur: air conduction (hantaran udara melalui liang telinga) dan bone conduction (hantaran tulang tengkorak langsung ke koklea).",
+    "Hantaran tulang cenderung memperkuat frekuensi nada rendah (low frequency), membuat pembicara mempersepsikan suaranya lebih penuh atau lebih berat dibandingkan saat hanya mendengar lewat udara.",
+    "Mikrofon hanya menangkap getaran suara dari udara, sehingga rekaman mencerminkan apa yang didengar orang lain."
+  ],
+  "character": "Kai si Ilmuwan",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai, a young anime scientist with black hair and a white lab coat featuring purple accents, holds up a smartphone playing a voice note, suddenly cringing with a shocked expression, touching his cheek in mild embarrassment, vertical anime illustration, clean cinematic lighting, no text.",
+      "subtitle": "Pernah nggak lu denger rekaman suara sendiri, terus langsung mikir: buset, seaneh ini kah suara gua?!"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai smiles gently and touches his throat with one hand and points toward his ear with the other, explaining calmly in his bright laboratory, soft translucent anime effects showing subtle acoustic ripples near his vocal cords, vertical anime aesthetic, no text.",
+      "subtitle": "Tenang, itu wajar banget. Pas kita ngomong langsung, kita denger suara lewat dua jalur: getaran udara dan getaran tulang kepala kita."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "visual_prompt": "Close-up of Kai profile angle, showing subtle stylized purple shockwaves travelling along his jawline and skull bones directly to the inner ear, deep resonant bass wave visual motif, vertical anime style, curious and intelligent expression, no text.",
+      "subtitle": "Tulang tengkorak lu itu jago banget nerusin frekuensi rendah. Hasilnya, suara lu kerasa lebih tebel, dalem, dan ngebass di telinga lu sendiri."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai points toward an upright laboratory microphone surrounded by simple air ripple lines that enter his ear canal without the bone conduction effect, comparing the sound difference with an expressive gesture, vertical anime frame, no text.",
+      "subtitle": "Nah, rekaman mikrofon cuma nangkep suara yang merambat lewat udara. Nggak ada bonus getaran tulang, makanya kedengeran lebih cempreng dan asing buat lu."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 9,
+      "visual_prompt": "Kai winks and gives a friendly thumbs-up to the camera while smoothly slipping his phone into his lab coat pocket, confident and cheerful anime scientist pose, warm ambient laboratory backdrop, vertical anime art, no text.",
+      "subtitle": "Padahal, suara rekaman itu justru yang beneran didenger orang lain tiap hari. Jadi bukan suara lu aneh, cuma kuping lu aja yang belum terbiasa!"
+    }
+  ],
+  "research_summary": "",
+  "research_sources": [],
+  "research_source_count": 0,
+  "ai_provider": "Gemini"
+}
