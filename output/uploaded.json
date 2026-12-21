@@ -253,9 +253,11 @@
       "uploaded_at": "2026-12-21T07:45:07.740181+00:00"
     },
     "kai_50625867377_00.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Suara Rekaman Kita Kedengeran Beda dan Asing?",
-      "reserved_at": "2026-12-21T09:50:06.465075+00:00"
+      "reserved_at": "2026-12-21T09:50:06.465075+00:00",
+      "video_id": "AGH3PugvelU",
+      "uploaded_at": "2026-12-21T09:50:10.342467+00:00"
     }
   }
 }
