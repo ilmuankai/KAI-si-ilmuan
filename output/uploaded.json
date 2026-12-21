@@ -267,9 +267,11 @@
       "uploaded_at": "2026-12-21T11:38:07.237661+00:00"
     },
     "kai_50632996560_00.mp4": {
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Kenapa Kepala Pusing Tiba-Tiba Pas Makan Es Krim?",
-      "reserved_at": "2026-12-21T23:26:20.235086+00:00"
+      "reserved_at": "2026-12-21T23:26:20.235086+00:00",
+      "video_id": "jfDYuem_vvU",
+      "uploaded_at": "2026-12-21T23:26:24.051946+00:00"
     }
   }
 }
